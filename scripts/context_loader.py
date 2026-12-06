@@ -44,6 +44,7 @@ DELIVERABLE_ASSETS = {
     "note": "assets/note-modele.md",
     "procédure": "assets/procedure-modele.md",
     "procedure": "assets/procedure-modele.md",
+    "rendez-vous": "assets/preparation-rendez-vous-modele.md",
     "profil": "assets/fiche-profil-collectivite.md",
 }
 

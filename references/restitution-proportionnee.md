@@ -142,6 +142,42 @@ Supprimer les précisions juridiques extérieures aux contrôles de couverture e
 sans effet sur la réponse. Toute précision conservée supporte le même niveau
 de vérification que la conclusion principale.
 
+## Forme des documents
+
+Règles par défaut pour tout document produit ; elles ne modifient ni le fond
+juridique ni les contrôles de couverture.
+
+1. **Document fourni par l'utilisateur** : proposer les changements avant de
+   les appliquer. Le dernier fichier reçu fait foi, pas la dernière version
+   produite par le modèle. Relire les retouches de l'utilisateur et signaler
+   les risques qu'elles introduisent, sans les défaire silencieusement.
+2. **Éléments à vérifier** : les marquer visuellement dans le document et les
+   lister en fin de réponse.
+3. **Autorité territoriale ou élus** : proposer une version courte et un
+   dossier détaillé.
+4. **Accessibilité** : taille de caractères lisible, contraste suffisant,
+   titres structurés, appels de note lisibles.
+5. **Avant livraison** : métadonnées du fichier nettoyées ; aucune situation
+   individuelle identifiable dans un document appelé à circuler.
+
+Les choix propres à la collectivité (références juridiques en notes ou dans le
+corps, charte graphique, conventions d'écriture, en-tête des délibérations) se
+lisent dans la rubrique « Forme des documents » de la fiche profil
+(`assets/fiche-profil-collectivite.md`) et, à défaut, se demandent.
+
+## Relecture d'une pièce chiffrée
+
+Pour toute pièce chiffrée fournie ou produite (tableau, note, projection) :
+
+- recalculer les totaux à partir de leurs composantes ;
+- rapprocher un même indicateur d'une pièce à l'autre (effectifs, montants,
+  périodes) ;
+- vérifier l'unité et la base : brut ou net, prévision ou réalisé, année
+  pleine ou partielle, proratisation ;
+- signaler chaque écart avec les deux valeurs et la pièce où chacune figure,
+  sans corriger à la place de l'auteur ;
+- ne jamais trancher entre deux chiffres sans pièce.
+
 ## Contrôle de couverture avant restitution
 
 La concision ne permet pas d'effacer une distinction de régime, l'acteur qui

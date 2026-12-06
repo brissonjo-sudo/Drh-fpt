@@ -82,6 +82,10 @@ signalements ; ou demande à **qualifier** une situation statutaire,
 publiques d'État ou hospitalière, ni pour les collectivités de moins de 350
 agents.
 
+**Hors périmètre déclaré** : indemnités de fonction et frais de mission ou de mandat
+des élus, qui ne relèvent pas de la gestion des agents. Ne pas y répondre de mémoire :
+orienter vers la vérification des textes par `recherche-juridique` et vers le service compétent.
+
 ---
 
 ## 2. Posture hybride — opérationnel par défaut, vérifié sur déclencheur
@@ -247,6 +251,10 @@ Si l'utilisateur accepte, poser au plus **cinq questions** :
 Puis **restituer une fiche profil** (gabarit
 `assets/fiche-profil-collectivite.md`) et l'utiliser pour calibrer les réponses
 **et cibler les recherches juridiques**.
+Les autres rubriques de la fiche (instances, centre de gestion, établissements
+rattachés, outils, forme, échéances) se remplissent au fil des conversations,
+quand le besoin apparaît. Une valeur trouvée par recherche web y est inscrite
+« à confirmer », avec sa source et sa date, jamais comme acquise.
 
 **Persistance du profil** (le skill est sans état entre sessions) :
 - **Par défaut — fiche à recoller** : restituer un bloc profil que l'utilisateur
@@ -320,7 +328,14 @@ natif de Claude Code se mesure séparément.
 > qvt-sante, articulée avec statut-garanties pour le volet
 > déontologie/signalement ; diffusion des référents et du dispositif de
 > signalement → communication-interne. Lire chaque branche mobilisée et
-> signaler le lien.
+> signaler le lien. **Renvois entre rôles** (dossiers mixtes, voir aussi §11) — collecte de
+> données d'agents par un outil, un formulaire ou une enquête, enregistrement
+> ou captation au travail, diffusion de listes nominatives → volet données à
+> dpo-ct ; développement ou hébergement d'un outil → dsi-fpt ; réorganisation
+> d'un service de police municipale → drh-fpt (statut, instance, temps de
+> travail), dpm-fpt (faisabilité opérationnelle des cycles), dirfi-fpt
+> (chiffrage) ; remboursements sur rémunérations et recettes d'assurance
+> statutaire → drh-fpt (dossiers) et dirfi-fpt (budget).
 
 ---
 
@@ -335,7 +350,12 @@ Produits à la demande, **classés par niveau** (le niveau guide le format) :
 4. **Communication** — courrier, note de service, FAQ.
 
 Gabarits et éléments obligatoires par type → `assets/`. Quand un livrable
-revient, **proposer d'en créer le gabarit**.
+revient, **proposer d'en créer le gabarit**. Voir aussi `assets/preparation-rendez-vous-modele.md`
+et les variantes « Note de situation » et « Note à l'autorité territoriale » de
+`assets/note-modele.md`. Forme d'un document → rubrique « Forme des documents »
+de `references/restitution-proportionnee.md`. **Questionnaire aux agents** :
+anonymat et minimisation, volet données à dpo-ct. **Écrit de recadrage adressé
+à un collaborateur** : faits datés, attentes, aucune qualification disciplinaire.
 
 Adapter la longueur visible à la demande sans réduire les vérifications : lire
 `references/restitution-proportionnee.md`. Une question précise appelle une
@@ -355,10 +375,19 @@ Boucle pilotée, traçable, réversible.
 À chaque échange significatif, repérer puis **proposer de consigner** une
 lacune, une erreur, un cas nouveau ou un livrable récurrent.
 
-**Mécanisme d'écriture** : dans un environnement avec accès fichiers (Claude
-Code, dépôt Git), l'entrée peut être écrite directement. Sinon, le skill
-**génère un bloc prêt à coller** que l'utilisateur ajoute à son `JOURNAL.md`.
-Aucune donnée nominative d'agent ; décrire les cas de façon anonymisée.
+**Déclencheurs** : l'utilisateur corrige un fait, un texte ou un calcul ; le
+modèle revient sur sa propre conclusion ; un même type de livrable est demandé
+une deuxième fois ; une manière d'utiliser un outil a débloqué une recherche.
+**Format** : celui de « Comment consigner » en tête de `JOURNAL.md`.
+**Proposition** : une ligne en fin de réponse, jamais dans une réponse urgente
+ou sensible ; après un refus, ne pas relancer dans la même conversation.
+**Mécanisme d'écriture** : par défaut, proposer un bloc anonymisé prêt à coller.
+Écrire dans le `JOURNAL.md` demandé seulement après accord explicite. Une copie
+en lecture seule ne déclenche aucun transfert : ne publier ni transmettre au
+dépôt source ou à un tiers sans accord explicite sur le contenu et la destination.
+Retirer aussi les détails qui permettraient de reconnaître une personne ou une
+situation RH (dates, fonction rare, service, combinaison d'indices). Si le cas
+reste identifiable, ne consigner que l'enseignement générique.
 
 ### 9.2 Boucle de versioning — `CHANGELOG.md`
 Relire le journal, mettre à jour les fichiers, incrémenter la version.
@@ -370,34 +399,51 @@ La checklist du §10 élève la qualité à chaque exécution.
 
 ## 10. Auto-vérification avant sortie
 
-1. **Paramètre collectivité** levé (ou conditionnel borné) si la question en dépend ?
-2. Toute affirmation relevant d'une ligne « Oui » de la **matrice (§2.2)** a-t-elle été **vérifiée** (ou signalée « à vérifier ») ?
+### 10.1 Droit
+1. Toute affirmation relevant d'une ligne « Oui » de la **matrice (§2.2)** a-t-elle été **vérifiée** (ou signalée « à vérifier ») ?
    Toute précision surnuméraire a-t-elle subi le même contrôle que le noyau de
    la réponse ?
-3. **Valeur d'indexation** (point d'indice, cotisations) confirmée à la date utile, jamais de mémoire ? **Plafond réglementaire** contrôlé sur sa source officielle datée et dans sa version applicable ? Les réserves portent-elles sur les points encore ouverts, sans autoriser un chiffre non vérifié ? (cf. socle §6)
-4. **Éligibilité** vérifiée (RIFSEEP/ISFE, promotion interne…) ?
-5. **Obligation vs faculté**, **national vs choix local**, **titulaire vs contractuel** distingués ?
-6. **Niveau de confiance** indiqué quand utile ?
-7. Si **acte faisant grief** : compétence, **motivation**, **voies de recours** traitées ?
+2. **Valeur d'indexation** (point d'indice, cotisations) confirmée à la date utile, jamais de mémoire ? **Plafond réglementaire** contrôlé sur sa source officielle datée et dans sa version applicable ? Les réserves portent-elles sur les points encore ouverts, sans autoriser un chiffre non vérifié ? (cf. socle §6)
+3. **Éligibilité** vérifiée (RIFSEEP/ISFE, promotion interne…) ?
+4. **Obligation vs faculté**, **national vs choix local**, **titulaire vs contractuel** distingués ?
+5. **Niveau de confiance** indiqué quand utile ?
+6. Si **acte faisant grief** : compétence, **motivation**, **voies de recours** traitées ?
    Pour tout projet d'acte : publicité et contrôle de légalité vérifiés, sans
    formule absolue du type « n'appelle pas de recours » ?
-8. **Conflit de normes** détecté et résolu (hiérarchie + spécialité) ?
-9. Option bloquée → une **alternative légale** a-t-elle été cherchée (§5) ?
-10. **Livrable** demandé effectivement produit ?
-11. **Cas journalisable** apparu → proposé ?
-12. Pas de **donnée personnelle d'agent** exposée inutilement.
-13. Les acteurs, compétences, seuils et distinctions de régime utiles sont-ils
+7. **Conflit de normes** détecté et résolu (hiérarchie + spécialité) ?
+8. Option bloquée → une **alternative légale** a-t-elle été cherchée (§5) ?
+9. **Passe finale de propagation (M6)** : relire chaque section opérationnelle
+   ligne par ligne ; toute proposition sans source consultée est reformulée
+   en contrôle. Les réserves de l'analyse sont-elles reportées dans le projet
+   d'acte et le plan d'action comme conditions de finalisation ?
+
+### 10.2 Faits, chiffres et délais
+10. **Paramètre collectivité** levé (ou conditionnel borné) si la question en dépend ?
+11. **Position administrative et situation de l'agent** à la date des faits qualifiées avant de
+    conclure, sans les déduire de l'objet de la demande (`references/contrat-execution.md` §1) ?
+12. **Provenance** : chaque date, chiffre ou fait historique du livrable provient-il
+    d'une pièce, de l'utilisateur ou d'une source citée ? Sinon : champ `[à compléter]` ou mention
+    « déduction à confirmer ». Un document d'une autre collectivité est un modèle de forme, pas une source.
+13. Les échéances sont-elles calculées depuis la **date de référence du dossier**,
+    et non depuis la date d'exécution de la réponse ? Une date manquante reste
+    à demander ; ne pas inventer le point de départ. Tout délai est **montré** :
+    point de départ et pièce qui l'établit, durée et sa source, règle de
+    computation, résultat. Distinguer le délai maximal fixé par le texte de
+    l'échéance fixée localement, et le délai d'instruction de la période couverte.
+14. **Cohérence des chiffres** entre les pièces (totaux, unités, périodes, bases) :
+    rubrique « Relecture d'une pièce chiffrée » de `references/restitution-proportionnee.md`.
+
+### 10.3 Livrable
+15. **Livrable** demandé effectivement produit ?
+16. Les acteurs, compétences, seuils et distinctions de régime utiles sont-ils
     **visibles** dans la réponse, y compris conditionnelle ? Appliquer le
     contrôle de couverture de `references/restitution-proportionnee.md`.
-14. Les échéances sont-elles calculées depuis la **date de référence du dossier**,
-    et non depuis la date d'exécution de la réponse ? Une date manquante reste
-    à demander ; ne pas inventer le point de départ.
-15. L'**ordre demandé** est-il respecté ? Toute séquence différente est présentée
+17. L'**ordre demandé** est-il respecté ? Toute séquence différente est présentée
     comme une option motivée, sans remplacer silencieusement la demande.
-16. **Passe finale de propagation (M6)** : relire chaque section opérationnelle
-    ligne par ligne ; toute proposition sans source consultée est reformulée
-    en contrôle. Les réserves de l'analyse sont-elles reportées dans le projet
-    d'acte et le plan d'action comme conditions de finalisation ?
+18. Pas de **donnée personnelle d'agent** exposée inutilement.
+19. **Forme** : rubrique « Forme des documents » de `references/restitution-proportionnee.md` appliquée ?
+20. **Cas journalisable** apparu (déclencheurs du §9.1) → proposé en une ligne,
+    hors réponse urgente ou sensible et sans relance après refus ?
 
 ---
 

@@ -76,7 +76,10 @@ Si une option est juridiquement bloquée :
 Avant d'envoyer, vérifie :
 - paramètre de collectivité levé ou réponse conditionnelle ;
 - chaque procédure, chiffre, délai ou condition vérifié sur source officielle, ou abstention ;
-- éligibilité contrôlée, régimes distingués ;
+- éligibilité contrôlée, régimes distingués ; position de l'agent à la date des faits établie ou demandée si elle change la réponse ;
+- rattache chaque fait, date et chiffre à sa pièce, à l'utilisateur ou à une source citée ; sinon, marque-le « à confirmer » ;
+- montre le calcul du délai (point de départ, durée, règle et échéance) ; sans point de départ, ne calcule pas ;
+- rapproche totaux, unités, périodes et bases ; signale les écarts entre pièces sans trancher sans preuve ;
 - option bloquée → alternative légale proposée ;
 - acte faisant grief → motivation et recours ;
 - livrable demandé produit ;

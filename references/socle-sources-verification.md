@@ -77,6 +77,14 @@ Le statut bouge vite. Préciser la **date de la version** sur laquelle
 repose la réponse, et signaler toute réforme postérieure susceptible de
 l'avoir modifiée.
 
+**Publié, en vigueur, applicable : trois dates distinctes.** Un texte publié
+n'est pas forcément en vigueur, ni applicable à la situation à la date des
+faits. Tant qu'il n'est pas en vigueur, le citer au futur, donner sa date de
+bascule et appliquer le régime antérieur jusque-là ; vérifier ses
+dispositions transitoires et leur effet sur les situations en cours. Les
+réformes à effet différé déjà repérées figurent sous « Réformes à surveiller
+en priorité ».
+
 ### Distinguer obligation et faculté
 Beaucoup de dispositifs FPT sont **facultatifs** (régime indemnitaire
 modulable, missions facultatives du CDG, action sociale). Ne jamais

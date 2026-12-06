@@ -13,6 +13,8 @@
 ```
 [COLLECTIVITÉ — en-tête]
 
+[En-tête de séance — selon l'usage local, souvent ajouté par le service des
+assemblées :]
 DÉLIBÉRATION N° [numéro] — séance du [date]
 Objet : [objet : institution du régime indemnitaire … / adoption des LDG /
         création d'emploi / …]
@@ -39,9 +41,20 @@ Article 2 — [date d'effet ; crédits inscrits au budget, chapitre 012].
 Article 3 — [autorise l'autorité territoriale à prendre les actes individuels
    d'application (arrêtés)].
 
+[Bloc de vote — selon l'usage local, souvent ajouté par le service des
+assemblées :]
 [Adopté à … / Pour : … Contre : … Abstentions : …]
 Fait à [lieu], le [date]. [Signature]
 ```
+
+---
+
+**Variante « projet commençant à l'objet »** : quand le service des assemblées
+ajoute l'en-tête de séance et le bloc de vote, le projet de la DRH commence à
+`Objet :` et s'arrête au dernier article. Pour l'en-tête, le bloc de vote, la
+place des références et les conventions d'écriture, lire la rubrique « Forme des
+documents » de la fiche profil (`fiche-profil-collectivite.md`) ; à défaut, la
+demander.
 
 ---
 

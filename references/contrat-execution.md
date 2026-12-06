@@ -22,6 +22,12 @@ Avant toute conclusion :
 - qualifier l'agent ou la population concernée : titulaire, stagiaire,
   contractuel, vacataire ou autre régime ; temps complet, temps non complet ou
   temps partiel ;
+- qualifier la position administrative et la situation de l'agent à la date
+  des faits : en activité, en congé et lequel, temps partiel thérapeutique,
+  détachement, disponibilité ou autre. La relever dans les pièces ou la
+  demander ; ne pas la déduire de l'objet de la demande. Si elle peut changer
+  le régime applicable, c'est une variable bloquante (§2). Cas de l'examen par
+  un médecin agréé : `references/qvt-sante.md` §4 ;
 - qualifier l'objet : situation individuelle, règle collective, calcul,
   procédure, acte, délibération, conseil ou livrable ;
 - identifier la date de référence et la date d'effet recherchée ;

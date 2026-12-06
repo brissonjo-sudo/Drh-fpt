@@ -2,6 +2,65 @@
 
 Format : versionnage sémantique MAJEUR.MINEUR.PATCH.
 
+## [Non publié] — v0.9.0
+
+Retour d'expérience terrain (07/12/2026) : méthode, forme des livrables et
+gabarits. Aucune règle de droit de fond ajoutée ; aucune campagne
+comportementale : non qualifié. La version déclarée reste 0.8.0.
+
+### Modifié (auto-vérification et journal)
+- Journal : bloc anonymisé par défaut ; accord explicite avant écriture ou
+  transfert et retrait des indices indirectement identifiants.
+- Copilot : contrôle final aligné sur la qualification de la position de
+  l'agent, la provenance des faits, le calcul du délai et le rapprochement des
+  chiffres. Aucun essai comportemental lancé.
+- `SKILL.md` §10 : checklist réorganisée en trois blocs — Droit ; Faits,
+  chiffres et délais ; Livrable. Les seize contrôles existants sont repris
+  sans changement de fond et renumérotés. Quatre contrôles nouveaux :
+  position administrative et situation de l'agent à la date des faits ;
+  provenance de chaque date, chiffre ou fait du livrable ; cohérence des
+  chiffres entre pièces ; forme du document. Le contrôle des échéances
+  exige désormais un délai montré (point de départ et pièce, durée et
+  source, computation, résultat) et distingue délai fixé par le texte et
+  échéance locale, délai d'instruction et période couverte.
+- `SKILL.md` §9.1 : déclencheurs explicites du journal des cas, proposition
+  en une ligne hors réponse urgente ou sensible, pas de relance après
+  refus, transmission au dépôt source depuis une copie en lecture seule.
+- `SKILL.md` §6.1 : rubriques complémentaires du profil remplies au fil des
+  conversations ; valeur issue d'une recherche web inscrite « à confirmer »
+  avec source et date.
+
+### Ajouté (forme des documents et gabarits)
+- `references/restitution-proportionnee.md` : rubriques « Forme des
+  documents » (document fourni, éléments à vérifier marqués, version courte
+  et dossier détaillé, accessibilité, métadonnées) et « Relecture d'une
+  pièce chiffrée ».
+- `assets/fiche-profil-collectivite.md` : complément de profil (instances,
+  centre de gestion, établissements rattachés, outils, forme des documents,
+  échéances structurantes), sans donnée nominative.
+- `assets/note-modele.md` : variantes « Note de situation » et « Note à
+  l'autorité territoriale ». `assets/courrier-modele.md` : check-list de la
+  note de service. `assets/deliberation-modele.md` : en-tête de séance et
+  bloc de vote selon l'usage local, variante commençant à l'objet.
+- **Gabarit** `assets/preparation-rendez-vous-modele.md`, enregistré dans le
+  bundle, le chargeur de contexte, la fiche Copilot 04 et le README.
+
+### Ajouté (qualification, sources, routage)
+- `references/contrat-execution.md` §1 : position administrative et
+  situation de l'agent à la date des faits, à relever ou à demander, jamais
+  déduite de l'objet de la demande.
+- `references/socle-sources-verification.md` §3 : « publié, en vigueur,
+  applicable : trois dates distinctes ».
+- `SKILL.md` §7 : renvois entre rôles pour les dossiers mixtes (données
+  d'agents, outil, réorganisation d'un service de police municipale,
+  remboursements sur rémunérations). §8 : garde-fous du questionnaire aux
+  agents et de l'écrit de recadrage. §1 : indemnités et frais des élus
+  déclarés hors périmètre.
+
+### Journal
+- `JOURNAL.md` : deux entrées du 07/12/2026, l'une intégrée ici, l'autre
+  recensant les lacunes de fond restant à traiter par branche.
+
 ## [0.8.0] — 2026-11-24 — Candidate non publiée — Mobilité, registre d'identifiants, prémisses
 
 Mineure : un module et une référence s'ajoutent. Reprend les entrées
