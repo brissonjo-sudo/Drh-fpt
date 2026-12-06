@@ -39,3 +39,39 @@
 - [ ] [Références confirmées en source primaire.]
 - [ ] [Valeurs volatiles vérifiées à la date utile.]
 - [ ] [Avis d'instance requis identifié.]
+
+> **Diffusion** : document susceptible de circuler, donc aucune situation
+> individuelle identifiable (agent nommé ou reconnaissable).
+
+---
+
+## Variante — Note de situation
+
+> Après un incident ou un dysfonctionnement. Décrit sans qualifier : pas de
+> qualification disciplinaire des responsabilités. Champs `[ ]`.
+
+**NOTE DE SITUATION** — **Objet** : [incident / dysfonctionnement] — **Date** : [date]
+
+1. **Chronologie** : [faits datés, chacun rattaché à sa pièce.]
+2. **Établi / à confirmer** : [faits établis par pièce ; faits restant à confirmer, avec la pièce attendue.]
+3. **Responsabilités** : [rôles et circuit en cause, décrits sans qualification disciplinaire ni nom d'agent.]
+4. **Régularisation** : [ce qui est corrigé, pour qui, à quelle date ; points restant à traiter.]
+5. **Mesures correctives** : [contrôle, procédure, formation ; pilote et échéance.]
+
+---
+
+## Variante — Note à l'autorité territoriale
+
+> Synthèse d'**une page**, détail en annexe. Champs `[ ]`.
+
+**NOTE À [Maire / élu délégué]** — **Objet** : [question en une ligne] — **Date** : [date]
+
+1. **Synthèse** : [enjeu, recommandation, décision attendue — une page.]
+2. **Hypothèses** :
+
+| Hypothèse | Valeur / effet | Degré de certitude |
+|-----------|----------------|--------------------|
+| [ ] | [ ] | [acquis / décision de la collectivité / potentiel] |
+
+3. **Points susceptibles d'être contestés** : [objections prévisibles et éléments de réponse.]
+4. **Choix soumis à validation** : [choix faits par défaut à valider par l'autorité.]

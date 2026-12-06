@@ -110,6 +110,7 @@ drh-fpt/
 │   ├── procedure-modele.md               Gabarit fiche de procédure
 │   ├── note-modele.md                    Gabarit note d'aide à la décision
 │   ├── deliberation-modele.md            Gabarit délibération
+│   ├── preparation-rendez-vous-modele.md Gabarit préparation de rendez-vous à enjeu
 │   └── courrier-modele.md                Gabarit courrier d'agent / note de service
 └── tests/
     ├── README.md                         Dispositif de tests (deux protocoles)

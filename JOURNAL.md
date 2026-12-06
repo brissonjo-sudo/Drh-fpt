@@ -22,6 +22,65 @@ Une entrée par cas, au format ci-dessous.
 
 ## Entrées
 
+### 2026-12-07 — Retour d'expérience terrain : méthode, forme et gabarits
+- Type : erreur + lacune + livrable récurrent
+- Branche : socle (transversal) + communication-interne
+- Contexte (anonymisé) : revue de plusieurs semaines d'usage réel par une
+  direction des ressources humaines de collectivité de plus de 350 agents,
+  sans cas d'agent repris ; relevé des corrections apportées par
+  l'utilisateur et des livrables demandés plusieurs fois.
+- Constat : les erreurs corrigées par l'utilisateur portaient rarement sur
+  le droit : fait ou date déduits puis présentés comme acquis, position de
+  l'agent non qualifiée avant de conclure, délai mal calculé, chiffres non
+  rapprochés entre pièces. Les règles existaient, formulées pour les textes
+  et placées loin de la checklist du §10. Le journal n'a été proposé qu'à
+  la demande. La fiche profil ne portait pas ce qui a réellement servi
+  (instances, périmètre du centre de gestion, outils, forme des documents).
+  Aucune règle de forme (dernier fichier reçu, version courte, éléments à
+  vérifier marqués), aucun gabarit de note de situation, de note à
+  l'autorité territoriale ni de préparation de rendez-vous.
+- Action proposée : §10 en trois blocs avec quatre contrôles nouveaux ;
+  déclencheurs du journal (§9.1) ; fiche profil enrichie (§6.1 et
+  `assets/fiche-profil-collectivite.md`) ; rubriques « Forme des documents »
+  et « Relecture d'une pièce chiffrée » (`restitution-proportionnee.md`) ;
+  position administrative (`contrat-execution.md` §1) ; « publié, en
+  vigueur, applicable » (socle §3) ; variantes de note, check-list de la
+  note de service, délibération commençant à l'objet, gabarit de
+  préparation de rendez-vous ; renvois entre rôles (§7) ; frais des élus
+  hors périmètre (§1).
+- Statut : intégré (non publié, v0.9.0, non qualifié).
+
+### 2026-12-07 — Retour d'expérience terrain : lacunes de fond restant à traiter
+- Type : lacune
+- Branche : cst-dialogue-social + si-rh-masse-salariale + carrière-paie +
+  qvt-sante + recrutement-formation
+- Contexte (anonymisé) : même revue ; sujets pour lesquels la réponse a dû
+  être construite entièrement par recherche, la branche ne donnant ni règle
+  ni méthode. Aucune règle de droit n'est posée ici : chaque point exige une
+  lecture des textes avant intégration.
+- Constat : cst-dialogue-social : pas de gabarit de note au CST ni de base
+  sur l'avis préalable aux créations et suppressions d'emplois ; rien sur
+  les réponses écrites aux organisations syndicales (représentativité
+  asymétrique, période électorale, situation individuelle sans mandat) ;
+  pas de grille de revue d'un projet de réorganisation porté par une autre
+  direction ; élections professionnelles réduites à quelques lignes (pas de
+  calendrier rétroactif, de contrôle des listes, de modalités de vote, de
+  jour du scrutin). si-rh-masse-salariale : pas de méthode de chiffrage des
+  leviers ni de garde-fou sur les économies annoncées. carrière-paie : pas
+  de sécurisation de la paie (calendrier, éléments variables, contrôle
+  avant mandatement, conduite d'une erreur collective) ; absence constatée
+  et service non fait hors grève ; proportionnalité de la sanction, saisine
+  du conseil de discipline et note d'aide à la décision ; table des
+  autorisations spéciales d'absence. qvt-sante : délais d'instruction d'un
+  accident de service et distinction avec la période couverte ; cadre
+  d'organisation du médecin du travail ; PSC (participation de l'employeur
+  et adhésion de l'agent, contrat collectif ou labellisation).
+  recrutement-formation : contractuel de nationalité étrangère.
+- Action proposée : un lot par branche, chaque article lu par outil en
+  session et inscrit dans `references/references-verifiees.md` ; gabarits
+  associés dans `assets/` après la règle de fond.
+- Statut : à traiter.
+
 ### 2026-11-24 — Détachement d'un agent de maîtrise en police municipale
 - Type : lacune + erreur
 - Branche : carrière-paie

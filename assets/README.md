@@ -9,8 +9,9 @@ le format et les mentions obligatoires).
    Nommage : `decision-objet.md` (ex. `decision-mise-en-disponibilite.md`).
 2. **Organisation** — procédure, fiche, mode opératoire.
    Nommage : `procedure-objet.md`.
-3. **Pilotage** — note d'aide à la décision, tableau de bord, délibération.
-   Nommage : `note-objet.md`, `deliberation-objet.md`.
+3. **Pilotage** — note d'aide à la décision, tableau de bord, délibération,
+   préparation de rendez-vous.
+   Nommage : `note-objet.md`, `deliberation-objet.md`, `preparation-objet.md`.
 4. **Communication** — courrier d'agent, note de service, FAQ.
    Nommage : `courrier-objet.md`.
 
@@ -33,6 +34,7 @@ le format et les mentions obligatoires).
 | Organisation | `procedure-modele.md` | Fiche de procédure / mode opératoire |
 | Pilotage | `note-modele.md` | Note d'aide à la décision |
 | Pilotage | `deliberation-modele.md` | Délibération (avis préalable d'instance) |
+| Pilotage | `preparation-rendez-vous-modele.md` | Fiche de préparation d'un rendez-vous à enjeu |
 | Communication | `courrier-modele.md` | Courrier d'agent / note de service |
 
 Ces modèles sont **génériques** : les dupliquer sous un nom d'objet précis
