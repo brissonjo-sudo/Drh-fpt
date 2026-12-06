@@ -9,6 +9,11 @@ gabarits. Aucune règle de droit de fond ajoutée ; aucune campagne
 comportementale : non qualifié. La version déclarée reste 0.8.0.
 
 ### Modifié (auto-vérification et journal)
+- Journal : bloc anonymisé par défaut ; accord explicite avant écriture ou
+  transfert et retrait des indices indirectement identifiants.
+- Copilot : contrôle final aligné sur la qualification de la position de
+  l'agent, la provenance des faits, le calcul du délai et le rapprochement des
+  chiffres. Aucun essai comportemental lancé.
 - `SKILL.md` §10 : checklist réorganisée en trois blocs — Droit ; Faits,
   chiffres et délais ; Livrable. Les seize contrôles existants sont repris
   sans changement de fond et renumérotés. Quatre contrôles nouveaux :

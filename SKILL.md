@@ -381,11 +381,13 @@ une deuxième fois ; une manière d'utiliser un outil a débloqué une recherche
 **Format** : celui de « Comment consigner » en tête de `JOURNAL.md`.
 **Proposition** : une ligne en fin de réponse, jamais dans une réponse urgente
 ou sensible ; après un refus, ne pas relancer dans la même conversation.
-**Mécanisme d'écriture** : dans un environnement avec accès fichiers (Claude
-Code, dépôt Git), l'entrée peut être écrite directement. Sinon, le skill
-**génère un bloc prêt à coller** que l'utilisateur ajoute à son `JOURNAL.md` ;
-depuis une copie installée en lecture seule, le transmettre au dépôt source du skill.
-Aucune donnée nominative d'agent ; décrire les cas de façon anonymisée.
+**Mécanisme d'écriture** : par défaut, proposer un bloc anonymisé prêt à coller.
+Écrire dans le `JOURNAL.md` demandé seulement après accord explicite. Une copie
+en lecture seule ne déclenche aucun transfert : ne publier ni transmettre au
+dépôt source ou à un tiers sans accord explicite sur le contenu et la destination.
+Retirer aussi les détails qui permettraient de reconnaître une personne ou une
+situation RH (dates, fonction rare, service, combinaison d'indices). Si le cas
+reste identifiable, ne consigner que l'enseignement générique.
 
 ### 9.2 Boucle de versioning — `CHANGELOG.md`
 Relire le journal, mettre à jour les fichiers, incrémenter la version.

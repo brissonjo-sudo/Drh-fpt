@@ -1,9 +1,10 @@
 # Journal des cas — drh-fpt
 
 > Matière première de l'amélioration du skill. À chaque échange
-> significatif, consigner ce qui mérite d'être intégré dans une future
-> version. **Aucune donnée nominative d'agent** : décrire les cas de
-> façon anonymisée.
+> significatif, proposer de consigner ce qui mérite d'être intégré dans une
+> future version. Suivre `SKILL.md` §9.1 : accord explicite avant écriture
+> ou transfert, aucun nom ni détail permettant d'identifier une personne
+> ou une situation RH. En cas de doute, garder seulement l'enseignement générique.
 
 ## Comment consigner
 
