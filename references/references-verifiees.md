@@ -195,7 +195,7 @@ qui distingue les relations administration-agent.
 |---|---|---|---|---|---|
 | Contradictoire écarté entre l'administration et ses agents pour les décisions à motiver | CRPA, art. L121-2 | LEGIARTI000031367426 | 2016-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
 | DSN : entrée des régions, départements, communes et de leurs établissements publics au plus tard le 2022-01-01 | Ordonnance n° 2015-682 du 18 juin 2015, art. 13 | LEGIARTI000037313292 | 2018-08-12 | vérifié (lu le 2026-12-07) | si-rh-masse-salariale |
-| DSN : dates limites des régimes publics (titre lu ; contenu et annexe non rendus par l'outil) | Décret n° 2018-1048 du 28 novembre 2018 | LEGITEXT000038151838 (JORFTEXT000037662531) | version du 2018-12-01 | non vérifié | si-rh-masse-salariale |
+| DSN : dates limites d'entrée des employeurs publics, dont territoriaux | Décret n° 2018-1048 du 28 novembre 2018, art. 1 et annexe | JORFTEXT000037662531 | calendrier d'entrée 2020–2022 | vérifié (art. 1 et annexe lus au JO le 2026-12-07) | si-rh-masse-salariale |
 | Intervention en astreinte et heures supplémentaires | Décret n° 2002-60, art. 9 | LEGIARTI000006207443 | 2002-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
 
 ## 9. CST et dialogue social

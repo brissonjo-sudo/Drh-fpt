@@ -103,7 +103,10 @@ sur les suites dans les deux mois.]
       soumis au vote précisés (R254-38).
 - [ ] **Pièces** (note et annexes) aux titulaires et suppléants au plus tard
       8 jours avant (R254-39).
-- [ ] **Collège employeur** : délibération R252-37 vérifiée pour ce point.
+- [ ] **Quorum** : vérifier les deux collèges lorsque l'avis employeur est
+      recueilli sur le point. En cas de défaut dans un collège délibérant,
+      adresser la seconde convocation sous huit jours, sans changer l'ordre
+      du jour (R254-56). Distinguer ce cas du réexamen (R254-68).
 - [ ] **Chiffres** identiques d'une pièce à l'autre (effectifs, ETP,
       montants) : rubrique « Relecture d'une pièce chiffrée » de
       `references/restitution-proportionnee.md`.

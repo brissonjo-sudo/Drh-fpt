@@ -288,10 +288,16 @@ LEGIARTI000043498459, en vigueur depuis le 01/01/2023) ; consultés sur Légifra
 - **Discrétion** : toute personne participant aux travaux est tenue à la
   discrétion professionnelle sur les pièces et documents connus à cette
   occasion (R254-53).
-- **Quorum** : la moitié au moins des représentants du personnel présents à
-  l'ouverture (et la moitié des représentants de la collectivité si leur avis
-  est recueilli) ; à défaut, nouvelle convocation dans les **8 jours**, et le
-  comité siège alors quel que soit le nombre de présents (R254-56).
+- **Quorum** : à l'ouverture, au moins la moitié des représentants du
+  personnel doivent être présents ; ne pas prendre les seuls présents comme
+  dénominateur. Pour un point où l'avis des employeurs est recueilli en
+  application de R252-37, la moitié au moins de leurs représentants doivent
+  aussi être présents. Si un collège ayant voix délibérative n'atteint pas
+  le quorum, envoyer une nouvelle convocation aux membres dans les **8 jours
+  à compter de la première séance**. À la seconde séance, le comité siège
+  valablement sur le **même ordre du jour** quel que soit le nombre de
+  présents ([R254-56](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050550117),
+  relu le 07/12/2026).
 - **Vote** : seuls les représentants titulaires votent ; un suppléant n'a voix
   délibérative qu'en remplacement d'un titulaire absent (R254-58). Un membre
   qui quitte la séance est remplacé par un suppléant ou, à défaut, peut
@@ -421,9 +427,11 @@ Le calcul est de l'arithmétique ; ses paramètres juridiques doivent être
 sourcés un par un. Annoncer les hypothèses, séparer données connues et
 estimées.
 
-1. **Besoin horaire annuel** = nombre de postes à tenir simultanément ×
-   heures de couverture de chaque plage × nombre de jours couverts dans
-   l'année (données du planning).
+1. **Besoin horaire annuel** : pour chaque plage distincte, multiplier le
+   nombre de postes simultanés par la durée de la plage et ses jours de
+   couverture, puis additionner. Ne pas traiter deux plages différentes
+   comme un produit unique ; compter une relève commune seulement si elle
+   nécessite une présence simultanée.
 2. **Heures annuelles d'un agent à temps complet** = durée annuelle de
    référence retenue par la délibération locale : **1 607 heures** de travail
    effectif au maximum, hors heures supplémentaires (décret n° 2000-815,
@@ -434,12 +442,17 @@ estimées.
    l'employeur, sans pouvoir vaquer à des occupations personnelles
    (décret n° 2000-815, art. 2). L'astreinte hors intervention n'en est pas ;
    l'intervention en est (art. 5).
-4. **Temps non travaillés à déduire** (congés, ARTT, formation, absences
-   prévisibles, décharges) : aucun texte lu ne fixe leur volume dans ce
-   cadre. Les prendre dans la délibération locale et les données de la
-   collectivité, et les marquer **à vérifier** ou **estimés**.
-5. **ETP nécessaires** = besoin horaire annuel ÷ heures effectivement
-   disponibles par agent. Comparer à l'effectif proposé et à l'effectif réel.
+4. **Capacité de couverture** : si le point de départ est la durée annuelle
+   de travail effectif (étape 2), ne pas retrancher une seconde fois les
+   congés ou jours d'ARTT déjà intégrés au cycle. Retrancher uniquement les
+   heures comprises dans cette base mais indisponibles pour tenir les postes
+   (formation, décharges, absences non déjà intégrées), sans doublon avec un
+   volant de remplacement. Dater et justifier chaque hypothèse locale ;
+   distinguer le travail effectif de la disponibilité pour ce poste.
+5. **ETP nécessaires** = besoin horaire annuel ÷ heures de couverture d'un
+   ETP, si les heures sont interchangeables. Vérifier ensuite la faisabilité
+   par plage et compétence sur un planning réel : un total annuel suffisant
+   ne garantit pas la couverture de chaque relève.
 6. **Bornes du cycle** : le cycle (de la semaine à l'année) doit respecter la
    durée annuelle ; pour les agents relevant d'un régime de décompte horaire
    des heures supplémentaires, les heures au-delà des bornes du cycle sont des
