@@ -5,7 +5,8 @@
 > la version applicable à la date du dossier, avant de fonder une règle. Une
 > référence absente d'ici et non lue par outil en session se réserve ou se
 > retire : un identifiant ne se reconstitue jamais de mémoire. Le registre ne
-> couvre que la mobilité.
+> couvre que la mobilité (sections 1 à 7) et, depuis le 2026-12-07, la paie,
+> le temps de travail, les absences et la masse salariale (section 8).
 >
 > **Veille du 2026-11-24** (version 1, limitée au module
 > `references/carriere-paie/mobilite.md`). Identifiants renvoyés en session
@@ -19,8 +20,11 @@
 > **Aucune valeur chiffrée ici** (indice, durée, délai) : elles sont dans les
 > modules, avec leur date de lecture.
 >
-> **Statuts** : `vérifié (lu le 2026-11-24)` · `non vérifié` (identifiant vide,
+> **Statuts** : `vérifié (lu le AAAA-MM-JJ)` · `non vérifié` (identifiant vide,
 > ou texte non lu ; la référence reste utilisable par son objet seulement).
+>
+> **Veille du 2026-12-07** (section 8) : identifiants renvoyés en session par
+> l'API Légifrance, puis relecture indépendante le même jour.
 
 ## 1. Agents de maîtrise territoriaux
 
@@ -119,3 +123,69 @@
 | Objet | Référence | Identifiant | En vigueur depuis | Statut | Branche |
 |---|---|---|---|---|---|
 | Classement en détachement dans un corps de l'État (cité par CE 410972) | Décret n° 85-986 du 16 septembre 1985, art. 26-1 | | | non vérifié | carriere-paie/mobilite |
+
+## 8. Paie, temps de travail, absences, masse salariale
+
+| Objet | Référence | Identifiant | En vigueur depuis | Statut | Branche |
+|---|---|---|---|---|---|
+| Rémunération après service fait | CGFP, art. L711-1 | LEGIARTI000044424835 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| Définition de l'absence de service fait | CGFP, art. L711-2 | LEGIARTI000044424833 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| Trentième indivisible limité aux agents de l'État grévistes | CGFP, art. L711-3 | LEGIARTI000044424829 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| Retenue proportionnelle à la durée de la grève en FPT (principe) | CE Section, 17 juillet 2009, n° 303588 (Lebon) | CETATEXT000020871105 | décision du 2009-07-17 | vérifié (lu le 2026-12-07, relecteur) | carriere-paie/temps-fin-fonctions |
+| Retenue proportionnelle en FPT, preuve de l'absence hors grève (inédit, antérieur au CGFP) | CAA Paris, 29 mai 2019, n° 17PA20981 | CETATEXT000038534643 | décision du 2019-05-29 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| Arrêt : version antérieure (mêmes 48 h et envoi tardif) | Décret 87-602, art. 15 | LEGIARTI000045350622 | 2022-03-14 (fin 2026-08-01) | vérifié (lu le 2026-12-07, relecteur) | carriere-paie/temps-fin-fonctions |
+| Arrêt : 48 h, envoi tardif, contre-visite | Décret 87-602, art. 15 | LEGIARTI000054641709 | 2026-08-01 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| Contrôle administratif de l'arrêt | Décret 87-602, art. 26-1 | LEGIARTI000054641691 | 2026-08-01 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| ASA parentalité et événements familiaux (principe) | CGFP, art. L622-1 | LEGIARTI000051829288 | 2025-07-02 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| ASA décès d'un enfant | CGFP, art. L622-2 | LEGIARTI000047864709 | 2023-07-21 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| ASA sécurité civile | CGFP, art. L622-3 | LEGIARTI000044424972 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| ASA administrateurs de mutuelles (renvoi) | CGFP, art. L622-4 | LEGIARTI000044424970 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| ASA membres d'organismes statutaires (FPT) | CGFP, art. L622-5 | LEGIARTI000044424968 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| ASA parentalité (décret, contenu non lu) | Décret n° 2026-604 du 6 juillet 2026 | LEGITEXT000054400804 (JORFTEXT000054399653) | version du 2027-01-01 (future) | non vérifié | carriere-paie/temps-fin-fonctions |
+| Renvoi au décret 2000-815 | Décret 2001-623, art. 1 | LEGIARTI000006379388 | 2001-07-14 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| Réduction pour sujétions après avis du CST | Décret 2001-623, art. 2 | LEGIARTI000043498477 | 2023-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| Cycles par délibération après avis du CST | Décret 2001-623, art. 4 | LEGIARTI000043498472 | 2023-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| Astreintes par délibération après avis du CST | Décret 2001-623, art. 5 | LEGIARTI000043498470 | 2023-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| Permanences par délibération après avis du CST | Décret 2001-623, art. 9 | LEGIARTI000043498465 | 2023-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| Durée légale 35 h, version de 2001 (renvoi à l'art. 108 loi 84-53) | Décret 2001-623, art. 11 | LEGIARTI000006379399 | 2001-07-14 (fin 2026-08-01) | vérifié (lu le 2026-12-07, relecteur) | carriere-paie/temps-fin-fonctions |
+| Durée légale 35 h (L613-2) ; durée des TNC | Décret 2001-623, art. 11 | LEGIARTI000054089776 | 2026-08-01 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| Indemnité ou repos compensateur | Décret 2005-542, art. 1 | LEGIARTI000006241431 | 2005-05-27 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| Définitions astreinte / permanence | Décret 2005-542, art. 2 | LEGIARTI000006241432 | 2005-05-27 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| Barèmes par filière ; exclusions NAS et NBI | Décret 2005-542, art. 3 | LEGIARTI000051728018 | 2025-06-14 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| IHTS | Décret n° 2002-60 du 14 janvier 2002 | LEGITEXT000005632103 (JORFTEXT000000409758) | version du 2023-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| IHTS : bénéficiaires, contrôle automatisé | Décret 2002-60, art. 2 | LEGIARTI000006207435 | 2007-11-20 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| IHTS : repos ou paiement, non-cumul | Décret 2002-60, art. 3 | LEGIARTI000006207436 | 2002-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| IHTS : définition, heures de nuit | Décret 2002-60, art. 4 | LEGIARTI000006207437 | 2002-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| IHTS : contingent de 25 heures | Décret 2002-60, art. 6 | LEGIARTI000042562006 | 2023-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| IHTS : calcul | Décret 2002-60, art. 7 | LEGIARTI000018196586 | 2008-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| IHTS : majorations nuit, dimanche, férié | Décret 2002-60, art. 8 | LEGIARTI000006207442 | 2002-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| Astreinte non payable en heures supplémentaires | Décret 2002-60, art. 9 | LEGIARTI000006207443 | 2002-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| Liste des emplois IHTS par délibération | Décret 91-875, art. 2 | LEGIARTI000054242308 | 2026-07-01 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| Répétition des indus de rémunération | Loi n° 2000-321, art. 37-1 | LEGIARTI000042914580 | 2022-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| Prescription de l'action en recouvrement | LPF, art. L274 | LEGIARTI000042914471 | 2022-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| Titre de recettes local : recours, mentions, prescription | CGCT, art. L1617-5 | LEGIARTI000042914550 | 2022-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| Décisions défavorables à motiver | CRPA, art. L211-2 | LEGIARTI000031367505 | 2016-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| Procédure contradictoire préalable | CRPA, art. L121-1 | LEGIARTI000031367424 | 2016-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| Quotité saisissable (principe) | Code du travail, art. L3252-2 | LEGIARTI000006902878 | 2008-05-01 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| Quotité saisissable (barème 2026) | Code du travail, art. R3252-2 | LEGIARTI000053193584 | 2026-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| Retenue d'indu : décision faisant grief, compétence, mentions du titre (FPE, inédit) | CAA Versailles, 27 juin 2019, n° 16VE03592 | CETATEXT000038703438 | décision du 2019-06-27 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| Création d'emploi par l'organe délibérant | CGFP, art. L313-1 | LEGIARTI000044427026 | 2022-03-01 | vérifié (lu le 2026-12-07) | si-rh-masse-salariale |
+| Recherche de reclassement dès la suppression envisagée | CGFP, art. L542-1 | LEGIARTI000044425364 | 2022-03-01 | vérifié (lu le 2026-12-07) | si-rh-masse-salariale |
+| Suppression d'emploi après avis du CST | CGFP, art. L542-2 | LEGIARTI000044425362 | 2022-03-01 | vérifié (lu le 2026-12-07) | si-rh-masse-salariale |
+| Modification de durée d'un TNC ≠ suppression | CGFP, art. L542-3 | LEGIARTI000044425360 | 2022-03-01 | vérifié (lu le 2026-12-07) | si-rh-masse-salariale |
+| Surnombre d'un an | CGFP, art. L542-4 | LEGIARTI000044425358 | 2022-03-01 | vérifié (lu le 2026-12-07) | si-rh-masse-salariale |
+| Prise en charge CNFPT / CDG | CGFP, art. L542-6 | LEGIARTI000044425352 | 2022-03-01 | vérifié (lu le 2026-12-07) | si-rh-masse-salariale |
+| Compétences du CST | CGFP, art. L253-5 | LEGIARTI000044427240 | 2023-01-01 | vérifié (lu le 2026-12-07) | si-rh-masse-salariale |
+| Caractère exécutoire des actes communaux | CGCT, art. L2131-1 | LEGIARTI000044190563 | 2022-07-01 | vérifié (lu le 2026-12-07) | si-rh-masse-salariale |
+| DSN : obligation et régularisation | CSS, art. L133-5-3 | LEGIARTI000051287164 | 2025-02-28 | vérifié (lu le 2026-12-07) | si-rh-masse-salariale |
+| DSN : échéance mensuelle et événements | CSS, art. R133-14 | LEGIARTI000054167679 | 2026-07-01 | vérifié (lu le 2026-12-07) | si-rh-masse-salariale |
+| Échéances du 5 ou du 15 | CSS, art. R243-6 | LEGIARTI000034668597 | 2018-01-01 | vérifié (lu le 2026-12-07) | si-rh-masse-salariale |
+| Pénalité DSN (plafond) | CSS, art. L133-5-4 | LEGIARTI000041395197 | 2020-01-01 | vérifié (lu le 2026-12-07) | si-rh-masse-salariale |
+
+Relecture complémentaire du 07/12/2026 : le champ territorial de la DSN est
+établi par l'[ordonnance 2015-682, art. 13](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000037313292/)
+et le [décret 2018-1048, art. 1 et annexe](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037662531) ;
+réserve maintenue sur l'échéance mensuelle et les pénalités applicables.
+Contradictoire : lire avec L121-1 le dernier alinéa de
+[L121-2 CRPA](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031367426),
+qui distingue les relations administration-agent.

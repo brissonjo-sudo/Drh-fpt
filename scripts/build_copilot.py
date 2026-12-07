@@ -33,6 +33,7 @@ FICHES = [
     ("04", "Gabarits de livrables",
      ["assets/decision-modele.md", "assets/deliberation-modele.md", "assets/courrier-modele.md",
       "assets/note-modele.md", "assets/procedure-modele.md",
+      "assets/procedure-absence-constatee.md",
       "assets/preparation-rendez-vous-modele.md"], "gabarits-livrables"),
     ("05", "Carrière et paie : règles communes", ["references/carriere-paie.md"], "carriere-paie-regles-communes"),
     ("06", "Carrière : statut, carrière, discipline et mobilité",

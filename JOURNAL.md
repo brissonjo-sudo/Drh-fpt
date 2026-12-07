@@ -23,6 +23,31 @@ Une entrée par cas, au format ci-dessous.
 
 ## Entrées
 
+### 2026-12-07 — Paie, temps, absences, masse salariale : lot de fond
+- Type : lacune + erreur
+- Branche : si-rh-masse-salariale + carrière-paie
+- Contexte (anonymisé) : suite de la revue d'usage du même jour ; cas types
+  d'une note de réduction de la masse salariale d'une direction, d'une
+  erreur de paie collective suivie de titres de recettes, et d'absences
+  non signalées par l'encadrement.
+- Constat : la branche masse salariale définissait les notions sans méthode
+  de chiffrage ni garde-fou ; rien sur la sécurisation de la paie ni sur la
+  conduite d'une erreur collective ; le service non fait n'était traité que
+  pour la grève, et le §5.12 étendait à tort le trentième indivisible à
+  toute absence dans la fonction publique de l'État. La relecture
+  indépendante a corrigé douze points du premier jet, dont le fondement de
+  la retenue proportionnelle (décision de Section publiée, déjà citée dans
+  le fichier, et non la seule décision inédite) et les faits de la décision
+  inédite.
+- Action proposée : voir CHANGELOG. Restent à traiter, faute de texte lu :
+  table des autorisations spéciales d'absence du décret n° 2026-604 ;
+  application de la déclaration sociale nominative aux employeurs publics,
+  échéance et pénalités ; base brut ou net d'un indu, quotité saisissable,
+  remise gracieuse ; barèmes d'astreinte ; durée annuelle de référence et
+  garanties minimales à relire ; arrêt de travail des contractuels ; jour
+  de carence.
+- Statut : intégré (non publié, v0.9.0, non qualifié) ; reliquat à traiter.
+
 ### 2026-12-07 — Retour d'expérience terrain : méthode, forme et gabarits
 - Type : erreur + lacune + livrable récurrent
 - Branche : socle (transversal) + communication-interne

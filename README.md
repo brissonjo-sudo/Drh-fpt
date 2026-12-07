@@ -108,6 +108,7 @@ drh-fpt/
 │   ├── fiche-profil-collectivite.md      Profil de collectivité (cadrage d'ouverture)
 │   ├── decision-modele.md                Gabarit arrêté / décision individuelle
 │   ├── procedure-modele.md               Gabarit fiche de procédure
+│   ├── procedure-absence-constatee.md    Procédure absence constatée et service non fait
 │   ├── note-modele.md                    Gabarit note d'aide à la décision
 │   ├── deliberation-modele.md            Gabarit délibération
 │   ├── preparation-rendez-vous-modele.md Gabarit préparation de rendez-vous à enjeu

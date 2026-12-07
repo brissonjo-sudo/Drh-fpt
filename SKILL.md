@@ -350,7 +350,8 @@ Produits à la demande, **classés par niveau** (le niveau guide le format) :
 4. **Communication** — courrier, note de service, FAQ.
 
 Gabarits et éléments obligatoires par type → `assets/`. Quand un livrable
-revient, **proposer d'en créer le gabarit**. Voir aussi `assets/preparation-rendez-vous-modele.md`
+revient, **proposer d'en créer le gabarit**. Voir aussi `assets/preparation-rendez-vous-modele.md`,
+`assets/procedure-absence-constatee.md`
 et les variantes « Note de situation » et « Note à l'autorité territoriale » de
 `assets/note-modele.md`. Forme d'un document → rubrique « Forme des documents »
 de `references/restitution-proportionnee.md`. **Questionnaire aux agents** :
