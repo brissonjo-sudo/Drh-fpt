@@ -35,7 +35,7 @@ Une entrée par cas, au format ci-dessous.
   preuve) ; aucun gabarit de note aux agents sur ce thème.
 - Action proposée : §5.2.1 de statut-garanties, §5.5.6 de statut-discipline,
   gabarit `assets/note-agents-enregistrements.md`, renvoi §7 complété.
-- Statut : intégré (non publié, v0.9.0)
+- Statut : intégré (0.9.0, non qualifié)
 
 ### 2026-12-07 — Enregistrements au travail : points non tranchés
 - Type : lacune
@@ -83,7 +83,7 @@ Une entrée par cas, au format ci-dessous.
   public pour l'autorisation de travail ; montants de référence et décrets
   d'octobre 2026 de la protection sociale complémentaire ; ambiguïté du III
   de l'art. 6 de la loi 2025-1251.
-- Statut : intégré (non publié, v0.9.0, non qualifié) ; reliquat à traiter.
+- Statut : intégré (0.9.0, non qualifié) ; reliquat à traiter.
 
 ### 2026-12-07 — CST et dialogue social : lot de fond
 - Type : lacune + erreur + livrable récurrent
@@ -107,7 +107,7 @@ Une entrée par cas, au format ci-dessous.
   rapport de suppression d'emploi et sort d'un contractuel ; dérogations
   aux garanties minimales propres à une filière ; journée de solidarité ;
   élections professionnelles (§5.2, après le scrutin).
-- Statut : intégré (non publié, v0.9.0, non qualifié) ; reliquat à traiter.
+- Statut : intégré (0.9.0, non qualifié) ; reliquat à traiter.
 
 ### 2026-12-07 — Paie, temps, absences, masse salariale : lot de fond
 - Type : lacune + erreur
@@ -132,7 +132,7 @@ Une entrée par cas, au format ci-dessous.
   remise gracieuse ; barèmes d'astreinte ; durée annuelle de référence et
   garanties minimales à relire ; arrêt de travail des contractuels ; jour
   de carence.
-- Statut : intégré (non publié, v0.9.0, non qualifié) ; reliquat à traiter.
+- Statut : intégré (0.9.0, non qualifié) ; reliquat à traiter.
 
 ### 2026-12-07 — Retour d'expérience terrain : méthode, forme et gabarits
 - Type : erreur + lacune + livrable récurrent
@@ -160,7 +160,7 @@ Une entrée par cas, au format ci-dessous.
   note de service, délibération commençant à l'objet, gabarit de
   préparation de rendez-vous ; renvois entre rôles (§7) ; frais des élus
   hors périmètre (§1).
-- Statut : intégré (non publié, v0.9.0, non qualifié).
+- Statut : intégré (0.9.0, non qualifié).
 
 ### 2026-12-07 — Retour d'expérience terrain : lacunes de fond restant à traiter
 - Type : lacune
