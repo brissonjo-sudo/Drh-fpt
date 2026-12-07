@@ -2,7 +2,13 @@
 
 Format : versionnage sémantique MAJEUR.MINEUR.PATCH.
 
-## [Non publié] — v0.9.0
+## [0.9.0] — 2026-12-07 — Candidate non publiée — Retour d'usage : contrôle final, dialogue social, paie, discipline, santé, enregistrements
+
+Mineure : six gabarits et plusieurs sections s'ajoutent, sans rupture.
+Reprend les entrées « Non publié — v0.9.0 » du 07/12/2026, issues d'une
+revue de sept semaines d'usage. Règles de fond lues par outil sur
+Légifrance les 06 et 07/12/2026, puis relues deux fois. Aucune campagne
+comportementale : non qualifiée.
 
 Retour d'expérience terrain (07/12/2026) : méthode, forme des livrables et
 gabarits. Aucune règle de droit de fond ajoutée ; aucune campagne
