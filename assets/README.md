@@ -35,6 +35,7 @@ le format et les mentions obligatoires).
 | Organisation | `procedure-absence-constatee.md` | Absence constatée et retenue pour service non fait |
 | Pilotage | `note-modele.md` | Note d'aide à la décision |
 | Pilotage | `note-cst-modele.md` | Note (rapport) présentée au comité social territorial |
+| Pilotage | `note-sanction-disciplinaire.md` | Note d'aide à la décision sur le choix d'une sanction (diffusion restreinte) |
 | Pilotage | `deliberation-modele.md` | Délibération (avis préalable d'instance) |
 | Pilotage | `preparation-rendez-vous-modele.md` | Fiche de préparation d'un rendez-vous à enjeu |
 | Communication | `courrier-modele.md` | Courrier d'agent / note de service |

@@ -38,10 +38,14 @@ de changement.
 - Certaines productions RH doivent être **portées à la connaissance des agents**
   (ex. **LDG**, **RSU**, dispositifs **PSC**). La communication interne est le
   vecteur de cette obligation : vérifier ce qui doit être diffusé et selon
-  quelles modalités. Exemple d'actualité immédiate : la **participation
-  employeur PSC santé** est obligatoire depuis le **1er janvier 2026**
-  (ordonnance n° 2021-175, décret n° 2022-581) — sujet de communication
-  interne à traiter sans délai s'il ne l'a pas déjà été.
+  quelles modalités. Exemple d'actualité immédiate : la **participation de
+  l'employeur** à la PSC santé est obligatoire depuis le **1er janvier 2026**
+  (CGFP L827-10 ; ordonnance n° 2021-175, art. 4, I, 3°, version du
+  31/12/2025, consultée sur Légifrance le 07/12/2026), sous la réserve des
+  conventions de participation en cours au 1er janvier 2022 ; l'adhésion de
+  l'agent en santé reste facultative sauf accord (voir `references/qvt-sante.md` §5.6)
+  — sujet de communication interne à traiter sans délai s'il ne l'a pas
+  déjà été.
 
 ### 5.3 Marque employeur et supports
 - **Marque employeur** : attractivité, fidélisation, valorisation des métiers

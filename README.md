@@ -111,6 +111,7 @@ drh-fpt/
 │   ├── procedure-absence-constatee.md    Procédure absence constatée et service non fait
 │   ├── note-modele.md                    Gabarit note d'aide à la décision
 │   ├── note-cst-modele.md                Gabarit note au comité social territorial
+│   ├── note-sanction-disciplinaire.md    Gabarit note sur le choix d'une sanction disciplinaire
 │   ├── courrier-organisations-syndicales-modele.md  Gabarit réponse à une organisation syndicale
 │   ├── deliberation-modele.md            Gabarit délibération
 │   ├── preparation-rendez-vous-modele.md Gabarit préparation de rendez-vous à enjeu

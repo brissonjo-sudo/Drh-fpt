@@ -122,12 +122,14 @@ usage en acte :
 - **Protection sociale complémentaire (PSC)** — participation employeur
   prévoyance puis santé, calendrier progressif. Prévoyance : adhésion
   obligatoire aux garanties minimales du contrat collectif (loi
-  n° 2025-1251 du 22 décembre 2025, CGFP L827-6 et L827-11, en vigueur
-  depuis le 24/12/2025) ; décrets d'application n° 2026-986 et 2026-987 du
-  23 octobre 2026 (JO du 24/10/2026), applicables au 1er janvier 2029 ou
-  au terme de la convention de participation en cours. Jusque-là, le
-  chapitre Ier du décret n° 2022-581 reste applicable. Décrets lus en
-  partie seulement : relire le JORF avant toute citation.
+  n° 2025-1251 du 22 décembre 2025, CGFP L827-6 et L827-11, version
+  affichée depuis le 24/12/2025) ; décrets d'application n° 2026-986 et
+  2026-987 du 23 octobre 2026 (JO du 24/10/2026). L'application dans le
+  temps est réglée par l'art. 6 de la loi et dépend du terme de la
+  convention de participation en cours : lire `references/qvt-sante.md`
+  §5.6 avant de donner une date (participation de l'employeur et adhésion
+  de l'agent y sont distinguées). Décrets non relus le 07/12/2026 :
+  relire le JORF avant toute citation.
 - **RIFSEEP** — montants, groupes de fonctions, cadres d'emplois éligibles.
 - **Contractuels** — cas de recours élargis depuis la loi de
   transformation de la fonction publique (2019).

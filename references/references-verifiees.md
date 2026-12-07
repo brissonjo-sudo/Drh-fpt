@@ -7,7 +7,8 @@
 > retire : un identifiant ne se reconstitue jamais de mémoire. Le registre ne
 > couvre que la mobilité (sections 1 à 7) et, depuis le 2026-12-07, la paie,
 > le temps de travail, les absences et la masse salariale (section 8), le CST
-> et le dialogue social (section 9).
+> et le dialogue social (section 9), la discipline, la santé au travail, le
+> recrutement et la protection sociale complémentaire (section 10).
 >
 > **Veille du 2026-11-24** (version 1, limitée au module
 > `references/carriere-paie/mobilite.md`). Identifiants renvoyés en session
@@ -24,7 +25,7 @@
 > **Statuts** : `vérifié (lu le AAAA-MM-JJ)` · `non vérifié` (identifiant vide,
 > ou texte non lu ; la référence reste utilisable par son objet seulement).
 >
-> **Veille du 2026-12-07** (sections 8 et 9) : identifiants renvoyés en session par
+> **Veille du 2026-12-07** (sections 8 à 10) : identifiants renvoyés en session par
 > l'API Légifrance, puis relecture indépendante le même jour.
 
 ## 1. Agents de maîtrise territoriaux
@@ -304,3 +305,108 @@ qui distingue les relations administration-agent.
 Relecture indépendante du 2026-12-07 : libellés L542-5, R213-46, R213-65 et décret 2001-623 art. 4 précisés ; identifiants inchangés.
 
 R253-7 a connu quatre versions depuis le 2025-02-01 : relire la version applicable.
+
+## 10. Discipline, santé au travail, recrutement, protection sociale complémentaire
+
+| Objet | Référence | Identifiant | En vigueur depuis | Statut | Branche |
+|---|---|---|---|---|---|
+| Procédure disciplinaire FPT | Décret n° 89-677 du 18 septembre 1989 | LEGITEXT000006067268 (JORFTEXT000000335719) | version du 2025-12-11 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Conseil de discipline, formation de la CAP | Décret 89-677, art. 1 | LEGIARTI000053007818 | 2025-12-11 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Convocation par le président, frais, autorité ne siégeant pas | Décret 89-677, art. 3 | LEGIARTI000006372222 | 1996-12-03 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Information de l'agent, dossier, conseils | Décret 89-677, art. 4 | LEGIARTI000053007836 | 2025-12-11 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Communication du rapport de saisine | Décret 89-677, art. 5 | LEGIARTI000053007831 | 2025-12-11 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Convocation 15 jours, LRAR, droits devant le conseil | Décret 89-677, art. 6 | LEGIARTI000006372226 | 1989-09-19 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Convocation et droits de l'autorité territoriale | Décret 89-677, art. 7 | LEGIARTI000006372227 | 1989-09-19 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Report unique par partie | Décret 89-677, art. 8 | LEGIARTI000006372228 | 1989-09-19 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Déroulement de la séance, huis clos, enquête | Décret 89-677, art. 9 à 11 | LEGIARTI000006372229 / LEGIARTI000006372230 / LEGIARTI000006372231 | 1989-09-19 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Vote du conseil de discipline | Décret 89-677, art. 12 | LEGIARTI000006372232 | 1989-09-19 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Délai d'avis 2 mois / 1 mois si suspension ; sursis pénal | Décret 89-677, art. 13 | LEGIARTI000006372233 | 1989-09-19 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Avis communiqué, décision motivée, exécution immédiate | Décret 89-677, art. 14 | LEGIARTI000042650806 | 2020-12-10 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Ancien recours au conseil de discipline de recours (abrogé) | Décret 89-677, art. 15 | LEGIARTI000006372236 | — | abrogé (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Effacement des sanctions des 2e et 3e groupes | Décret 89-677, art. 31 | LEGIARTI000006372261 | 1989-09-19 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Échelle des sanctions des fonctionnaires | CGFP, art. L533-1 | LEGIARTI000044425388 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Radiation du tableau, sanction complémentaire | CGFP, art. L533-2 | LEGIARTI000044425386 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Délai de 3 ans, interruption pénale (abrogation différée 2029) | CGFP, art. L532-2 | LEGIARTI000044425430 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Délai de 3 ans, version future (« classement judiciaire ») | CGFP, art. L532-2 | LEGIARTI000052848508 | 2029-01-01 (vigueur différée) | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Dossier et défenseurs | CGFP, art. L532-4 | LEGIARTI000052323864 | 2025-10-01 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Conseil de discipline obligatoire hors 1er groupe ; motivation | CGFP, art. L532-5 | LEGIARTI000044425422 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Témoin s'estimant victime de discrimination | CGFP, art. L532-6 | LEGIARTI000044425420 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Quorum du conseil de discipline | CGFP, art. L532-8 | LEGIARTI000044425410 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Saisine par rapport de l'autorité territoriale | CGFP, art. L532-9 | LEGIARTI000044425408 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Témoins | CGFP, art. L532-10 | LEGIARTI000044425406 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Parité de la CAP en formation disciplinaire | CGFP, art. L532-7 | LEGIARTI000044425412 | 2022-03-01 | vérifié (relecture, lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Présidence et parité des CCP siégeant en conseil de discipline (contractuels, non la CAP) | CGFP, art. L532-11 / L532-12 | LEGIARTI000044425402 / LEGIARTI000044425400 | 2022-03-01 | vérifié (lu le 2026-12-07) ; champ corrigé en relecture | carriere-paie/statut-discipline |
+| Effacement automatique blâme et exclusion du 1er groupe | CGFP, art. L533-5 | LEGIARTI000044425378 | 2022-03-01 | vérifié (relecture, lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Effacement des sanctions des 2e et 3e groupes (refus seulement si autre sanction) | CGFP, art. L533-6 | LEGIARTI000044425376 | 2022-03-01 | vérifié (relecture, lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Ancien recours limité à la sanction plus sévère que la proposition (abrogé) | Décret 89-677, art. 24 | LEGIARTI000006372251 | — | abrogé le 2020-12-10 (relecture, lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Sanction plus sévère que la proposition, motivation (référé, FPE) | CE, 30 avril 2025, n° 489176 (inédit) | CETATEXT000051538837 | décision du 2025-04-30 | vérifié (relecture, lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Suspension : conditions, traitement, 4 mois | CGFP, art. L531-1 | LEGIARTI000044425446 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Suspension : rétablissement à 4 mois | CGFP, art. L531-2 | LEGIARTI000044425444 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Suspension : affectation ou détachement provisoire | CGFP, art. L531-3 | LEGIARTI000044425442 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Suspension : retenue de moitié au plus | CGFP, art. L531-4 | LEGIARTI000044425440 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Avis au procureur (abrogation différée 2029) | Code de procédure pénale, art. 40 | LEGIARTI000006574933 | 2004-03-10 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Contrôle normal de proportionnalité ; comparaison avec d'autres agents sans incidence | CE, Ass., 13 novembre 2013, n° 347704 (Lebon) | CETATEXT000028195236 | décision du 2013-11-13 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Portée de la chose jugée au pénal ; communication de l'enquête | CE, 18 novembre 2022, n° 457565 (tables) | CETATEXT000046577816 | décision du 2022-11-18 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Contractuel : faute, délai de 3 ans | Décret 88-145, art. 36 | LEGIARTI000046185758 | 2022-08-15 | vérifié (lu le 2026-12-07) | contractuels |
+| Contractuel : échelle des sanctions, CCP | Décret 88-145, art. 36-1 | LEGIARTI000046185761 | 2022-08-15 | vérifié (lu le 2026-12-07) | contractuels |
+| Contractuel : pouvoir disciplinaire, droits de la défense | Décret 88-145, art. 37 | LEGIARTI000031936655 | 2016-01-01 | vérifié (lu le 2026-12-07) | contractuels |
+| Cessation du contrat au non-renouvellement du titre de séjour | Décret 88-145, art. 39-1 | LEGIARTI000031835110 | 2016-01-01 | vérifié (lu le 2026-12-07) | recrutement-formation |
+| Contractuel : suspension | Décret 88-145, art. 36 A | LEGIARTI000046182578 | 2022-08-15 | vérifié (relecture, lu le 2026-12-07) | contractuels, carriere-paie/statut-discipline |
+| Contractuel : renvoi au décret 89-677 pour le conseil de discipline | Décret 88-145, art. 37-1 | LEGIARTI000050595763 | 2025-02-01 | vérifié (relecture, lu le 2026-12-07) | contractuels |
+| Contractuel : conseil de discipline, formation de la CCP | Décret 88-145, art. 37-2 | LEGIARTI000053007840 | 2025-12-11 | vérifié (relecture, lu le 2026-12-07) | contractuels |
+| Contractuel : saisine par rapport (vise 3° et 4° de 36-1 : discordance) | Décret 88-145, art. 37-4 | LEGIARTI000050595757 | 2025-02-01 | vérifié (relecture, lu le 2026-12-07) | contractuels |
+| Ancien article sur les conditions de recrutement (abrogé au 2025-10-01) | Décret 88-145, art. 2 | LEGIARTI000046185910 | — | abrogé (lu le 2026-12-07) | contractuels |
+| Conseils médicaux et congés de maladie FPT | Décret n° 87-602 du 30 juillet 1987 | LEGITEXT000049428936 (JORFTEXT000000521836) | version du 2026-09-01 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Formation plénière : délai d'examen | Décret 87-602, art. 7 | LEGIARTI000045350588 | 2022-03-14 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Déclaration CITIS : formulaire, certificat | Décret 87-602, art. 37-2 | LEGIARTI000054641722 | 2026-08-01 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Délais de déclaration CITIS | Décret 87-602, art. 37-3 | LEGIARTI000038369041 | 2019-04-13 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Expertise et enquête pendant l'instruction | Décret 87-602, art. 37-4 | LEGIARTI000049428867 | 2024-04-18 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Délais d'instruction, prolongation, placement provisoire | Décret 87-602, art. 37-5 | LEGIARTI000049428863 | 2024-04-18 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Consultation du conseil médical (CITIS) | Décret 87-602, art. 37-6 | LEGIARTI000049428859 | 2024-04-18 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Décision, retrait du provisoire, point de départ | Décret 87-602, art. 37-9 | LEGIARTI000049428843 | 2024-04-18 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Contrôle par médecin agréé en CITIS | Décret 87-602, art. 37-10 | LEGIARTI000045350700 | 2022-03-14 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Présomption d'imputabilité de l'accident | CGFP, art. L822-18 | LEGIARTI000044424561 | 2022-03-01 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Droit au CITIS | CGFP, art. L822-21 | LEGIARTI000044424555 | 2022-03-01 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Traitement intégral en CITIS | CGFP, art. L822-22 | LEGIARTI000044424553 | 2022-03-01 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Médecine préventive FPT | Décret n° 85-603 du 10 juin 1985 | LEGITEXT000006065048 (JORFTEXT000000700869) | version du 2025-12-12 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Organisation du service, convention d'indépendance, téléconsultation | Décret 85-603, art. 11 | LEGIARTI000043498241 | 2023-01-01 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Temps minimal du médecin du travail | Décret 85-603, art. 11-1 | LEGIARTI000045589338 | 2022-04-16 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Indépendance, lettre de mission, rupture du lien | Décret 85-603, art. 11-2 | LEGIARTI000049428997 | 2024-04-18 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Protocole écrit du médecin | Décret 85-603, art. 13-1 | LEGIARTI000045583894 | 2022-04-16 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Tiers temps en milieu de travail | Décret 85-603, art. 19-1 | LEGIARTI000045589124 | 2022-04-16 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Périodicité des visites, surveillance particulière | Décret 85-603, art. 20, 20-1, 20-2, 21 | LEGIARTI000053013343 / LEGIARTI000053013347 / LEGIARTI000053013331 / LEGIARTI000053013350 | 2025-12-12 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Visite à la demande de l'agent ou de l'employeur | Décret 85-603, art. 21-1 / 21-2 | LEGIARTI000045584276 / LEGIARTI000045584278 | 2022-04-16 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Aménagements de poste proposés par le médecin | Décret 85-603, art. 24 | LEGIARTI000043498231 | 2023-01-01 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Rapport d'activité annuel | Décret 85-603, art. 26 | LEGIARTI000018706465 | 2008-04-17 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Obligation de service de médecine préventive | CGFP, art. L812-3 | LEGIARTI000044424631 | 2022-03-01 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Missions de la médecine préventive | CGFP, art. L812-4 / L812-5 | LEGIARTI000044424629 / LEGIARTI000044424627 | 2022-03-01 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Nationalité du fonctionnaire | CGFP, art. L321-1 | LEGIARTI000044427008 | 2022-03-01 | vérifié (lu le 2026-12-07) | recrutement-formation |
+| Conditions de recrutement du contractuel | CGFP, art. R331-2 | LEGIARTI000051962495 | 2025-10-01 | vérifié (lu le 2026-12-07) | recrutement-formation, contractuels |
+| Emplois de souveraineté exclus | CGFP, art. R331-3 | LEGIARTI000051962502 | 2025-10-01 | vérifié (lu le 2026-12-07) | recrutement-formation, contractuels |
+| Autorisation de travail limitée aux personnes employées sous le code du travail | Code du travail, art. R5221-1 | LEGIARTI000049999770 | 2024-09-01 | vérifié (relecture, lu le 2026-12-07) | recrutement-formation |
+| Autorisation de travail préalable | Code du travail, art. L5221-5 | LEGIARTI000050773226 | 2024-01-28 | vérifié (lu le 2026-12-07) ; application à l'employeur public non vérifiée | recrutement-formation |
+| Vérification du titre par l'employeur | Code du travail, art. L5221-8 | LEGIARTI000018766932 | 2008-05-01 | vérifié (lu le 2026-12-07) ; idem | recrutement-formation |
+| Renouvellement de l'autorisation de travail | Code du travail, art. R5221-32 | LEGIARTI000043320773 | 2021-04-01 | vérifié (lu le 2026-12-07) ; idem | recrutement-formation |
+| Saisine du préfet | Code du travail, art. R5221-41 | LEGIARTI000043320795 | 2021-04-01 | vérifié (lu le 2026-12-07) ; idem | recrutement-formation |
+| Délais de 2 jours ouvrables | Code du travail, art. R5221-42 | LEGIARTI000043320792 | 2021-04-01 | vérifié (lu le 2026-12-07) ; idem | recrutement-formation |
+| Dispense de vérification | Code du travail, art. R5221-43 | LEGIARTI000043320787 | 2021-04-01 | vérifié (lu le 2026-12-07) ; idem | recrutement-formation |
+| Interdiction d'emploi sans titre | Code du travail, art. L8251-1 | LEGIARTI000024197709 | 2011-06-18 | vérifié (lu le 2026-12-07) ; idem | recrutement-formation |
+| Amende administrative | Code du travail, art. L8253-1 | LEGIARTI000049049509 | 2024-01-28 | vérifié (lu le 2026-12-07) ; idem | recrutement-formation |
+| Sanctions pénales, exonération de bonne foi | Code du travail, art. L8256-2 | LEGIARTI000049049561 | 2024-01-28 | vérifié (lu le 2026-12-07) ; idem | recrutement-formation |
+| Calendrier PSC (L827-10 : 2026 ; L827-11 : 2025 ; conventions en cours) | Ordonnance n° 2021-175, art. 4 | LEGIARTI000053283388 | 2025-12-31 | vérifié (lu le 2026-12-07) | qvt-sante, communication-interne |
+| Participation santé, prévoyance facultative en règle commune | CGFP, art. L827-1 | LEGIARTI000044424414 | 2022-03-01 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Adhésion obligatoire par accord | CGFP, art. L827-2 | LEGIARTI000044424412 | 2022-03-01 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Contrats éligibles : label ou convention | CGFP, art. L827-4 | LEGIARTI000053146283 | 2025-12-24 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Convention de participation ; adhésion prévoyance obligatoire | CGFP, art. L827-6 | LEGIARTI000053146292 | 2025-12-24 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Conventions conclues par le CDG | CGFP, art. L827-7 | LEGIARTI000044424398 | 2022-03-01 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Participation FPT santé et prévoyance | CGFP, art. L827-9 | LEGIARTI000044424392 | 2022-03-01 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Participation santé FPT | CGFP, art. L827-10 | LEGIARTI000044424390 | 2022-03-01 | vérifié (lu le 2026-12-07) | qvt-sante, communication-interne |
+| Participation prévoyance FPT (version 2022, close au 2025-12-24) | CGFP, art. L827-11 | LEGIARTI000044424388 | 2022-03-01 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Participation prévoyance FPT (version loi 2025-1251) | CGFP, art. L827-11 | LEGIARTI000053146303 | 2025-12-24 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Loi PSC prévoyance | Loi n° 2025-1251 du 22 décembre 2025 | LEGITEXT000053145432 (JORFTEXT000053142418) | 2025-12-24 | vérifié (lu le 2026-12-07) | qvt-sante |
+| États pathologiques antérieurs | Loi n° 2025-1251, art. 4 | LEGIARTI000053145439 | 2025-12-24 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Agent en congé de santé à la prise d'effet | Loi n° 2025-1251, art. 5 | LEGIARTI000053145441 | 2025-12-24 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Application différée de la loi PSC | Loi n° 2025-1251, art. 6 | LEGIARTI000053145443 | 2025-12-24 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Montants de référence PSC | Décret n° 2022-581 du 20 avril 2022 | LEGITEXT000045620870 (JORFTEXT000045614702) | | non vérifié | qvt-sante |
+| Garanties minimales prévoyance, contrats collectifs | Décrets n° 2026-986 et 2026-987 du 23 octobre 2026 | LEGITEXT000055014305 / LEGITEXT000055014890 | | non vérifié | qvt-sante |
+| Droits des étrangers autorisés à travailler | Décret n° 2026-1001 du 26 octobre 2026 | LEGITEXT000055024479 (JORFTEXT000055023061) | | non vérifié | recrutement-formation |

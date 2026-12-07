@@ -352,6 +352,7 @@ Produits à la demande, **classés par niveau** (le niveau guide le format) :
 Gabarits et éléments obligatoires par type → `assets/`. Quand un livrable
 revient, **proposer d'en créer le gabarit**. Voir aussi `assets/preparation-rendez-vous-modele.md`,
 `assets/procedure-absence-constatee.md`, `assets/note-cst-modele.md`,
+`assets/note-sanction-disciplinaire.md`,
 `assets/courrier-organisations-syndicales-modele.md`
 et les variantes « Note de situation » et « Note à l'autorité territoriale » de
 `assets/note-modele.md`. Forme d'un document → rubrique « Forme des documents »

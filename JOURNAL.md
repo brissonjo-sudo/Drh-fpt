@@ -23,6 +23,37 @@ Une entrée par cas, au format ci-dessous.
 
 ## Entrées
 
+### 2026-12-07 — Discipline, santé, recrutement, PSC : lot de fond
+- Type : lacune + erreur
+- Branche : carrière-paie + qvt-sante + recrutement-formation +
+  contractuels
+- Contexte (anonymisé) : suite de la revue d'usage du même jour ; cas types
+  d'une autorité souhaitant d'emblée la sanction la plus lourde, d'un délai
+  d'instruction d'accident de service mal calculé, de l'organisation des
+  consultations d'un médecin du travail, du recrutement d'un contractuel de
+  nationalité étrangère et d'une note sur l'adhésion à un contrat collectif
+  de santé.
+- Constat : aucune trame de proportionnalité ni note d'aide à la décision
+  sur une sanction ; délais d'instruction absents ; cadre d'organisation du
+  médecin du travail absent ; rien sur l'autorisation de travail. La règle
+  d'entrée en vigueur de l'adhésion obligatoire en prévoyance était écrite
+  à l'envers et la date de participation en santé citait le mauvais texte.
+  La relecture indépendante a corrigé quinze points du premier jet, dont
+  la confusion entre commission administrative paritaire et commission
+  consultative paritaire, une règle « ne pas transposer » contredite par un
+  renvoi exprès du décret des contractuels, et une obligation de motivation
+  alourdie qu'aucun texte ne pose.
+- Action proposée : voir CHANGELOG. Restent à traiter, faute de texte lu :
+  jurisprudence sur l'écart entre avis et sanction ; article qui reprendra
+  l'art. 40 du code de procédure pénale en 2029 ; procédure devant la
+  commission consultative paritaire ; articles L822-19, L822-20 et
+  conditions de la prolongation de l'instruction ; statut d'emploi d'un
+  médecin vacataire ; applicabilité du code du travail à l'employeur
+  public pour l'autorisation de travail ; montants de référence et décrets
+  d'octobre 2026 de la protection sociale complémentaire ; ambiguïté du III
+  de l'art. 6 de la loi 2025-1251.
+- Statut : intégré (non publié, v0.9.0, non qualifié) ; reliquat à traiter.
+
 ### 2026-12-07 — CST et dialogue social : lot de fond
 - Type : lacune + erreur + livrable récurrent
 - Branche : cst-dialogue-social

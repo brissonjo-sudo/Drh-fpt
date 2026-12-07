@@ -47,6 +47,8 @@ DELIVERABLE_ASSETS = {
     "rendez-vous": "assets/preparation-rendez-vous-modele.md",
     "absence constatée": "assets/procedure-absence-constatee.md",
     "note au cst": "assets/note-cst-modele.md",
+    "sanction disciplinaire": "assets/note-sanction-disciplinaire.md",
+    "conseil de discipline": "assets/note-sanction-disciplinaire.md",
     "rapport au cst": "assets/note-cst-modele.md",
     "organisation syndicale": "assets/courrier-organisations-syndicales-modele.md",
     "organisations syndicales": "assets/courrier-organisations-syndicales-modele.md",
