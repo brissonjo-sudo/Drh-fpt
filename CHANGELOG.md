@@ -93,6 +93,15 @@ réserves). Volets données et technique traités dans `dpo-ct` et `dsi-fpt`.
 - `references/references-verifiees.md` §11.
 
 ### Corrigé (enregistrements, 07/12/2026)
+- Seconde relecture : l'arrêt de la chambre criminelle de 1997 porte sur
+  des écoutes par un tiers, non sur un enregistrement par un interlocuteur ;
+  la plainte de l'art. 226-6 est bornée aux infractions qu'il vise et ne
+  régit ni la discipline ni un signalement ; le gabarit ne présente plus le
+  rappel de l'obéissance comme rendant la note opposable et exige un cadre
+  approuvé avant toute captation de réunion ; la méthode de preuve sépare
+  captation, réutilisation et valeur probante. La décision Jamart (CE
+  Section, 07/02/1936), citée pour le pouvoir du chef de service, est
+  marquée non relue par outil.
 - `references/statut-garanties.md` §5.2 : obéissance hiérarchique sourcée
   au point d'usage (L121-10) ; §9 : ligne orpheline recollée, sans règle
   nouvelle.

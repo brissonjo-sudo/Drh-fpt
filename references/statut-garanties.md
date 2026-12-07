@@ -236,7 +236,9 @@ Discipline et preuve : `references/carriere-paie/statut-discipline.md` §5.5.6.
 - **Note interne** : le pouvoir d'organisation reste borné aux mesures
   nécessaires au fonctionnement du service ([CE, Sect., 07/02/1936,
   Jamart, n° 43321](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/1936-02-07/43321) ;
-  CE, 06/12/2002, n° 222816). Son application à ces appareils est une
+  CE, 06/12/2002, n° 222816 ; la décision de 1936, absente du fonds
+  Légifrance, n'a pas été relue par outil le 07/12/2026 : la règle citée
+  est celle de 2002). Son application à ces appareils est une
   qualification au cas par cas, pas une habilitation générale. Avant de
   retenir une restriction, établir le besoin, l'autorité compétente et son
   périmètre, examiner une mesure moins restrictive et les exceptions utiles
