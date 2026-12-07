@@ -61,6 +61,59 @@ comportementale : non qualifié. La version déclarée reste 0.8.0.
 - `JOURNAL.md` : deux entrées du 07/12/2026, l'une intégrée ici, l'autre
   recensant les lacunes de fond restant à traiter par branche.
 
+### Ajouté (discipline, santé, recrutement, protection sociale complémentaire ; sources lues le 07/12/2026, non qualifié)
+Articles lus par outil sur Légifrance les 06 et 07/12/2026, puis relecture
+indépendante (97 affirmations relues ; quinze corrections, cinq réserves).
+- `references/carriere-paie/statut-discipline.md` §5.5.1 : saisine et
+  procédure du conseil de discipline (CGFP L532-5 à L532-10 ; décret
+  89-677) ; §5.5.2 portée de l'avis, le cas d'une sanction plus sévère que
+  la proposition étant présenté comme interprétation (aucun texte en
+  vigueur ne le règle) ; §5.5.3 contrôle de proportionnalité (CE Ass.,
+  13/11/2013, n° 347704) et grille d'analyse présentée comme méthode ;
+  §5.5.4 signalement au procureur, indépendance des procédures, chose jugée
+  au pénal (CE, 18/11/2022, n° 457565) ; §5.5.5 pièges, dont la sanction
+  maximale voulue d'emblée par l'autorité. Effacement des sanctions :
+  L533-5 et L533-6.
+- **Gabarit** `assets/note-sanction-disciplinaire.md` (diffusion
+  restreinte), enregistré dans le bundle, le chargeur de contexte, la fiche
+  Copilot 04 et le README.
+- `references/qvt-sante.md` §5.3 : accident de service et maladie
+  professionnelle, délais de déclaration et d'instruction, prolongation,
+  placement provisoire et retrait (décret 87-602, art. 37-2 à 37-10) ;
+  §6 calcul d'une échéance d'instruction ; piège « délai d'instruction ≠
+  période couverte ».
+- §5.2 : médecin du travail (décret 85-603 ; L812-3 à L812-5) ;
+  l'organisation du planning est présentée comme interprétation ; statut
+  d'emploi d'un vacataire non vérifié.
+- `references/recrutement-formation.md` §5.2 : contractuel de nationalité
+  étrangère hors Union européenne (L321-1, R331-2, R331-3 ; décret 88-145,
+  art. 39-1). Les obligations du code du travail sont données sous réserve
+  expresse : leur applicabilité à un employeur public n'est pas tranchée
+  par les textes lus (R5221-1, I, en sens contraire).
+- `references/contractuels.md` : discipline des contractuels (décret
+  88-145, art. 36, 36 A, 36-1, 37 à 37-4), dont le renvoi exprès de
+  l'art. 37-1 à des articles du décret 89-677.
+- `references/references-verifiees.md` : section 10.
+- `references/carriere-paie.md` : piège 15, données volatiles, livrables et
+  checklist alignés.
+
+### Corrigé (discipline, santé, PSC, 07/12/2026)
+- `statut-discipline.md` : délai d'engagement des poursuites, point de
+  départ complété (« réalité, nature et ampleur », L532-2) ; article en
+  abrogation différée au 01/01/2029, mention « référence stable » retirée ;
+  rémunération pendant la suspension réglée par L531-2 à L531-4.
+- `contractuels.md` §5.7 : durées d'exclusion et délai de trois ans
+  sourcés, à la place de « à vérifier » et « par analogie ».
+- `qvt-sante.md` §5.6 réécrit : participation de l'employeur (prévoyance au
+  01/01/2025, santé au 01/01/2026 ; ordonnance 2021-175, art. 4) séparée de
+  l'adhésion de l'agent ; adhésion obligatoire en prévoyance selon l'art. 6
+  de la loi 2025-1251 : convention en cours se terminant avant le
+  01/01/2029, dès son terme ; après, mise en conformité à cette date.
+  L'ancienne phrase disait l'inverse. Ambiguïté du III de l'art. 6 signalée.
+- `communication-interne.md` §5.2 et `socle-sources-verification.md` §3 :
+  source et calendrier alignés. `statut-garanties.md` : art. 40 du code de
+  procédure pénale signalé en abrogation différée.
+
 ### Ajouté (CST et dialogue social ; sources lues le 07/12/2026, non qualifié)
 Articles lus par outil sur Légifrance le 07/12/2026, puis relus le même jour
 par une relecture indépendante (sept corrections). Le §5.2 sur les élections

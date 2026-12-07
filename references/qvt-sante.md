@@ -31,6 +31,15 @@ invalidité ; égalité professionnelle (plan d'action, nominations
 - **Origine de l'affection** : maladie ordinaire vs imputable au service (CITIS).
 - **Organisation locale** : médecine de prévention interne ou conventionnée ;
   délibération télétravail ; offre d'action sociale (CNAS, COS).
+- **Médecin du travail** : mode d'organisation du service (L812-3), lettre
+  de mission (existence, contenu, date), nature du lien (contrat, vacation,
+  convention : à lire, non présumée), effectif suivi et agents en
+  surveillance particulière (temps minimal, art. 11-1 du décret 85-603).
+- **CITIS — dates** : date de l'accident ou de la première constatation
+  médicale ; date de **réception** de la déclaration complète (formulaire et
+  certificat) ; date des résultats d'examens (maladie) ; date et objet de
+  l'événement de prolongation (enquête, médecin agréé, conseil médical) et
+  du courrier informant l'agent ; dates des certificats d'arrêt.
 - **Reprise après congé et temps partiel thérapeutique** : recueillir la
   demande et le certificat médical mentionnant quotité, durée et modalités
   prescrites, la date de reprise, les droits à congé restants et, le cas
@@ -44,7 +53,9 @@ invalidité ; égalité professionnelle (plan d'action, nominations
   En dégradé, conserver ces éléments comme questions documentaires, sans
   certifier une saisine, une compétence, un délai ou un droit au maintien.
 - **PSC** : date de référence, couverture santé ou prévoyance, contrats ou
-  conventions de participation et leurs échéances, délibération locale,
+  conventions de participation et leurs échéances (convention en cours au
+  1er janvier 2022 et à la publication de la loi 2025-1251, avec sa date de
+  terme), délibération locale,
   existence d'un **accord collectif**, validité et clauses d'adhésion/dispense.
   Demander l'accord ou le constat de son absence ; un contrat collectif ne
   prouve pas à lui seul l'existence d'un accord collectif valide.
@@ -70,7 +81,63 @@ invalidité ; égalité professionnelle (plan d'action, nominations
 
 ### 5.2 Suivi médical et instances
 - **Médecine de prévention** : suivi des agents (visites), action sur le milieu
-  de travail.
+  de travail. Cadre d'organisation et indépendance du médecin : voir
+  ci-dessous.
+- **Médecin du travail : ce que garantissent les textes.** Sources : CGFP
+  L812-3 à L812-5 (versions du 01/03/2022) ; décret n° 85-603 du 10/06/1985
+  (LEGITEXT000006065048, version du 12/12/2025), art. 11, 11-1, 11-2, 13-1,
+  19-1, 20-1, 21, 21-1, 21-2, 24 et 26 ; consultés sur Légifrance le
+  07/12/2026.
+  - **Obligation** de disposer d'un service de médecine préventive : service
+    propre, ou adhésion à un service interentreprises, à un service commun
+    ou au service du centre de gestion ; dépenses à la charge de l'employeur
+    (L812-3). Le service est placé sous la responsabilité de l'autorité
+    territoriale, animé et coordonné par le médecin ; une convention garantit
+    l'indépendance des intervenants extérieurs (art. 11).
+  - **Indépendance** : activité médicale exercée en toute indépendance, dans
+    l'intérêt exclusif de la santé et de la sécurité des agents ; ni visite
+    d'aptitude, ni contrôle (art. 11-2).
+  - **Lettre de mission** de l'autorité territoriale (ou du centre de
+    gestion) : services couverts, objectifs, conditions d'exercice, temps de
+    travail (art. 11-2).
+  - **Protection du lien** : non-renouvellement pour réorganisation, avec
+    information de la formation spécialisée ou du CST ; rupture pour motif
+    disciplinaire ou lié à la personne, après avis préalable de l'instance,
+    consultation du dossier, convocation écrite, entretien et décision
+    motivée ; faute déontologique : procédure de L4124-2 du code de la santé
+    publique (non lu), suspension possible du lien (art. 11-2).
+  - **Temps minimal** : 1 heure par mois pour 20 agents, ou pour 10 agents
+    des catégories de l'art. 21 (art. 11-1). **Au moins un tiers** du temps
+    consacré au milieu de travail ; libre accès aux lieux de travail
+    (art. 19-1).
+  - **Ce que fixe le médecin** : objectifs et modalités de fonctionnement du
+    service dans un protocole écrit (art. 13-1) ; périodicité des visites des
+    agents en surveillance particulière (art. 20-1, 21) ; opportunité d'une
+    téléconsultation, avec consentement écrit de l'agent (art. 11).
+  - **Visites** : visite d'information et de prévention au moins tous les
+    5 ans ; régime renforcé et visite intermédiaire selon les art. 20-1 et
+    21 ; visite à la demande de l'agent sans que l'administration en
+    connaisse le motif (art. 21-1) ; l'autorité peut demander au médecin de
+    recevoir un agent en l'en informant (art. 21-2). Seul le médecin propose
+    des aménagements de poste ; l'autorité qui ne les suit pas motive par
+    écrit et informe l'instance (art. 24). Rapport d'activité annuel à
+    l'autorité, à l'instance compétente et au centre de gestion (art. 26).
+- **Organiser sans toucher à l'indépendance — interprétation et méthode.**
+  Aucun texte lu n'attribue expressément la tenue du planning à l'employeur
+  ou au médecin. La lettre de mission (« conditions d'exercice », « temps de
+  travail ») paraît le support pour fixer un volume horaire, des plages, un
+  préavis d'absence, la transmission anticipée du planning des consultations
+  et sa répartition dans le mois, ainsi qu'un circuit de convocation. Limites
+  à respecter : indépendance de l'activité médicale (art. 11-2), tiers temps
+  en milieu de travail (art. 19-1), périodicités définies par le médecin
+  (art. 20-1, 21), visite à la demande de l'agent (art. 21-1). Formulation à
+  garder au conditionnel dans tout courrier au médecin.
+- **Médecin vacataire ou contractuel** : le décret mentionne un « lien
+  contractuel » et un « engagement » (art. 11-2) sans régler le statut
+  d'emploi. Le statut d'un médecin vacataire **n'a pas été vérifié** : lire
+  le contrat ou l'acte d'engagement avant de le qualifier ; critères du
+  vacataire, non vérifiés pour ce cas : `references/recrutement-formation.md`
+  §5.2.
 - **Conseil médical** : depuis le 1er février 2022, **fusion** du comité
   médical et de la commission de réforme (décret n° 2022-350). Formations
   restreinte et plénière. En matière d'**imputabilité au service**, lorsqu'un
@@ -168,6 +235,68 @@ invalidité ; égalité professionnelle (plan d'action, nominations
   et **décret n° 2019-301 du 10 avril 2019** (CITIS dans la FPT) — *ne pas
   viser le décret n° 2019-122 du 21 février 2019, propre à la fonction publique
   d'État*.
+- **CITIS : déclaration, instruction, placement provisoire.** Sources : CGFP
+  L822-18, L822-21, L822-22 (versions du 01/03/2022) ; décret 87-602
+  (LEGITEXT000049428936, version du 01/09/2026), art. 37-2 (version du
+  01/08/2026), 37-3 (version du 13/04/2019), 37-4 à 37-9 (versions du
+  18/04/2024), 37-10 (version du 14/03/2022) ; consultés sur Légifrance le
+  07/12/2026.
+  - **Présomption** : l'accident survenu dans le temps et le lieu du
+    service, dans l'exercice des fonctions ou de leur prolongement normal,
+    est imputable, sauf faute personnelle ou circonstance particulière le
+    détachant du service (L822-18). En CITIS, intégralité du traitement
+    jusqu'à la reprise ou la mise à la retraite (L822-22).
+  - **Déclaration** (art. 37-2, 37-3) : formulaire remis par l'autorité
+    dans les 48 heures de la demande, accompagné du certificat médical
+    requis (nature et siège des lésions et, s'il y a lieu, durée probable
+    de l'incapacité). Accident de service ou de trajet : déclaration dans
+    les **15 jours** de l'accident ; si le certificat est établi dans les
+    **2 ans à compter de l'accident**, le délai de 15 jours court à la
+    constatation médicale. Maladie professionnelle : **2 ans** depuis
+    la première constatation médicale ou, selon le cas, depuis l'information
+    de l'agent par certificat sur le lien possible avec le travail. Si le
+    tableau est modifié après constat médical de la maladie désormais inscrite,
+    vérifier le régime particulier de l'art. 37-3 II : délai de deux ans
+    depuis l'entrée en vigueur de la modification ; effets limités aux
+    congés, honoraires et frais directement liés et postérieurs à cette date.
+    En cas d'incapacité temporaire, transmission du certificat dans les
+    **48 heures** de son établissement : le retard peut entraîner une
+    réduction de moitié de la rémunération calculée selon l'art. 37-3 III,
+    et non un rejet de la déclaration pour ce seul motif. Le rejet vise
+    les délais des I et II. Pour les trois délais, vérifier les exceptions
+    du IV (CSS L169-1, force majeure, impossibilité absolue, motifs légitimes).
+    [Art. 37-3](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000038369041),
+    relu le 07/12/2026.
+  - **Instruction** (art. 37-4, 37-5) : expertise par un médecin agréé et
+    enquête administrative possibles. Délai pour se prononcer : **1 mois**
+    (accident) ou **2 mois** (maladie) à compter de la **réception de la
+    déclaration** (et, pour la maladie, des résultats des examens prescrits
+    par les tableaux). **Prolongé de 3 mois** en cas d'enquête (accident de
+    trajet ou maladie du dernier alinéa de L822-20), d'examen par le médecin
+    agréé ou de saisine du conseil médical ; l'agent en est informé.
+  - **Conseil médical** : consultation dans les seuls cas de l'art. 37-6
+    (faute personnelle ou circonstance détachant l'accident du service ; fait
+    personnel ou circonstance étrangère pour le trajet ; maladie de L822-20
+    hors conditions de son premier alinéa). La formation plénière examine le
+    dossier dans le mois de l'inscription (2 mois en cas de mesures
+    d'instruction), dossier consultable 10 jours avant (art. 7).
+  - **Expiration du délai sans décision** : l'agent **est placé** en CITIS
+    **à titre provisoire** pour la durée d'incapacité du certificat (ou de la
+    prolongation) ; la décision notifiée mentionne le retrait possible
+    (art. 37-5). C'est un effet obligatoire du dépassement, pas une option.
+  - **Décision** (art. 37-9) : placement en CITIS pour la durée de l'arrêt.
+    Refus d'imputabilité : **retrait** du placement provisoire et reversement
+    des sommes indues. Aucun délai de retrait n'est fixé par les textes lus :
+    ne pas en inventer. Demande présentée pendant un congé de maladie : le
+    CITIS part du 1er jour de ce congé. Prolongation : nouveau certificat
+    dans les formes de l'art. 37-2. Contrôle par médecin agréé à tout moment,
+    au moins une fois par an au-delà de 6 mois de prolongation (art. 37-10).
+  - **Délai d'instruction ≠ durée du congé** : le délai d'instruction borne
+    la date de la **décision** ; la **période couverte** par le CITIS suit les
+    certificats d'arrêt (art. 37-5, 37-9) et L822-22. Calcul : voir §6.
+  - **Non vérifié** : L822-19 (trajet), L822-20 (maladie, tableaux, seuil
+    d'incapacité), L822-23 et L822-24 non lus ; décret 2019-301 non relu le
+    07/12/2026. Les lire avant de traiter une maladie hors tableau.
 - **Arrêts de travail et contrôle (décret n° 2026-705, fonctionnaires)** :
   le décret aligne les arrêts des agents publics sur ceux des salariés.
   Dans le décret 87-602 :
@@ -455,44 +584,105 @@ Source : L131-8 (LEGIARTI000044427678), pack PISTE du 16/10/2026.
   principe**, mais son contenu relève du **choix local**.
 
 ### 5.6 Protection sociale complémentaire (PSC) — point d'actualité
-Participation employeur **obligatoire** (ordonnance n° 2021-175, décret
-n° 2022-581, loi n° 2025-1251 du 22 décembre 2025) :
-- **Prévoyance** (incapacité, invalidité, décès) : obligatoire **depuis le
-  1er janvier 2025**.
-- **Santé** (mutuelle) : obligatoire **depuis le 1er janvier 2026**.
-- La **loi n° 2025-1251 du 22 décembre 2025** (CGFP L827-6 et L827-11,
-  versions en vigueur depuis le 24/12/2025, consultées sur Légifrance le
-  03/11/2026) rend **obligatoire la souscription des garanties minimales de
-  prévoyance** du contrat collectif issu d'une convention de participation
-  (incapacité, invalidité, inaptitude, décès) ; un accord collectif valide
-  peut étendre l'obligation à l'ensemble des garanties. La participation
-  employeur en prévoyance est d'**au moins la moitié** de la cotisation
-  correspondant aux garanties minimales (L827-11), garanties fixées par le
-  décret n° 2026-987 et donc applicables à la même date que lui (voir
-  ci-dessous). L827-6 présente toujours
-  la conclusion de la convention comme une faculté.
-- **Décrets d'application du 23 octobre 2026** (JO du 24/10/2026) :
-  n° 2026-986 (contrats collectifs, adhésion obligatoire, dispenses,
-  comité de pilotage paritaire, marché de 6 ans) et n° 2026-987 (garanties
-  minimales : indemnités complémentaires portant à 90 % de la rémunération
-  nette à compter du passage à demi-traitement ; rente d'invalidité).
-  **Application au 1er janvier 2029**, ou au terme de la convention de
-  participation en cours si celui-ci est postérieur. Jusque-là, le chapitre
-  Ier du décret n° 2022-581 reste applicable. Contenu détaillé des décrets
-  lu en partie seulement : relire le JORF avant toute citation littérale.
 
-> Montants planchers et taux de participation **évoluent** → données volatiles,
-> à vérifier (§9). Débat préalable obligatoire en assemblée et association du CST.
+Sources de cette section, consultées sur Légifrance le 07/12/2026 :
+ordonnance n° 2021-175, art. 4 (LEGIARTI000053283388, rédaction en vigueur
+depuis le 31/12/2025, modifiée par la loi n° 2025-1403 du 30/12/2025,
+art. 75, d'après l'historique de l'article ; loi non lue) ; CGFP L827-1, L827-2, L827-7, L827-9, L827-10
+(versions du 01/03/2022) ; L827-4, L827-6, L827-11 (versions du 24/12/2025) ;
+loi n° 2025-1251 du 22/12/2025 (LEGITEXT000053145432), art. 4, 5 et 6.
 
-**Participation et adhésion sont distinctes.** Pour la santé, vérifier si
-un accord collectif valide prévoit la souscription obligatoire des agents
-(CGFP L827-2, [référence officielle à consulter dans sa version applicable](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044424412)).
-Examiner le contrat, l'accord et ses clauses avant de qualifier l'adhésion.
-Pour la prévoyance, vérifier aussi le calendrier de la réforme et le régime
-transitoire du contrat existant ; ne pas déduire la règle de santé de celle
-de prévoyance. Distinguer minimum national et participation locale.
-En mode dégradé, ces éléments sont des pièces et contrôles à faire vérifier ;
-aucun calendrier, montant ou caractère obligatoire n'est certifié.
+**Participation de l'employeur et adhésion de l'agent sont deux questions
+distinctes.** Traiter chacune, risque par risque.
+
+**1. Participation de l'employeur** (FPT : santé et, par dérogation à
+L827-1, prévoyance — L827-9).
+- **Prévoyance** : participation obligatoire **applicable depuis le
+  1er janvier 2025** (L827-11 ; ordonnance 2021-175, art. 4, I, 3°).
+  Plancher dans la version 2022 de L827-11 : au moins 20 % d'un montant de
+  référence fixé par décret ; dans la version issue de la loi 2025-1251 :
+  au moins la moitié de la cotisation ouvrant droit aux garanties minimales
+  du contrat collectif de L827-6, garanties fixées par décret. Laquelle
+  s'applique dépend de la date d'application de la loi (point 2, règle de bascule). Par
+  inférence, la version 2022 resterait celle de la collectivité jusqu'à
+  cette date : à confirmer par la lecture du décret 2022-581 et des décrets
+  2026-986 et 2026-987.
+- **Santé** : participation obligatoire **applicable depuis le 1er janvier
+  2026** (L827-10 ; ordonnance 2021-175, art. 4, I, 3°) : garanties
+  minimales du II de L911-7 CSS, participation d'au moins la moitié d'un
+  montant de référence fixé par décret.
+- **Réserve** : pour l'employeur qui avait une **convention de participation
+  en cours au 1er janvier 2022**, l'application court à compter du terme de
+  cette convention (prolongation d'un an, puis report d'un an supplémentaire
+  sans dépasser le 31/12/2026 ; ordonnance, art. 4, I, 1°).
+- **Montants de référence** (décret n° 2022-581) : **non lus**. Aucun montant
+  ni aucun chiffre en euros sans lecture du décret en session.
+
+**2. Adhésion de l'agent.**
+- **Santé** : facultative, sauf accord valide (L223-1) prévoyant un contrat
+  collectif à souscription obligatoire de tout ou partie des garanties
+  (L827-2). Examiner l'accord et ses clauses avant de qualifier l'adhésion.
+- **Prévoyance** : la souscription des garanties minimales du contrat
+  collectif issu d'une convention de participation devient **obligatoire**
+  (L827-6, version 2025) ; un accord collectif peut étendre l'obligation ;
+  dispenses fixées par décret en Conseil d'État. Cette obligation ne vaut
+  **qu'à la date d'application fixée par l'art. 6 de la loi 2025-1251** :
+  la version consolidée datée du 24/12/2025 n'est pas applicable d'emblée à
+  toutes les collectivités.
+- **Règle de bascule** (loi 2025-1251, art. 6, pour ses art. 1 à 3) :
+  - sans convention de participation en cours à la publication de la loi :
+    **1er janvier 2029** ;
+  - convention en cours dont le terme est **antérieur** au 1er janvier 2029 :
+    à compter de ce terme ;
+  - convention en cours dont le terme est **postérieur** : mise en
+    conformité « à compter de cette date », dans le respect du code de la
+    commande publique. **Réserve** : l'antécédent de « cette date » est
+    ambigu dans le III de l'art. 6 (1er janvier 2029 ou date de publication
+    de la loi) ; ne pas trancher sans les travaux préparatoires ou une
+    position officielle lue.
+  Pièce à demander : la convention en cours et sa date de terme.
+- Contrat collectif à adhésion obligatoire en prévoyance : l'organisme ne
+  peut refuser la prise en charge des suites d'états pathologiques
+  antérieurs à l'adhésion (loi 2025-1251, art. 4). Agent en congé pour
+  raison de santé à la prise d'effet du contrat collectif, titulaire d'un
+  contrat individuel : obligation opposable seulement après 30 jours
+  consécutifs de reprise ; participation maintenue sur son contrat
+  individuel ; proposition obligatoire de souscrire (art. 5).
+
+**3. Modalités possibles.**
+- **Santé** : contrat labellisé, ou vérification de la solidarité par la
+  mise en concurrence d'une convention de participation (L827-4, II).
+- **Prévoyance** : seule la convention de participation après mise en
+  concurrence permet de vérifier la solidarité (L827-4, III, version 2025).
+- **Convention de participation** conclue par la collectivité après mise en
+  concurrence, l'aide étant alors réservée aux agents ayant souscrit le
+  contrat collectif (L827-6), ou par le **centre de gestion** pour le compte
+  des collectivités, éventuellement au niveau régional ou interrégional
+  (L827-7). Les modalités d'adhésion à la convention du centre de gestion
+  (délibération, frais, durée, résiliation) ne figurent pas dans les textes
+  lus : les demander au centre de gestion.
+- Débat de l'assemblée délibérante prévu par l'ordonnance (art. 4, III) ;
+  association du CST : voir `references/cst-dialogue-social.md`.
+
+**4. Décrets du 23 octobre 2026 — sous réserve.** N° 2026-986 (contrats
+collectifs, adhésion obligatoire, dispenses, comité de pilotage paritaire,
+durée du marché) et n° 2026-987 (garanties minimales de prévoyance, dont le
+niveau des indemnités complémentaires et la rente d'invalidité) : contenu
+**non lu en session** (identifiants LEGITEXT000055014305 et
+LEGITEXT000055014890 récupérés ; texte inaccessible par l'outil le
+07/12/2026). Leur date d'application, la phrase « application au 1er janvier
+2029, ou au terme de la convention de participation en cours si celui-ci est
+postérieur » et le maintien du chapitre Ier du décret 2022-581 jusque-là
+sont **à vérifier** : pour la loi elle-même, l'art. 6 retient une autre
+règle (terme antérieur : application dès ce terme). Relire le JORF avant
+toute citation, tout chiffre ou toute date.
+
+> Montants de référence, planchers et taux de participation **évoluent** →
+> données volatiles, à vérifier (§9).
+
+En mode dégradé, ces éléments sont des pièces et contrôles à faire
+vérifier ; aucun calendrier, montant ou caractère obligatoire n'est certifié
+au-delà des articles cités ci-dessus.
 
 ### 5.7 Égalité professionnelle
 
@@ -667,6 +857,25 @@ Peu de calculs propres ; pour la participation PSC et les indemnités
 (télétravail), appliquer la méthode calculs du gabarit (hypothèses, données
 manquantes, valeurs volatiles à vérifier).
 
+**Échéance d'instruction d'un CITIS** (décret 87-602, art. 37-5 ; §5.3).
+Afficher le calcul en quatre lignes :
+1. **Point de départ** : réception de la déclaration au sens de l'art. 37-2
+   (pièce : accusé ou cachet de réception). Pour la maladie, si les tableaux
+   prescrivent des examens complémentaires, vérifier aussi la date de
+   réception de leurs résultats : retenir la date à laquelle ces deux
+   éléments requis sont reçus (pièce : leur date de réception) ; sinon ne
+   pas attendre un résultat non requis.
+2. **Durée** : 1 mois (accident) ou 2 mois (maladie).
+3. **Prolongation** : + 3 mois si enquête (cas visés), examen par un médecin
+   agréé ou saisine du conseil médical (pièces : courrier d'information de
+   l'agent, date de saisine ou de l'expertise). Le texte ne dit pas si
+   l'événement doit intervenir avant l'expiration du délai initial : le
+   signaler, ne pas trancher.
+4. **Résultat** : date limite de décision ; au-delà, placement provisoire
+   obligatoire pour la durée d'incapacité du certificat en cours.
+Calculer avec les dates réelles, jamais avec des dates supposées. La période
+couverte par le congé se lit, à part, sur les certificats d'arrêt.
+
 ## 7. Déclencheurs de vérification
 
 - Durées et conditions de **congés** (titulaire vs contractuel).
@@ -684,6 +893,16 @@ manquantes, valeurs volatiles à vérifier).
   consolidation** ne met pas en elle-même fin à la prise en charge et n'a
   pas à être motivée au titre du 6° de CRPA L211-2 (CE, 29/09/2026,
   n° 495978, B, consulté sur Légifrance le 03/11/2026).
+- **CITIS — délais** : échéance d'instruction calculée et montrée (§6) ;
+  placement provisoire à l'expiration ; consultation du conseil médical
+  limitée aux cas de l'art. 37-6.
+- **Médecin du travail** : tout courrier de cadrage ou toute rupture du lien
+  → indépendance (art. 11-2), lettre de mission, avis préalable de l'instance
+  en cas de rupture pour motif disciplinaire ou lié à la personne ; nature
+  du lien d'emploi à vérifier sur pièce.
+- **PSC** : risque (santé / prévoyance) et question (participation /
+  adhésion) séparés ; date d'application selon la convention en cours
+  (ordonnance 2021-175, art. 4 ; loi 2025-1251, art. 6).
 - **Montants** PSC, indemnité télétravail, taux d'obligation d'emploi.
 - Décision d'**inaptitude** ou de **reclassement** → acte faisant grief.
 - **Recherche de reclassement** : caractère sérieux et réel de la
@@ -736,6 +955,20 @@ manquantes, valeurs volatiles à vérifier).
    comme acquis, ou le refuser sans examen : au-delà de trois jours par
    semaine, il relève de la dérogation de R431-6, 1°, après avis du service
    de médecine préventive ou du médecin du travail, pour six mois au plus.
+16. Confondre le **délai d'instruction** du CITIS (qui borne la décision)
+   et la **période couverte** par le congé (qui suit les certificats
+   d'arrêt), ou, l'instruction n'étant pas achevée au terme du délai,
+   omettre le placement provisoire imposé par l'art. 37-5.
+17. Faire courir le délai d'instruction de la date de l'accident au lieu de
+   la réception de la déclaration complète.
+18. Imposer au médecin du travail des visites d'aptitude ou de contrôle, ou
+   des consignes sur le contenu de son activité médicale (art. 11-2) ;
+   l'organisation du planning se cadre, par interprétation, dans la lettre
+   de mission.
+19. Dire l'adhésion des agents à la **santé** obligatoire parce que la
+   participation de l'employeur l'est ; ou appliquer à toute collectivité
+   l'adhésion obligatoire en prévoyance dès le 24/12/2025 sans regarder la
+   date de l'art. 6 de la loi 2025-1251.
 
 ## 9. Données volatiles à vérifier
 
@@ -747,8 +980,10 @@ CLM à 60 % en FPT ; plafonds de durée des arrêts de travail
 03/11/2026) ; correction éventuelle du renvoi de l'article 9-2 du décret
 88-145 ; articulation demi-traitement / indemnités journalières en
 disponibilité d'office ; création éventuelle d'un fonds FPT dédié à
-l'usure professionnelle ; calendrier prévoyance 2029 et contenu des
-décrets n° 2026-986 et 2026-987 ; seuil d'effectif et taux de pénalité du
+l'usure professionnelle ; montants de référence PSC du décret n° 2022-581
+(non lus) ; date d'application et contenu des décrets n° 2026-986 et
+2026-987 (non lus) ; date d'application de la loi n° 2025-1251 selon la
+convention en cours (art. 6) ; seuil d'effectif et taux de pénalité du
 plan d'action égalité ; date du prochain renouvellement général pour les
 nominations équilibrées ; périmètre de l'index égalité.
 
@@ -757,7 +992,9 @@ nominations équilibrées ; périmètre de l'index égalité.
 1. **Décision** — arrêté plaçant en CITIS, décision d'inaptitude/reclassement
    (acte faisant grief : motivation + voies de recours).
 2. **Organisation** — protocole télétravail, plan de prévention RPS, procédure
-   de saisine du conseil médical.
+   de saisine du conseil médical, échéancier d'instruction CITIS (dates et
+   pièces, §6), lettre de mission du médecin du travail (planning présenté
+   comme cadrage d'organisation, sans consigne sur l'activité médicale).
 3. **Pilotage** — délibération PSC, plan d'action égalité, note au DGS.
 4. **Communication** — note d'information aux agents (PSC, télétravail).
 
@@ -775,13 +1012,24 @@ une condition ou une autorité non vérifiée ne répare pas son affirmation.
   reclassement/PPR → disponibilité → retraite pour invalidité ou
   licenciement ; obligation de moyens du reclassement ; existence du plan
   d'action égalité et des nominations équilibrées.
+- **Lu le 07/12/2026** (version et champ applicables) : délais de
+  déclaration et d'instruction du CITIS, prolongation, placement provisoire
+  et retrait (décret 87-602, art. 37-3, 37-5, 37-9) ; indépendance, lettre
+  de mission, temps minimal et tiers temps du médecin du travail (décret
+  85-603, art. 11-1, 11-2, 19-1) ; dates de participation PSC (ordonnance
+  2021-175, art. 4, I, 3°) ; règle de bascule de la loi 2025-1251 (art. 6).
 - **À vérifier** : version applicable des durées et taux de congés à la
-  date du congé ; montants PSC ; indemnité télétravail ; modalités de la
+  date du congé ; montants PSC ; condition temporelle de la prolongation de
+  3 mois du CITIS ; maladie hors tableau (L822-20 non lu) ; statut d'emploi
+  d'un médecin vacataire ; indemnité télétravail ; modalités de la
   PPR (décret 85-1054 modifié) ; existence d'un fonds FPT dédié à l'usure
   professionnelle ; seuils et taux du plan d'action égalité ; date
   d'application du taux de 50 % aux emplois territoriaux.
-- **Débattu / mouvant** : mise en œuvre de la prévoyance obligatoire
-  (décrets du 23/10/2026, application au plus tôt le 1er janvier 2029).
+- **Débattu / mouvant** : mise en œuvre de l'adhésion obligatoire en
+  prévoyance (loi 2025-1251, art. 6 : 1er janvier 2029 ou terme antérieur
+  de la convention en cours ; décrets du 23/10/2026 non lus) ; organisation
+  du planning du médecin du travail (interprétation, aucun texte lu ne
+  l'attribue).
 
 ## 12. Checklist de branche
 
@@ -798,3 +1046,12 @@ une condition ou une autorité non vérifiée ne répare pas son affirmation.
    motivée selon le régime vérifié ; PPR proposée le cas échéant ?
 6. Plan d'action égalité et nominations équilibrées : seuils et taux
    vérifiés (jamais de mémoire) ?
+7. CITIS : échéance d'instruction calculée depuis la réception de la
+   déclaration complète, prolongation justifiée par pièce, placement
+   provisoire prévu, période couverte lue sur les certificats ?
+8. Médecin du travail : indépendance préservée, cadrage rattaché à la
+   lettre de mission et présenté comme interprétation, lien d'emploi lu sur
+   pièce ?
+9. PSC : date d'application établie à partir de la convention en cours et
+   de sa date de terme ; aucun montant de référence ni contenu des décrets
+   d'octobre 2026 donné sans lecture ?

@@ -401,6 +401,7 @@ Produits à la demande, **classés par niveau** (le niveau guide le format) :
 Gabarits et éléments obligatoires par type → `assets/`. Quand un livrable
 revient, **proposer d'en créer le gabarit**. Voir aussi `assets/preparation-rendez-vous-modele.md`,
 `assets/procedure-absence-constatee.md`, `assets/note-cst-modele.md`,
+`assets/note-sanction-disciplinaire.md`,
 `assets/courrier-organisations-syndicales-modele.md`
 et les variantes « Note de situation » et « Note à l'autorité territoriale » de
 `assets/note-modele.md`. Forme d'un document → rubrique « Forme des documents »
@@ -943,12 +944,14 @@ usage en acte :
 - **Protection sociale complémentaire (PSC)** — participation employeur
   prévoyance puis santé, calendrier progressif. Prévoyance : adhésion
   obligatoire aux garanties minimales du contrat collectif (loi
-  n° 2025-1251 du 22 décembre 2025, CGFP L827-6 et L827-11, en vigueur
-  depuis le 24/12/2025) ; décrets d'application n° 2026-986 et 2026-987 du
-  23 octobre 2026 (JO du 24/10/2026), applicables au 1er janvier 2029 ou
-  au terme de la convention de participation en cours. Jusque-là, le
-  chapitre Ier du décret n° 2022-581 reste applicable. Décrets lus en
-  partie seulement : relire le JORF avant toute citation.
+  n° 2025-1251 du 22 décembre 2025, CGFP L827-6 et L827-11, version
+  affichée depuis le 24/12/2025) ; décrets d'application n° 2026-986 et
+  2026-987 du 23 octobre 2026 (JO du 24/10/2026). L'application dans le
+  temps est réglée par l'art. 6 de la loi et dépend du terme de la
+  convention de participation en cours : lire `references/qvt-sante.md`
+  §5.6 avant de donner une date (participation de l'employeur et adhésion
+  de l'agent y sont distinguées). Décrets non relus le 07/12/2026 :
+  relire le JORF avant toute citation.
 - **RIFSEEP** — montants, groupes de fonctions, cadres d'emplois éligibles.
 - **Contractuels** — cas de recours élargis depuis la loi de
   transformation de la fonction publique (2019).
@@ -1731,6 +1734,129 @@ sur les suites dans les deux mois.]
 - [ ] **Deux pages** hors annexes.
 
 ================================================================================
+### SOURCE : GABARIT — note sur une sanction disciplinaire
+================================================================================
+
+# Gabarit — Note d'aide à la décision sur une sanction disciplinaire
+
+> Niveau **Pilotage**. Éclaire le choix d'une sanction par l'autorité
+> territoriale : faits établis, échelle, procédure, proportionnalité, risque
+> contentieux. La DRH expose les options et le risque ; la décision reste
+> celle de l'autorité. Distingue nettement ce qui est **certain**, **à
+> vérifier** et **hypothétique**. Règles :
+> `references/carriere-paie/statut-discipline.md` §5.5 (fonctionnaire) ;
+> `references/contractuels.md` §5.7 (contractuel, échelle propre). Champs `[ ]`.
+
+---
+
+**NOTE À [Maire / élu délégué]** — **DIFFUSION RESTREINTE**
+**Objet** : choix de la sanction disciplinaire envisagée à l'égard de [l'agent — désignation non nominative : emploi, catégorie]
+**Date** : [date] — **Rédacteur** : [direction des ressources humaines]
+**Niveau de confiance global** : [stable / à vérifier / débattu]
+
+### 1. Faits établis et pièces
+| Fait | Date | Pièce qui l'établit | Établi / à confirmer |
+|------|------|---------------------|----------------------|
+| [ ] | [ ] | [rapport, constat, témoignage, pièce pénale] | [ ] |
+
+- **Date de connaissance effective** de la réalité, de la nature et de
+  l'ampleur des faits : [date + pièce] (point de départ du délai de 3 ans).
+- Faits contestés par l'agent : [ ].
+
+### 2. Qualification du manquement
+- Obligation méconnue : [obligation statutaire ou déontologique — source à
+  vérifier].
+- Les faits constituent-ils une faute de nature à justifier une sanction ?
+  [analyse].
+
+### 3. Situation de l'agent
+- Statut : [fonctionnaire / stagiaire / contractuel CDD / CDI] — l'échelle
+  applicable en dépend.
+- Fonctions et niveau de responsabilité : [ ].
+- Manière de servir, antécédents disciplinaires non effacés : [ ].
+- Mesure conservatoire en cours : [suspension depuis le … / aucune].
+
+### 4. Sanctions envisageables et procédure requise
+| Sanction | Groupe | Procédure requise | Délais |
+|----------|--------|-------------------|--------|
+| [avertissement / blâme / exclusion ≤ 3 jours] | 1er | Droits de la défense, sans conseil de discipline | [ ] |
+| [ ] | 2e | Rapport de saisine, conseil de discipline, décision motivée | Convocation 15 jours avant la séance ; avis en 2 mois (1 mois si suspension) |
+| [ ] | 3e | Idem | Idem |
+| [ ] | 4e | Idem | Idem |
+
+> Contractuel : remplacer ce tableau par l'échelle de l'art. 36-1 du décret
+> 88-145 (consultation de la CCP hors des trois premières sanctions ;
+> procédure du décret 89-677 applicable par renvoi de l'art. 37-1).
+
+### 5. Analyse de proportionnalité
+> Méthode d'analyse recommandée, non liste de critères fixée par un texte.
+> Le juge contrôle que la sanction est proportionnée à la gravité des faits.
+
+| Critère | Éléments du dossier | Effet sur la sévérité |
+|---------|---------------------|-----------------------|
+| Gravité des faits | [ ] | [aggravant / atténuant / neutre] |
+| Fonctions et responsabilités | [ ] | [ ] |
+| Manière de servir et antécédents | [ ] | [ ] |
+| Circonstances | [ ] | [ ] |
+| Conséquences pour le service | [ ] | [ ] |
+| Reconnaissance des faits | [ ] | [ ] |
+
+- Jurisprudence comparable **lue** : [référence, sens de la décision] — ne
+  citer aucune décision non lue.
+
+### 6. Risque contentieux
+- Par sanction envisagée : [risque d'annulation faible / moyen / élevé +
+  motif].
+- Si la sanction retenue est plus sévère que l'avis du conseil de
+  discipline : éléments de fait justifiant cet écart [éléments] (prudence ;
+  aucun texte en vigueur lu ne l'exige, voir la référence §5.5.2).
+- Points de procédure à risque : [information de l'agent, droit de se taire,
+  communication du dossier, délais].
+
+### 7. Articulation avec une procédure pénale
+- Signalement au procureur (art. 40 du code de procédure pénale) : [fait le …
+  / à faire / sans objet] — version applicable à vérifier.
+- Poursuites pénales : [aucune / en cours / décision définitive du …] —
+  nature exacte de la mesure pénale qualifiée : [ ].
+- Effet sur le délai de 3 ans : [interrompu / non] — à vérifier.
+- Faits constatés par un jugement pénal définitif s'imposant : [ ] ; relaxe
+  au bénéfice du doute : sans autorité sur la faute disciplinaire.
+
+### 8. Calendrier et délais
+| Étape | Date | Source du délai |
+|-------|------|-----------------|
+| Expiration du délai de 3 ans | [ ] | [date de connaissance + 3 ans, interruptions] |
+| Information de l'agent, communication du dossier | [ ] | [ ] |
+| Saisine du conseil de discipline (rapport) | [ ] | [ ] |
+| Séance (convocation 15 jours avant) | [ ] | [ ] |
+| Avis attendu au plus tard | [ ] | [2 mois / 1 mois si suspension] |
+| Fin des 4 mois de suspension | [ ] | [date de la suspension + 4 mois ; contractuel : art. 36 A, et au plus la durée du contrat] |
+
+### 9. Options et recommandation
+| Option | Sanction | Avantages | Risques / limites | Conforme ? |
+|--------|----------|-----------|-------------------|-----------|
+| A — [ ] | [ ] | [ ] | [ ] | [oui / sous conditions] |
+| B — [sanction intermédiaire] | [ ] | [ ] | [ ] | [ ] |
+
+**Recommandation de la DRH** : [option + justification courte]. **Décision
+de l'autorité territoriale** : [à compléter par l'autorité].
+
+### 10. Points à sécuriser avant décision
+- [ ] Références confirmées en source primaire, version applicable à la date.
+- [ ] Faits établis par pièce ; date de connaissance documentée.
+- [ ] Droits de la défense respectés : si audition sur les griefs après
+      l'engagement disciplinaire, date et preuve de l'information sur le
+      droit de se taire avant la première audition, y compris si aucun
+      conseil de discipline ni aucune CCP ne sont requis.
+- [ ] Avis du conseil de discipline (ou de la CCP) obtenu si requis.
+- [ ] Décision motivée, voies et délais de recours (`assets/decision-modele.md`).
+
+> **Diffusion** : diffusion restreinte à l'autorité territoriale et aux
+> personnes chargées du dossier. Le gabarit ne contient **aucune donnée
+> nominative** ; la note renseignée en contient : ne pas la faire circuler
+> au-delà.
+
+================================================================================
 ### SOURCE : GABARIT — courrier aux organisations syndicales
 ================================================================================
 
@@ -2152,6 +2278,11 @@ Appliquer le noyau de vérification (matrice §2.2 du SKILL.md) dès que :
 14. **Oublier le coût chômage** (auto-assurance) d'un non-renouvellement de
      contrat ou d'un licenciement — le décider sans avoir chiffré l'impact
      budgétaire de l'ARE à la charge de la collectivité.
+15. **Sanction maximale voulue d'emblée** par l'autorité : exposer le risque
+     contentieux et les sanctions intermédiaires de l'échelle, documenter
+     l'analyse de proportionnalité, sans se substituer à la décision ; ne pas
+     présenter l'avis du conseil de discipline comme liant
+     (`references/carriere-paie/statut-discipline.md` §5.5).
 
 ## 9. Valeurs chiffrées (cf. socle §6)
 
@@ -2175,6 +2306,10 @@ Appliquer le noyau de vérification (matrice §2.2 du SKILL.md) dès que :
   C'est un **aide-mémoire de maintenance, jamais une source** : toujours
   reconfirmer la valeur en vigueur avant usage en acte, et **ne pas le citer**
   comme référence dans un livrable formel.
+- **Textes en abrogation différée relevés le 07/12/2026** : CGFP L532-2
+  (délai d'engagement des poursuites disciplinaires) et code de procédure
+  pénale, art. 40, au 01/01/2029 ; relire la version applicable à la date
+  du dossier (`references/carriere-paie/statut-discipline.md` §5.5).
 
 ## 10. Livrables (classés par niveau)
 
@@ -2184,8 +2319,10 @@ Appliquer le noyau de vérification (matrice §2.2 du SKILL.md) dès que :
    légalité.
 2. **Organisation** — fiche de procédure (tableau d'avancement, campagne de
    promotion interne, procédure disciplinaire).
-3. **Pilotage** — note au DGS/Maire sur une situation de carrière ;
-   délibération RIFSEEP/ISFE ou ratios promus-promouvables.
+3. **Pilotage** — note au DGS/Maire sur une situation de carrière ; note
+   d'aide à la décision sur le choix d'une sanction
+   (`assets/note-sanction-disciplinaire.md`) ; délibération RIFSEEP/ISFE ou
+   ratios promus-promouvables.
 4. **Communication** — courrier de réponse à une demande d'agent (disponibilité,
    temps partiel, mobilité ; pour la mobilité, voir `references/carriere-paie/mobilite.md` §10).
 
@@ -2232,6 +2369,9 @@ une condition ou une autorité non vérifiée ne répare pas son affirmation.
    signalé au décideur ?
 9. Absence constatée : preuve de l'absence réunie, arrêt de travail tardif
    écarté, calcul proportionnel montré, signataire compétent ?
+10. Discipline : faits établis par pièces, délai d'engagement compté depuis
+    la connaissance des faits, sanctions de l'échelle comparées, procédure
+    requise identifiée, proportionnalité documentée ?
 
 ================================================================================
 ### SOURCE : MODULE — Carrière, statut et discipline
@@ -2297,7 +2437,7 @@ personnelles — y compris pour création/reprise d'entreprise), congé parental
 - **Entretien professionnel annuel** : obligatoire, fonde l'appréciation de la
   valeur professionnelle.
 
-### 5.5 Discipline (échelle à confirmer en séance — CGFP, art. L533-1 et s.)
+### 5.5 Discipline (CGFP, art. L531-1 à L533-2 ; décret n° 89-677)
 
 **Avant l'engagement disciplinaire — accès aux pièces** : appliquer le CRPA
 pièce par pièce. L311-2 limite le droit à communication aux documents achevés
@@ -2341,16 +2481,26 @@ représentation à un fondement vérifié.
 
 Sources de ces précisions : CRPA L311-2, L311-6 et L311-7 ; CGFP L532-4 ;
 décret 89-677 art. 4 et 6 ; décision CETATEXT000048701432, textes du pack
-PISTE du 16/10/2026. La table ci-dessous reste un repère documentaire à
-confronter à L533-1 et aux textes propres lors de chaque réponse.
+PISTE du 16/10/2026.
 
+**Échelle des sanctions** : la table ci-dessous est conforme à L533-1
+(LEGIARTI000044425388, version du 01/03/2022) ; la colonne « conseil de
+discipline » applique L532-5 (LEGIARTI000044425422, version du 01/03/2022) :
+aucune sanction hors du 1er groupe sans consultation préalable de l'organisme
+siégeant en conseil de discipline. Articles consultés sur Légifrance le
+07/12/2026 ; relire la version applicable à la date de la sanction.
 
 | Groupe | Sanctions | Conseil de discipline |
 |--------|-----------|------------------------|
 | **1er** | Avertissement ; blâme ; exclusion temporaire ≤ 3 jours | **Non** |
-| **2e** | Radiation du tableau d'avancement ; abaissement d'échelon ; exclusion 4–15 jours | **Oui** |
-| **3e** | Rétrogradation ; exclusion 16 jours – 2 ans | **Oui** |
+| **2e** | Radiation du tableau d'avancement ; abaissement d'échelon à l'échelon immédiatement inférieur ; exclusion 4–15 jours | **Oui** |
+| **3e** | Rétrogradation au grade immédiatement inférieur ; exclusion 16 jours – 2 ans | **Oui** |
 | **4e** | Mise à la retraite d'office ; révocation | **Oui** |
+
+- **Radiation du tableau d'avancement en sanction complémentaire** : en FPT,
+  elle peut aussi être prononcée à titre complémentaire d'une sanction des
+  2e et 3e groupes (L533-2, LEGIARTI000044425386, version du 01/03/2022,
+  consulté le 07/12/2026).
 
 - Le **déplacement d'office** mentionné au 2e groupe par l'article L533-1 est
   expressément réservé à la **fonction publique de l'État** : ne pas l'ajouter
@@ -2375,16 +2525,53 @@ confronter à L533-1 et aux textes propres lors de chaque réponse.
   automatiquement ; qualifier leur chronologie. L'absence d'information
   n'entraîne pas automatiquement l'annulation : vérifier si la sanction repose
   de manière déterminante sur les propos recueillis sans cette information.
-- **Prescription** de l'action disciplinaire : **3 ans** à compter du jour où
-  l'administration a eu **connaissance effective** des faits (**art. L532-2
-  CGFP**, référence stable) ; délai **interrompu** en cas de poursuites pénales,
-  jusqu'à la décision définitive.
-- **Suspension** (art. L531-1 CGFP) : mesure **conservatoire**, **pas une
-  sanction** — en cas de faute grave (manquement professionnel ou infraction
-  pénale), écartement immédiat de l'agent avec **maintien du traitement** ;
-  situation à régler dans un délai de **4 mois** (sauf poursuites pénales),
-  modalités et sort du traitement au-delà **à vérifier**. Piège : ne pas la
-  confondre avec l'exclusion temporaire (qui, elle, est disciplinaire).
+- **Délai d'engagement des poursuites** : aucune procédure disciplinaire ne
+  peut être engagée au-delà de **3 ans** à compter du jour où l'administration
+  a eu **connaissance effective de la réalité, de la nature et de l'ampleur
+  des faits**. En cas de poursuites pénales, le délai est **interrompu**
+  jusqu'à la décision définitive de classement sans suite, de non-lieu,
+  d'acquittement, de relaxe ou de condamnation. Passé ce délai, les faits ne
+  peuvent plus être invoqués, sauf autre procédure disciplinaire engagée avant
+  son expiration (L532-2, LEGIARTI000044425430, version du 01/03/2022,
+  consultée sur Légifrance le 07/12/2026). **Article en abrogation différée
+  au 01/01/2029** : la version future (LEGIARTI000052848508) garde la règle
+  mais remplace « classement sans suite » par « classement judiciaire »
+  (ordonnance n° 2025-1091 du 19/11/2025, art. 19, d'après l'historique de
+  l'article). Relire la version applicable à la date de l'engagement.
+  Qualifier toute mesure pénale (classement, alternative aux poursuites,
+  composition pénale) avant de l'appliquer à cet article : ce point n'est pas
+  vérifié.
+- **Suspension** (L531-1 à L531-4) : mesure **conservatoire**, **pas une
+  sanction**. Piège : ne pas la confondre avec l'exclusion temporaire, qui est
+  disciplinaire.
+  - En cas de faute grave (manquement professionnel ou infraction de droit
+    commun), l'autorité disciplinaire peut suspendre l'agent ; elle **saisit sans délai
+    le conseil de discipline**. Traitement, indemnité de résidence et SFT
+    **maintenus**. Situation définitivement réglée dans un délai de
+    **4 mois** (L531-1). Le conseil se prononce alors en **1 mois** au lieu
+    de 2 (décret 89-677, art. 13 ; voir §5.5.1).
+  - **À l'expiration des 4 mois sans décision** : l'agent non poursuivi
+    pénalement est rétabli dans ses fonctions ; l'agent poursuivi l'est
+    aussi, sauf si les mesures de l'autorité judiciaire ou l'intérêt du
+    service y font obstacle (L531-2).
+  - **Agent non rétabli**, sur décision motivée : affectation provisoire dans
+    un emploi compatible avec un éventuel contrôle judiciaire, ou détachement
+    d'office provisoire ; fin quand la situation est réglée ou si les
+    poursuites rendent la prolongation impossible ; information du magistrat
+    et du procureur (L531-3).
+  - **Sort du traitement** : l'agent qui, en raison de poursuites pénales,
+    n'est ni rétabli, ni affecté, ni détaché provisoirement peut subir une
+    retenue d'**au plus la moitié** de la rémunération de L531-1 ; il conserve
+    la totalité des suppléments pour charges de famille (L531-4).
+  - L'articulation entre la saisine « sans délai », le délai d'avis d'un mois
+    et les 4 mois relève de la gestion du calendrier : le texte ne la règle
+    pas. Construire le rétroplanning dès la suspension.
+  - **Contractuel** : régime propre (décret 88-145, art. 36 A, lu le
+    07/12/2026) ; ne pas transposer L531-1 ni ce rétroplanning (voir
+    `references/contractuels.md` §5.7).
+  Sources : L531-1 (LEGIARTI000044425446), L531-2 (LEGIARTI000044425444),
+  L531-3 (LEGIARTI000044425442), L531-4 (LEGIARTI000044425440), versions du
+  01/03/2022 consultées sur Légifrance le 07/12/2026.
 - Toute sanction est un **acte faisant grief** → vérification + motivation +
   voies de recours (§7, §10).
 - Le **conseil de discipline de recours** a été supprimé par la réforme de
@@ -2423,6 +2610,181 @@ confronter à L533-1 et aux textes propres lors de chaque réponse.
   préfet (y compris pour un acte hors transmission obligatoire). En mode
   dégradé, ces contrôles constituent les pièces à faire vérifier ; ils ne
   permettent pas de certifier une obligation de transmission.
+
+#### 5.5.1 Conseil de discipline : saisine et procédure
+
+Sources de ce bloc : CGFP L532-4 à L532-10 et L533-6 (versions du 01/03/2022,
+L532-4 du 01/10/2025) ;
+décret n° 89-677 du 18/09/1989 (LEGITEXT000006067268, version du 11/12/2025),
+art. 1, 3 à 14 et 31 ; consultés sur Légifrance le 07/12/2026.
+
+- **Quand le saisir** : pour toute sanction hors du 1er groupe (L532-5).
+  L'avis du conseil et la décision de sanction sont **motivés** (L532-5).
+- **Instance** : formation de la CAP dont relève l'agent, présidée par un
+  magistrat administratif, à parité (décret 89-677, art. 1 ; L532-7 ;
+  L532-11 et L532-12 visent les commissions consultatives paritaires des
+  contractuels). Lieu de réunion choisi par le président parmi ceux que
+  liste l'art. 1 (selon que le fonctionnement est assuré ou non par un
+  centre de gestion) ; secrétariat et frais à la charge de la personne
+  publique auprès de laquelle la CAP est placée, remboursés le cas échéant au
+  centre de gestion par la collectivité (art. 1 et 3).
+  L'affiliation d'une collectivité de plus de 350 agents est **à vérifier**
+  localement. L'autorité disciplinaire ne peut pas siéger (art. 3).
+- **Information préalable de l'agent**, par écrit : procédure engagée, faits
+  reprochés, droit à communication intégrale du dossier au siège de
+  l'autorité territoriale, assistance d'un ou plusieurs conseils ; délai
+  suffisant ; pièces numérotées ; copie sur demande (art. 4 ; L532-4).
+- **Saisine** : par un **rapport** de l'autorité territoriale précisant les
+  faits reprochés et les circonstances dans lesquelles ils ont été commis
+  (L532-9). L'agent est invité à prendre connaissance de ce rapport et de ses
+  annexes (art. 5).
+- **Convocation** : par le président, **15 jours au moins** avant la séance,
+  par lettre recommandée avec avis de réception ; observations écrites ou
+  orales, témoins, conseils. L'autorité territoriale est convoquée de même et
+  a les mêmes droits (art. 6 et 7 ; L532-10). Un témoin cité qui s'estime
+  victime de discriminations de la part de l'agent poursuivi peut se faire
+  assister d'une tierce personne (L532-6).
+- **Report** : un seul par partie, décidé à la majorité des présents
+  (art. 8).
+- **Séance** : rappel des conditions de communication du dossier, lecture du
+  rapport, audition des témoins, ultimes observations ; délibéré à huis clos ;
+  enquête possible à la majorité (art. 9 à 11). Quorum : moitié plus une voix
+  par représentation ; à défaut, nouvelle convocation et délibération valable
+  quel que soit le nombre de présents (L532-8).
+- **Vote** : le président met aux voix la proposition la plus sévère exprimée
+  au délibéré, puis, à défaut de majorité des présents, les sanctions
+  suivantes de l'échelle en descendant. Si aucune n'est adoptée, il propose
+  qu'aucune sanction ne soit prononcée. La proposition adoptée est motivée et
+  transmise à l'autorité ; si aucune proposition n'obtient la majorité, le
+  président en informe l'autorité (art. 12).
+- **Délai d'avis** : **2 mois** à compter de la saisine, non prorogé par une
+  enquête ; **1 mois** si l'agent est suspendu ; prolongé de la durée d'un
+  report (art. 13).
+- **Effacement** des sanctions des 2e et 3e groupes : demande possible après
+  10 ans de services effectifs à compter de la date de la sanction ; refus
+  possible seulement si une autre sanction est intervenue pendant cette
+  période (L533-6, LEGIARTI000044425376, version du 01/03/2022, consulté le
+  07/12/2026). L'art. 31 du décret 89-677 (condition de « comportement
+  général », avis du conseil) n'a pas été mis à jour : en cas de
+  divergence, la loi prime. Blâme et exclusion du 1er groupe : effacement
+  automatique après 3 ans sans nouvelle sanction (L533-5).
+
+#### 5.5.2 Portée de l'avis et décision de l'autorité
+
+- L'avis est communiqué **sans délai** à l'agent et à l'autorité
+  territoriale, qui statue par **décision motivée** ; la sanction est
+  **immédiatement exécutoire** (décret 89-677, art. 14, LEGIARTI000042650806,
+  version du 10/12/2020, consulté le 07/12/2026).
+- **Sanction plus sévère que celle proposée** — *interprétation, non lettre
+  du texte* : aucun texte lu n'interdit à l'autorité de prononcer une
+  sanction plus sévère que la proposition du conseil ; L532-5 et l'art. 14
+  exigent une consultation préalable et une décision motivée. L'ancien
+  recours devant le conseil de discipline de recours, ouvert notamment quand
+  une sanction hors du 1er groupe était prononcée sans majorité au conseil
+  (ancien art. 15), est abrogé, comme l'ancien art. 24 qui le réservait à
+  une sanction plus sévère que la proposition du conseil (abrogés le
+  10/12/2020, lus le 07/12/2026). Aucun texte en vigueur lu ne règle donc
+  l'écart. L'avis se lit comme consultatif ; s'en écarter accroît le risque
+  contentieux au regard du contrôle de proportionnalité (§5.5.3). Décision
+  lue : CE, 30/04/2025, n° 489176 (inédit, référé, fonction publique de
+  l'État, CETATEXT000051538837), point 4 : le juge des référés n'a pas
+  commis d'erreur de droit en jugeant non sérieux le moyen d'insuffisante
+  motivation d'une révocation, alors même qu'elle n'énonçait pas les raisons
+  de sa sévérité accrue par rapport à la proposition du conseil. Portée
+  limitée (référé, inédit) : par prudence, motiver en fait la sévérité
+  retenue, sans présenter cette motivation comme une exigence textuelle.
+- Ne jamais présenter l'avis comme liant l'autorité, ni comme sans
+  conséquence.
+
+#### 5.5.3 Proportionnalité : contrôle du juge et méthode d'analyse
+
+**Ce que juge le Conseil d'État** (CE, Assemblée, 13/11/2013, n° 347704,
+publié au Lebon, CETATEXT000028195236, lu sur Légifrance le 07/12/2026) :
+- point 5 : le juge de l'excès de pouvoir saisi d'une sanction recherche si
+  les faits reprochés constituent des fautes de nature à justifier une
+  sanction et si la sanction retenue est **proportionnée à leur gravité**
+  (contrôle normal, selon les abstracts) ;
+- point 6 : une moindre sévérité envers d'autres agents pour des faits
+  comparables est **sans incidence** sur la légalité de la sanction.
+CE, 18/11/2022, n° 457565 (mentionné aux tables, CETATEXT000046577816, lu le
+07/12/2026) applique ce contrôle (points 10 et 14). Les deux affaires
+concernent des fonctionnaires de l'État ; le point 5 de n° 347704 vise
+tout « agent public ».
+
+**Grille d'analyse — méthode recommandée, non critères posés par un texte
+lu.** Documenter chaque critère par une pièce :
+
+| Critère | Ce qu'il faut établir | Pièces |
+|---|---|---|
+| Gravité des faits | Nature du manquement, caractère intentionnel ou répété, atteinte aux obligations | Rapport, constats, témoignages |
+| Fonctions et niveau de responsabilité | Exigences propres au poste (encadrement, maniement de fonds, contact du public) | Fiche de poste, organigramme |
+| Manière de servir et antécédents | Évaluations, sanctions antérieures non effacées | Comptes rendus d'entretien, dossier |
+| Circonstances | Contexte de travail, consignes, état de santé connu, provocation | Pièces de service |
+| Conséquences pour le service | Atteinte au fonctionnement, à l'image, préjudice | Pièces chiffrées, articles |
+| Reconnaissance des faits | Attitude de l'agent pendant la procédure | Observations écrites, procès-verbal d'entretien |
+
+- Rechercher et **lire** à chaque dossier une jurisprudence comparable
+  (sanctions confirmées et annulées pour des faits proches) ; ne pas citer
+  de décision non lue.
+- Ne pas fonder la sévérité sur une comparaison avec d'autres agents, ni
+  l'écarter pour ce seul motif (point 6 de la décision n° 347704).
+- Exposer pour chaque sanction envisageable de l'échelle la procédure requise
+  et le risque d'annulation. Gabarit : `assets/note-sanction-disciplinaire.md`.
+
+#### 5.5.4 Poursuites pénales, signalement et chose jugée
+
+- **Signalement au procureur** : toute autorité constituée, tout officier
+  public ou fonctionnaire qui, dans l'exercice de ses fonctions, acquiert la
+  connaissance d'un crime ou d'un délit est tenu d'en aviser **sans délai**
+  le procureur de la République et de lui transmettre renseignements,
+  procès-verbaux et actes (code de procédure pénale, art. 40,
+  LEGIARTI000006574933, version du 10/03/2004, consulté le 07/12/2026).
+  Article en **abrogation différée au 01/01/2029** ; l'article de reprise
+  n'est pas identifié : le rechercher avant toute citation postérieure. Qui
+  rédige et transmet le signalement dans la collectivité relève de
+  l'organisation interne.
+- **Indépendance des procédures** : aucun texte lu ne pose de principe
+  général ; les textes organisent seulement l'interruption du délai de 3 ans
+  (L532-2 ; art. 36 du décret 88-145 pour le contractuel) et la faculté,
+  pour le conseil de discipline, de **proposer à la majorité des présents de
+  suspendre la procédure** jusqu'au jugement du tribunal répressif ; si
+  l'autorité décide de poursuivre, le conseil se prononce dans les délais de
+  l'art. 13 à compter de la notification de cette décision (décret 89-677,
+  art. 13). La procédure disciplinaire peut donc avancer sans attendre le
+  pénal, sous ces réserves.
+- **Autorité de la chose jugée au pénal** : elle ne s'impose à
+  l'administration et au juge administratif que pour les **constatations de
+  fait** qui sont le support nécessaire d'un jugement **définitif** ; elle ne
+  s'attache pas aux motifs d'une relaxe fondée sur le doute ou l'absence de
+  preuve (CE, 18/11/2022, n° 457565, point 12 ; « en principe » ; affaire
+  de la fonction publique de l'État, point non repris dans les abstracts
+  des tables). La même décision admet la
+  communication du rapport d'enquête administrative et des procès-verbaux
+  d'audition, sauf préjudice grave pour les témoins (point 8).
+- Une composition pénale ou une alternative aux poursuites n'a été ni
+  recherchée ni qualifiée : ne pas en déduire des « poursuites pénales » au
+  sens de L532-2, ni une autorité de chose jugée, sans vérification.
+
+#### 5.5.5 Pièges propres à la discipline
+
+1. **L'autorité veut d'emblée la sanction la plus lourde** (cas type :
+   révocation souhaitée avant toute analyse). Le rôle de la DRH est
+   d'exposer le risque contentieux au regard du contrôle de proportionnalité
+   et les sanctions intermédiaires de l'échelle, avec leur procédure ; la
+   décision reste celle de l'autorité territoriale. Ne pas s'y substituer, ne
+   pas taire le risque.
+2. Présenter l'avis du conseil de discipline comme liant, ou s'en écarter
+   sans motiver en fait la sévérité retenue (§5.5.2).
+3. Saisir le conseil sans rapport décrivant faits et circonstances (L532-9),
+   ou convoquer l'agent moins de 15 jours avant la séance (art. 6).
+4. Laisser courir la suspension au-delà de 4 mois sans décision ni
+   rétablissement, ou supprimer le traitement d'un agent suspendu en dehors
+   de la retenue de L531-4.
+5. Calculer le délai de 3 ans à partir de la date des faits, et non de la
+   connaissance effective de leur réalité, nature et ampleur.
+6. Attendre la décision pénale par principe, ou au contraire tenir une relaxe
+   au bénéfice du doute pour une preuve de l'absence de faute.
+7. Fonder la sévérité, ou son allègement, sur le traitement d'autres agents.
 
 ================================================================================
 ### SOURCE : MODULE — Rémunération et paie
@@ -3833,6 +4195,15 @@ invalidité ; égalité professionnelle (plan d'action, nominations
 - **Origine de l'affection** : maladie ordinaire vs imputable au service (CITIS).
 - **Organisation locale** : médecine de prévention interne ou conventionnée ;
   délibération télétravail ; offre d'action sociale (CNAS, COS).
+- **Médecin du travail** : mode d'organisation du service (L812-3), lettre
+  de mission (existence, contenu, date), nature du lien (contrat, vacation,
+  convention : à lire, non présumée), effectif suivi et agents en
+  surveillance particulière (temps minimal, art. 11-1 du décret 85-603).
+- **CITIS — dates** : date de l'accident ou de la première constatation
+  médicale ; date de **réception** de la déclaration complète (formulaire et
+  certificat) ; date des résultats d'examens (maladie) ; date et objet de
+  l'événement de prolongation (enquête, médecin agréé, conseil médical) et
+  du courrier informant l'agent ; dates des certificats d'arrêt.
 - **Reprise après congé et temps partiel thérapeutique** : recueillir la
   demande et le certificat médical mentionnant quotité, durée et modalités
   prescrites, la date de reprise, les droits à congé restants et, le cas
@@ -3846,7 +4217,9 @@ invalidité ; égalité professionnelle (plan d'action, nominations
   En dégradé, conserver ces éléments comme questions documentaires, sans
   certifier une saisine, une compétence, un délai ou un droit au maintien.
 - **PSC** : date de référence, couverture santé ou prévoyance, contrats ou
-  conventions de participation et leurs échéances, délibération locale,
+  conventions de participation et leurs échéances (convention en cours au
+  1er janvier 2022 et à la publication de la loi 2025-1251, avec sa date de
+  terme), délibération locale,
   existence d'un **accord collectif**, validité et clauses d'adhésion/dispense.
   Demander l'accord ou le constat de son absence ; un contrat collectif ne
   prouve pas à lui seul l'existence d'un accord collectif valide.
@@ -3872,7 +4245,63 @@ invalidité ; égalité professionnelle (plan d'action, nominations
 
 ### 5.2 Suivi médical et instances
 - **Médecine de prévention** : suivi des agents (visites), action sur le milieu
-  de travail.
+  de travail. Cadre d'organisation et indépendance du médecin : voir
+  ci-dessous.
+- **Médecin du travail : ce que garantissent les textes.** Sources : CGFP
+  L812-3 à L812-5 (versions du 01/03/2022) ; décret n° 85-603 du 10/06/1985
+  (LEGITEXT000006065048, version du 12/12/2025), art. 11, 11-1, 11-2, 13-1,
+  19-1, 20-1, 21, 21-1, 21-2, 24 et 26 ; consultés sur Légifrance le
+  07/12/2026.
+  - **Obligation** de disposer d'un service de médecine préventive : service
+    propre, ou adhésion à un service interentreprises, à un service commun
+    ou au service du centre de gestion ; dépenses à la charge de l'employeur
+    (L812-3). Le service est placé sous la responsabilité de l'autorité
+    territoriale, animé et coordonné par le médecin ; une convention garantit
+    l'indépendance des intervenants extérieurs (art. 11).
+  - **Indépendance** : activité médicale exercée en toute indépendance, dans
+    l'intérêt exclusif de la santé et de la sécurité des agents ; ni visite
+    d'aptitude, ni contrôle (art. 11-2).
+  - **Lettre de mission** de l'autorité territoriale (ou du centre de
+    gestion) : services couverts, objectifs, conditions d'exercice, temps de
+    travail (art. 11-2).
+  - **Protection du lien** : non-renouvellement pour réorganisation, avec
+    information de la formation spécialisée ou du CST ; rupture pour motif
+    disciplinaire ou lié à la personne, après avis préalable de l'instance,
+    consultation du dossier, convocation écrite, entretien et décision
+    motivée ; faute déontologique : procédure de L4124-2 du code de la santé
+    publique (non lu), suspension possible du lien (art. 11-2).
+  - **Temps minimal** : 1 heure par mois pour 20 agents, ou pour 10 agents
+    des catégories de l'art. 21 (art. 11-1). **Au moins un tiers** du temps
+    consacré au milieu de travail ; libre accès aux lieux de travail
+    (art. 19-1).
+  - **Ce que fixe le médecin** : objectifs et modalités de fonctionnement du
+    service dans un protocole écrit (art. 13-1) ; périodicité des visites des
+    agents en surveillance particulière (art. 20-1, 21) ; opportunité d'une
+    téléconsultation, avec consentement écrit de l'agent (art. 11).
+  - **Visites** : visite d'information et de prévention au moins tous les
+    5 ans ; régime renforcé et visite intermédiaire selon les art. 20-1 et
+    21 ; visite à la demande de l'agent sans que l'administration en
+    connaisse le motif (art. 21-1) ; l'autorité peut demander au médecin de
+    recevoir un agent en l'en informant (art. 21-2). Seul le médecin propose
+    des aménagements de poste ; l'autorité qui ne les suit pas motive par
+    écrit et informe l'instance (art. 24). Rapport d'activité annuel à
+    l'autorité, à l'instance compétente et au centre de gestion (art. 26).
+- **Organiser sans toucher à l'indépendance — interprétation et méthode.**
+  Aucun texte lu n'attribue expressément la tenue du planning à l'employeur
+  ou au médecin. La lettre de mission (« conditions d'exercice », « temps de
+  travail ») paraît le support pour fixer un volume horaire, des plages, un
+  préavis d'absence, la transmission anticipée du planning des consultations
+  et sa répartition dans le mois, ainsi qu'un circuit de convocation. Limites
+  à respecter : indépendance de l'activité médicale (art. 11-2), tiers temps
+  en milieu de travail (art. 19-1), périodicités définies par le médecin
+  (art. 20-1, 21), visite à la demande de l'agent (art. 21-1). Formulation à
+  garder au conditionnel dans tout courrier au médecin.
+- **Médecin vacataire ou contractuel** : le décret mentionne un « lien
+  contractuel » et un « engagement » (art. 11-2) sans régler le statut
+  d'emploi. Le statut d'un médecin vacataire **n'a pas été vérifié** : lire
+  le contrat ou l'acte d'engagement avant de le qualifier ; critères du
+  vacataire, non vérifiés pour ce cas : `references/recrutement-formation.md`
+  §5.2.
 - **Conseil médical** : depuis le 1er février 2022, **fusion** du comité
   médical et de la commission de réforme (décret n° 2022-350). Formations
   restreinte et plénière. En matière d'**imputabilité au service**, lorsqu'un
@@ -3970,6 +4399,68 @@ invalidité ; égalité professionnelle (plan d'action, nominations
   et **décret n° 2019-301 du 10 avril 2019** (CITIS dans la FPT) — *ne pas
   viser le décret n° 2019-122 du 21 février 2019, propre à la fonction publique
   d'État*.
+- **CITIS : déclaration, instruction, placement provisoire.** Sources : CGFP
+  L822-18, L822-21, L822-22 (versions du 01/03/2022) ; décret 87-602
+  (LEGITEXT000049428936, version du 01/09/2026), art. 37-2 (version du
+  01/08/2026), 37-3 (version du 13/04/2019), 37-4 à 37-9 (versions du
+  18/04/2024), 37-10 (version du 14/03/2022) ; consultés sur Légifrance le
+  07/12/2026.
+  - **Présomption** : l'accident survenu dans le temps et le lieu du
+    service, dans l'exercice des fonctions ou de leur prolongement normal,
+    est imputable, sauf faute personnelle ou circonstance particulière le
+    détachant du service (L822-18). En CITIS, intégralité du traitement
+    jusqu'à la reprise ou la mise à la retraite (L822-22).
+  - **Déclaration** (art. 37-2, 37-3) : formulaire remis par l'autorité
+    dans les 48 heures de la demande, accompagné du certificat médical
+    requis (nature et siège des lésions et, s'il y a lieu, durée probable
+    de l'incapacité). Accident de service ou de trajet : déclaration dans
+    les **15 jours** de l'accident ; si le certificat est établi dans les
+    **2 ans à compter de l'accident**, le délai de 15 jours court à la
+    constatation médicale. Maladie professionnelle : **2 ans** depuis
+    la première constatation médicale ou, selon le cas, depuis l'information
+    de l'agent par certificat sur le lien possible avec le travail. Si le
+    tableau est modifié après constat médical de la maladie désormais inscrite,
+    vérifier le régime particulier de l'art. 37-3 II : délai de deux ans
+    depuis l'entrée en vigueur de la modification ; effets limités aux
+    congés, honoraires et frais directement liés et postérieurs à cette date.
+    En cas d'incapacité temporaire, transmission du certificat dans les
+    **48 heures** de son établissement : le retard peut entraîner une
+    réduction de moitié de la rémunération calculée selon l'art. 37-3 III,
+    et non un rejet de la déclaration pour ce seul motif. Le rejet vise
+    les délais des I et II. Pour les trois délais, vérifier les exceptions
+    du IV (CSS L169-1, force majeure, impossibilité absolue, motifs légitimes).
+    [Art. 37-3](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000038369041),
+    relu le 07/12/2026.
+  - **Instruction** (art. 37-4, 37-5) : expertise par un médecin agréé et
+    enquête administrative possibles. Délai pour se prononcer : **1 mois**
+    (accident) ou **2 mois** (maladie) à compter de la **réception de la
+    déclaration** (et, pour la maladie, des résultats des examens prescrits
+    par les tableaux). **Prolongé de 3 mois** en cas d'enquête (accident de
+    trajet ou maladie du dernier alinéa de L822-20), d'examen par le médecin
+    agréé ou de saisine du conseil médical ; l'agent en est informé.
+  - **Conseil médical** : consultation dans les seuls cas de l'art. 37-6
+    (faute personnelle ou circonstance détachant l'accident du service ; fait
+    personnel ou circonstance étrangère pour le trajet ; maladie de L822-20
+    hors conditions de son premier alinéa). La formation plénière examine le
+    dossier dans le mois de l'inscription (2 mois en cas de mesures
+    d'instruction), dossier consultable 10 jours avant (art. 7).
+  - **Expiration du délai sans décision** : l'agent **est placé** en CITIS
+    **à titre provisoire** pour la durée d'incapacité du certificat (ou de la
+    prolongation) ; la décision notifiée mentionne le retrait possible
+    (art. 37-5). C'est un effet obligatoire du dépassement, pas une option.
+  - **Décision** (art. 37-9) : placement en CITIS pour la durée de l'arrêt.
+    Refus d'imputabilité : **retrait** du placement provisoire et reversement
+    des sommes indues. Aucun délai de retrait n'est fixé par les textes lus :
+    ne pas en inventer. Demande présentée pendant un congé de maladie : le
+    CITIS part du 1er jour de ce congé. Prolongation : nouveau certificat
+    dans les formes de l'art. 37-2. Contrôle par médecin agréé à tout moment,
+    au moins une fois par an au-delà de 6 mois de prolongation (art. 37-10).
+  - **Délai d'instruction ≠ durée du congé** : le délai d'instruction borne
+    la date de la **décision** ; la **période couverte** par le CITIS suit les
+    certificats d'arrêt (art. 37-5, 37-9) et L822-22. Calcul : voir §6.
+  - **Non vérifié** : L822-19 (trajet), L822-20 (maladie, tableaux, seuil
+    d'incapacité), L822-23 et L822-24 non lus ; décret 2019-301 non relu le
+    07/12/2026. Les lire avant de traiter une maladie hors tableau.
 - **Arrêts de travail et contrôle (décret n° 2026-705, fonctionnaires)** :
   le décret aligne les arrêts des agents publics sur ceux des salariés.
   Dans le décret 87-602 :
@@ -4257,44 +4748,105 @@ Source : L131-8 (LEGIARTI000044427678), pack PISTE du 16/10/2026.
   principe**, mais son contenu relève du **choix local**.
 
 ### 5.6 Protection sociale complémentaire (PSC) — point d'actualité
-Participation employeur **obligatoire** (ordonnance n° 2021-175, décret
-n° 2022-581, loi n° 2025-1251 du 22 décembre 2025) :
-- **Prévoyance** (incapacité, invalidité, décès) : obligatoire **depuis le
-  1er janvier 2025**.
-- **Santé** (mutuelle) : obligatoire **depuis le 1er janvier 2026**.
-- La **loi n° 2025-1251 du 22 décembre 2025** (CGFP L827-6 et L827-11,
-  versions en vigueur depuis le 24/12/2025, consultées sur Légifrance le
-  03/11/2026) rend **obligatoire la souscription des garanties minimales de
-  prévoyance** du contrat collectif issu d'une convention de participation
-  (incapacité, invalidité, inaptitude, décès) ; un accord collectif valide
-  peut étendre l'obligation à l'ensemble des garanties. La participation
-  employeur en prévoyance est d'**au moins la moitié** de la cotisation
-  correspondant aux garanties minimales (L827-11), garanties fixées par le
-  décret n° 2026-987 et donc applicables à la même date que lui (voir
-  ci-dessous). L827-6 présente toujours
-  la conclusion de la convention comme une faculté.
-- **Décrets d'application du 23 octobre 2026** (JO du 24/10/2026) :
-  n° 2026-986 (contrats collectifs, adhésion obligatoire, dispenses,
-  comité de pilotage paritaire, marché de 6 ans) et n° 2026-987 (garanties
-  minimales : indemnités complémentaires portant à 90 % de la rémunération
-  nette à compter du passage à demi-traitement ; rente d'invalidité).
-  **Application au 1er janvier 2029**, ou au terme de la convention de
-  participation en cours si celui-ci est postérieur. Jusque-là, le chapitre
-  Ier du décret n° 2022-581 reste applicable. Contenu détaillé des décrets
-  lu en partie seulement : relire le JORF avant toute citation littérale.
 
-> Montants planchers et taux de participation **évoluent** → données volatiles,
-> à vérifier (§9). Débat préalable obligatoire en assemblée et association du CST.
+Sources de cette section, consultées sur Légifrance le 07/12/2026 :
+ordonnance n° 2021-175, art. 4 (LEGIARTI000053283388, rédaction en vigueur
+depuis le 31/12/2025, modifiée par la loi n° 2025-1403 du 30/12/2025,
+art. 75, d'après l'historique de l'article ; loi non lue) ; CGFP L827-1, L827-2, L827-7, L827-9, L827-10
+(versions du 01/03/2022) ; L827-4, L827-6, L827-11 (versions du 24/12/2025) ;
+loi n° 2025-1251 du 22/12/2025 (LEGITEXT000053145432), art. 4, 5 et 6.
 
-**Participation et adhésion sont distinctes.** Pour la santé, vérifier si
-un accord collectif valide prévoit la souscription obligatoire des agents
-(CGFP L827-2, [référence officielle à consulter dans sa version applicable](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044424412)).
-Examiner le contrat, l'accord et ses clauses avant de qualifier l'adhésion.
-Pour la prévoyance, vérifier aussi le calendrier de la réforme et le régime
-transitoire du contrat existant ; ne pas déduire la règle de santé de celle
-de prévoyance. Distinguer minimum national et participation locale.
-En mode dégradé, ces éléments sont des pièces et contrôles à faire vérifier ;
-aucun calendrier, montant ou caractère obligatoire n'est certifié.
+**Participation de l'employeur et adhésion de l'agent sont deux questions
+distinctes.** Traiter chacune, risque par risque.
+
+**1. Participation de l'employeur** (FPT : santé et, par dérogation à
+L827-1, prévoyance — L827-9).
+- **Prévoyance** : participation obligatoire **applicable depuis le
+  1er janvier 2025** (L827-11 ; ordonnance 2021-175, art. 4, I, 3°).
+  Plancher dans la version 2022 de L827-11 : au moins 20 % d'un montant de
+  référence fixé par décret ; dans la version issue de la loi 2025-1251 :
+  au moins la moitié de la cotisation ouvrant droit aux garanties minimales
+  du contrat collectif de L827-6, garanties fixées par décret. Laquelle
+  s'applique dépend de la date d'application de la loi (point 2, règle de bascule). Par
+  inférence, la version 2022 resterait celle de la collectivité jusqu'à
+  cette date : à confirmer par la lecture du décret 2022-581 et des décrets
+  2026-986 et 2026-987.
+- **Santé** : participation obligatoire **applicable depuis le 1er janvier
+  2026** (L827-10 ; ordonnance 2021-175, art. 4, I, 3°) : garanties
+  minimales du II de L911-7 CSS, participation d'au moins la moitié d'un
+  montant de référence fixé par décret.
+- **Réserve** : pour l'employeur qui avait une **convention de participation
+  en cours au 1er janvier 2022**, l'application court à compter du terme de
+  cette convention (prolongation d'un an, puis report d'un an supplémentaire
+  sans dépasser le 31/12/2026 ; ordonnance, art. 4, I, 1°).
+- **Montants de référence** (décret n° 2022-581) : **non lus**. Aucun montant
+  ni aucun chiffre en euros sans lecture du décret en session.
+
+**2. Adhésion de l'agent.**
+- **Santé** : facultative, sauf accord valide (L223-1) prévoyant un contrat
+  collectif à souscription obligatoire de tout ou partie des garanties
+  (L827-2). Examiner l'accord et ses clauses avant de qualifier l'adhésion.
+- **Prévoyance** : la souscription des garanties minimales du contrat
+  collectif issu d'une convention de participation devient **obligatoire**
+  (L827-6, version 2025) ; un accord collectif peut étendre l'obligation ;
+  dispenses fixées par décret en Conseil d'État. Cette obligation ne vaut
+  **qu'à la date d'application fixée par l'art. 6 de la loi 2025-1251** :
+  la version consolidée datée du 24/12/2025 n'est pas applicable d'emblée à
+  toutes les collectivités.
+- **Règle de bascule** (loi 2025-1251, art. 6, pour ses art. 1 à 3) :
+  - sans convention de participation en cours à la publication de la loi :
+    **1er janvier 2029** ;
+  - convention en cours dont le terme est **antérieur** au 1er janvier 2029 :
+    à compter de ce terme ;
+  - convention en cours dont le terme est **postérieur** : mise en
+    conformité « à compter de cette date », dans le respect du code de la
+    commande publique. **Réserve** : l'antécédent de « cette date » est
+    ambigu dans le III de l'art. 6 (1er janvier 2029 ou date de publication
+    de la loi) ; ne pas trancher sans les travaux préparatoires ou une
+    position officielle lue.
+  Pièce à demander : la convention en cours et sa date de terme.
+- Contrat collectif à adhésion obligatoire en prévoyance : l'organisme ne
+  peut refuser la prise en charge des suites d'états pathologiques
+  antérieurs à l'adhésion (loi 2025-1251, art. 4). Agent en congé pour
+  raison de santé à la prise d'effet du contrat collectif, titulaire d'un
+  contrat individuel : obligation opposable seulement après 30 jours
+  consécutifs de reprise ; participation maintenue sur son contrat
+  individuel ; proposition obligatoire de souscrire (art. 5).
+
+**3. Modalités possibles.**
+- **Santé** : contrat labellisé, ou vérification de la solidarité par la
+  mise en concurrence d'une convention de participation (L827-4, II).
+- **Prévoyance** : seule la convention de participation après mise en
+  concurrence permet de vérifier la solidarité (L827-4, III, version 2025).
+- **Convention de participation** conclue par la collectivité après mise en
+  concurrence, l'aide étant alors réservée aux agents ayant souscrit le
+  contrat collectif (L827-6), ou par le **centre de gestion** pour le compte
+  des collectivités, éventuellement au niveau régional ou interrégional
+  (L827-7). Les modalités d'adhésion à la convention du centre de gestion
+  (délibération, frais, durée, résiliation) ne figurent pas dans les textes
+  lus : les demander au centre de gestion.
+- Débat de l'assemblée délibérante prévu par l'ordonnance (art. 4, III) ;
+  association du CST : voir `references/cst-dialogue-social.md`.
+
+**4. Décrets du 23 octobre 2026 — sous réserve.** N° 2026-986 (contrats
+collectifs, adhésion obligatoire, dispenses, comité de pilotage paritaire,
+durée du marché) et n° 2026-987 (garanties minimales de prévoyance, dont le
+niveau des indemnités complémentaires et la rente d'invalidité) : contenu
+**non lu en session** (identifiants LEGITEXT000055014305 et
+LEGITEXT000055014890 récupérés ; texte inaccessible par l'outil le
+07/12/2026). Leur date d'application, la phrase « application au 1er janvier
+2029, ou au terme de la convention de participation en cours si celui-ci est
+postérieur » et le maintien du chapitre Ier du décret 2022-581 jusque-là
+sont **à vérifier** : pour la loi elle-même, l'art. 6 retient une autre
+règle (terme antérieur : application dès ce terme). Relire le JORF avant
+toute citation, tout chiffre ou toute date.
+
+> Montants de référence, planchers et taux de participation **évoluent** →
+> données volatiles, à vérifier (§9).
+
+En mode dégradé, ces éléments sont des pièces et contrôles à faire
+vérifier ; aucun calendrier, montant ou caractère obligatoire n'est certifié
+au-delà des articles cités ci-dessus.
 
 ### 5.7 Égalité professionnelle
 
@@ -4469,6 +5021,25 @@ Peu de calculs propres ; pour la participation PSC et les indemnités
 (télétravail), appliquer la méthode calculs du gabarit (hypothèses, données
 manquantes, valeurs volatiles à vérifier).
 
+**Échéance d'instruction d'un CITIS** (décret 87-602, art. 37-5 ; §5.3).
+Afficher le calcul en quatre lignes :
+1. **Point de départ** : réception de la déclaration au sens de l'art. 37-2
+   (pièce : accusé ou cachet de réception). Pour la maladie, si les tableaux
+   prescrivent des examens complémentaires, vérifier aussi la date de
+   réception de leurs résultats : retenir la date à laquelle ces deux
+   éléments requis sont reçus (pièce : leur date de réception) ; sinon ne
+   pas attendre un résultat non requis.
+2. **Durée** : 1 mois (accident) ou 2 mois (maladie).
+3. **Prolongation** : + 3 mois si enquête (cas visés), examen par un médecin
+   agréé ou saisine du conseil médical (pièces : courrier d'information de
+   l'agent, date de saisine ou de l'expertise). Le texte ne dit pas si
+   l'événement doit intervenir avant l'expiration du délai initial : le
+   signaler, ne pas trancher.
+4. **Résultat** : date limite de décision ; au-delà, placement provisoire
+   obligatoire pour la durée d'incapacité du certificat en cours.
+Calculer avec les dates réelles, jamais avec des dates supposées. La période
+couverte par le congé se lit, à part, sur les certificats d'arrêt.
+
 ## 7. Déclencheurs de vérification
 
 - Durées et conditions de **congés** (titulaire vs contractuel).
@@ -4486,6 +5057,16 @@ manquantes, valeurs volatiles à vérifier).
   consolidation** ne met pas en elle-même fin à la prise en charge et n'a
   pas à être motivée au titre du 6° de CRPA L211-2 (CE, 29/09/2026,
   n° 495978, B, consulté sur Légifrance le 03/11/2026).
+- **CITIS — délais** : échéance d'instruction calculée et montrée (§6) ;
+  placement provisoire à l'expiration ; consultation du conseil médical
+  limitée aux cas de l'art. 37-6.
+- **Médecin du travail** : tout courrier de cadrage ou toute rupture du lien
+  → indépendance (art. 11-2), lettre de mission, avis préalable de l'instance
+  en cas de rupture pour motif disciplinaire ou lié à la personne ; nature
+  du lien d'emploi à vérifier sur pièce.
+- **PSC** : risque (santé / prévoyance) et question (participation /
+  adhésion) séparés ; date d'application selon la convention en cours
+  (ordonnance 2021-175, art. 4 ; loi 2025-1251, art. 6).
 - **Montants** PSC, indemnité télétravail, taux d'obligation d'emploi.
 - Décision d'**inaptitude** ou de **reclassement** → acte faisant grief.
 - **Recherche de reclassement** : caractère sérieux et réel de la
@@ -4538,6 +5119,20 @@ manquantes, valeurs volatiles à vérifier).
    comme acquis, ou le refuser sans examen : au-delà de trois jours par
    semaine, il relève de la dérogation de R431-6, 1°, après avis du service
    de médecine préventive ou du médecin du travail, pour six mois au plus.
+16. Confondre le **délai d'instruction** du CITIS (qui borne la décision)
+   et la **période couverte** par le congé (qui suit les certificats
+   d'arrêt), ou, l'instruction n'étant pas achevée au terme du délai,
+   omettre le placement provisoire imposé par l'art. 37-5.
+17. Faire courir le délai d'instruction de la date de l'accident au lieu de
+   la réception de la déclaration complète.
+18. Imposer au médecin du travail des visites d'aptitude ou de contrôle, ou
+   des consignes sur le contenu de son activité médicale (art. 11-2) ;
+   l'organisation du planning se cadre, par interprétation, dans la lettre
+   de mission.
+19. Dire l'adhésion des agents à la **santé** obligatoire parce que la
+   participation de l'employeur l'est ; ou appliquer à toute collectivité
+   l'adhésion obligatoire en prévoyance dès le 24/12/2025 sans regarder la
+   date de l'art. 6 de la loi 2025-1251.
 
 ## 9. Données volatiles à vérifier
 
@@ -4549,8 +5144,10 @@ CLM à 60 % en FPT ; plafonds de durée des arrêts de travail
 03/11/2026) ; correction éventuelle du renvoi de l'article 9-2 du décret
 88-145 ; articulation demi-traitement / indemnités journalières en
 disponibilité d'office ; création éventuelle d'un fonds FPT dédié à
-l'usure professionnelle ; calendrier prévoyance 2029 et contenu des
-décrets n° 2026-986 et 2026-987 ; seuil d'effectif et taux de pénalité du
+l'usure professionnelle ; montants de référence PSC du décret n° 2022-581
+(non lus) ; date d'application et contenu des décrets n° 2026-986 et
+2026-987 (non lus) ; date d'application de la loi n° 2025-1251 selon la
+convention en cours (art. 6) ; seuil d'effectif et taux de pénalité du
 plan d'action égalité ; date du prochain renouvellement général pour les
 nominations équilibrées ; périmètre de l'index égalité.
 
@@ -4559,7 +5156,9 @@ nominations équilibrées ; périmètre de l'index égalité.
 1. **Décision** — arrêté plaçant en CITIS, décision d'inaptitude/reclassement
    (acte faisant grief : motivation + voies de recours).
 2. **Organisation** — protocole télétravail, plan de prévention RPS, procédure
-   de saisine du conseil médical.
+   de saisine du conseil médical, échéancier d'instruction CITIS (dates et
+   pièces, §6), lettre de mission du médecin du travail (planning présenté
+   comme cadrage d'organisation, sans consigne sur l'activité médicale).
 3. **Pilotage** — délibération PSC, plan d'action égalité, note au DGS.
 4. **Communication** — note d'information aux agents (PSC, télétravail).
 
@@ -4577,13 +5176,24 @@ une condition ou une autorité non vérifiée ne répare pas son affirmation.
   reclassement/PPR → disponibilité → retraite pour invalidité ou
   licenciement ; obligation de moyens du reclassement ; existence du plan
   d'action égalité et des nominations équilibrées.
+- **Lu le 07/12/2026** (version et champ applicables) : délais de
+  déclaration et d'instruction du CITIS, prolongation, placement provisoire
+  et retrait (décret 87-602, art. 37-3, 37-5, 37-9) ; indépendance, lettre
+  de mission, temps minimal et tiers temps du médecin du travail (décret
+  85-603, art. 11-1, 11-2, 19-1) ; dates de participation PSC (ordonnance
+  2021-175, art. 4, I, 3°) ; règle de bascule de la loi 2025-1251 (art. 6).
 - **À vérifier** : version applicable des durées et taux de congés à la
-  date du congé ; montants PSC ; indemnité télétravail ; modalités de la
+  date du congé ; montants PSC ; condition temporelle de la prolongation de
+  3 mois du CITIS ; maladie hors tableau (L822-20 non lu) ; statut d'emploi
+  d'un médecin vacataire ; indemnité télétravail ; modalités de la
   PPR (décret 85-1054 modifié) ; existence d'un fonds FPT dédié à l'usure
   professionnelle ; seuils et taux du plan d'action égalité ; date
   d'application du taux de 50 % aux emplois territoriaux.
-- **Débattu / mouvant** : mise en œuvre de la prévoyance obligatoire
-  (décrets du 23/10/2026, application au plus tôt le 1er janvier 2029).
+- **Débattu / mouvant** : mise en œuvre de l'adhésion obligatoire en
+  prévoyance (loi 2025-1251, art. 6 : 1er janvier 2029 ou terme antérieur
+  de la convention en cours ; décrets du 23/10/2026 non lus) ; organisation
+  du planning du médecin du travail (interprétation, aucun texte lu ne
+  l'attribue).
 
 ## 12. Checklist de branche
 
@@ -4600,6 +5210,15 @@ une condition ou une autorité non vérifiée ne répare pas son affirmation.
    motivée selon le régime vérifié ; PPR proposée le cas échéant ?
 6. Plan d'action égalité et nominations équilibrées : seuils et taux
    vérifiés (jamais de mémoire) ?
+7. CITIS : échéance d'instruction calculée depuis la réception de la
+   déclaration complète, prolongation justifiée par pièce, placement
+   provisoire prévu, période couverte lue sur les certificats ?
+8. Médecin du travail : indépendance préservée, cadrage rattaché à la
+   lettre de mission et présenté comme interprétation, lien d'emploi lu sur
+   pièce ?
+9. PSC : date d'application établie à partir de la convention en cours et
+   de sa date de terme ; aucun montant de référence ni contenu des décrets
+   d'octobre 2026 donné sans lecture ?
 
 ================================================================================
 ### SOURCE : BRANCHE — Recrutement & formation
@@ -4639,6 +5258,9 @@ apprentissage (financement, maître d'apprentissage, titularisation handicap).
 - **Nature du besoin** : permanent ou temporaire → choix titulaire / contractuel
   et fondement juridique du recours.
 - **Type de poste** : ouvre ou non au recrutement direct (cat. C premier grade).
+- **Nationalité du candidat** (française, UE, pays tiers), **titre de séjour
+  et autorisation de travail** (nature, échéance), et lien du poste avec la
+  souveraineté ou des prérogatives de puissance publique (R331-3).
 
 ## 5. Règles métier
 
@@ -4680,6 +5302,82 @@ apprentissage (financement, maître d'apprentissage, titularisation handicap).
   l'article 41 de ce décret. Les conditions restantes sont à vérifier selon
   les fonctions. Sources : articles cités, versions au 12/10/2026 du pack
   PISTE du 16/10/2026. Régime détaillé → `contractuels.md`.
+- **Contractuel de nationalité étrangère hors Union européenne.**
+  > **Réserve en tête** : l'applicabilité du code du travail à un employeur
+  > public n'est **pas vérifiée**. Les articles lus (L5221-8 vise
+  > « l'employeur », L8251-1 « nul », L8256-2 « toute personne ») n'excluent
+  > pas l'employeur public, mais le champ de la partie 5 et son articulation
+  > avec R331-2 n'ont pas été lus. **Texte en sens contraire** : R5221-1, I
+  > (LEGIARTI000049999770, version du 01/09/2024, lu le 07/12/2026) n'exige
+  > l'autorisation de travail que des étrangers « employées conformément aux
+  > dispositions du présent code » ; un contractuel de droit public n'est
+  > pas employé sous le code du travail, ce qui plaide contre l'application
+  > du régime réglementaire de l'autorisation de travail (R5221-1 et
+  > suivants, dont R5221-32 et R5221-41 à R5221-43) à la collectivité. Les
+  > articles législatifs (L5221-5, L8251-1) ne comportent pas cette
+  > limite. Aucune décision tranchant la question n'a été trouvée. Les
+  > obligations du code du travail ci-dessous sont **à vérifier pour un
+  > employeur public** (préfecture ou centre de gestion à interroger),
+  > jamais acquises.
+
+  **Ce que le CGFP établit** (articles consultés sur Légifrance le
+  07/12/2026) :
+  - la nationalité française est une condition pour avoir la qualité de
+    **fonctionnaire**, sous réserve de L321-2 et L321-3, non lus (L321-1,
+    LEGIARTI000044427008, version du 01/03/2022) ;
+  - aucune condition de nationalité n'est posée pour le **contractuel**.
+    R331-2 (LEGIARTI000051962495, version du 01/10/2025) interdit en
+    revanche de recruter l'étranger qui n'est **pas en situation régulière
+    au regard du séjour** ; il prévoit aussi, pour l'étranger ou l'apatride,
+    la vérification des condamnations prononcées en France ou à l'étranger,
+    l'administration procédant à toutes vérifications ;
+  - un contractuel étranger ou apatride ne peut occuper un emploi dont les
+    attributions ne sont pas séparables de l'exercice de la souveraineté ou
+    comportent une participation directe ou indirecte à l'exercice de
+    prérogatives de puissance publique (R331-3, LEGIARTI000051962502,
+    version du 01/10/2025). Le texte ne liste pas ces emplois : qualifier le
+    poste au cas par cas. Police municipale : voir
+    `references/carriere-paie/mobilite.md`.
+  - en cours de contrat, le non-renouvellement du titre de séjour entraîne
+    de plein droit la cessation du contrat, sans préavis ni indemnité ;
+    réemploi possible sur demande en cas de nouveau titre (décret 88-145,
+    art. 39-1, LEGIARTI000031835110, version du 01/01/2016). L'ancien art. 2
+    de ce décret (conditions de recrutement) est abrogé depuis le
+    01/10/2025 : ne pas le citer.
+
+  **Ce que prévoit le code du travail — à vérifier pour un employeur
+  public** (articles consultés sur Légifrance le 07/12/2026) :
+  - l'étranger autorisé à séjourner ne peut exercer une activité salariée
+    sans autorisation de travail préalable (L5221-5, version du
+    28/01/2024) ; l'employeur s'assure auprès des administrations
+    territorialement compétentes de l'existence du titre, sauf inscription
+    comme demandeur d'emploi (L5221-8, version du 01/05/2008) ;
+  - vérification par saisine du préfet du département du siège de
+    l'établissement (R5221-41), **au moins 2 jours ouvrables avant
+    l'embauche** ; réponse sous 2 jours ouvrables, à défaut l'obligation est
+    réputée accomplie (R5221-42) ; dispense si l'étranger justifie d'une
+    inscription comme demandeur d'emploi ou relève du 20° de R5221-2, non lu
+    (R5221-43) ; versions du 01/04/2021 ;
+  - renouvellement de l'autorisation de travail du I de R5221-1 (champ
+    limité aux personnes employées sous le code du travail, voir la réserve)
+    sollicité dans le courant du 2e mois précédant son expiration (R5221-32,
+    version du 01/04/2021) : la nature du titre détenu conditionne
+    l'application ;
+  - interdiction d'embaucher, conserver ou employer un étranger sans titre
+    l'autorisant à travailler (L8251-1, version du 18/06/2011) ; sanctions
+    pénales et amende administrative par étranger (L8256-2, version du
+    28/01/2024, qui écarte les peines de son 1er alinéa pour l'employeur
+    trompé par un titre frauduleux, sans intention ni connaissance de la
+    fraude, ayant procédé aux déclarations et à la vérification ; L8253-1, version du 28/01/2024).
+
+  **Méthode recommandée** : qualifier la nationalité (UE ou pays tiers), le
+  titre détenu et son échéance, la nature de l'emploi (R331-3) ; par
+  prudence, saisir le préfet au moins 2 jours ouvrables avant la prise de
+  fonctions et tracer les dates de saisine et de réponse ; suivre l'échéance
+  du titre. Aucune règle de conservation de la copie du titre n'a été lue :
+  ne rien affirmer. Le décret n° 2026-1001 du 26/10/2026 (droits des
+  étrangers autorisés à travailler) n'a pas pu être lu : le relire avant
+  toute règle sur le titre ou son renouvellement.
 - **Vacataires** : hors statut, à distinguer strictement du contractuel.
   Trois critères **cumulatifs** caractérisent le « vrai » vacataire
   (jurisprudence constante) :
@@ -4771,6 +5469,9 @@ gabarit (hypothèses, données à demander, vérification).
   réellement réunis, ou le poste relève-t-il en réalité du contrat ?
 - **Droit à NBI du maître d'apprentissage** et **taux de contribution
   CNFPT** : à vérifier avant liquidation ou budgétisation.
+- **Candidat de nationalité étrangère hors UE** : emploi exposé à R331-3 ?
+  séjour régulier (R331-2) ? Applicabilité du code du travail à
+  l'employeur public non vérifiée ; décret n° 2026-1001 non lu.
 - **Statut du dispositif de titularisation des apprentis en situation de
   handicap** (expérimentation échue au 6 août 2025, pérennisation en
   discussion) : à vérifier impérativement avant d'orienter un apprenti
@@ -4788,7 +5489,13 @@ gabarit (hypothèses, données à demander, vérification).
    professionnalisation.
 6. Utiliser le **vacataire** comme variable d'ajustement permanente pour
    un besoin récurrent (risque de requalification en contractuel).
-7. Présenter l'**apprentissage** comme dispensant du concours, ou orienter
+7. Exiger la nationalité française d'un **contractuel** (condition propre au
+   fonctionnaire, L321-1), ou, à l'inverse, recruter un étranger sur un
+   emploi non séparable de la souveraineté (R331-3).
+8. Présenter les obligations du **code du travail** (vérification
+   préfectorale, délais de 2 jours ouvrables) comme certainement applicables
+   à l'employeur public : point non vérifié.
+9. Présenter l'**apprentissage** comme dispensant du concours, ou orienter
    un apprenti vers la **titularisation handicap** sans vérifier que le
    dispositif est toujours en vigueur (expérimentation échue le 6 août
    2025).
@@ -4800,7 +5507,10 @@ bourse de l'emploi ; règles de prise en charge CPF ; durées des formations
 obligatoires ; taux de contribution du CNFPT au financement de
 l'apprentissage ; conditions d'ouverture de la NBI au maître d'apprentissage ;
 état du dispositif de titularisation des apprentis en situation de handicap
-(échéance du 6 août 2025, pérennisation non adoptée au 03/11/2026).
+(échéance du 6 août 2025, pérennisation non adoptée au 03/11/2026) ;
+contenu du décret n° 2026-1001 du 26/10/2026 (autorisations de travail,
+non lu) ; montants des sanctions du code du travail (relire L8256-2 et
+L8253-1 avant toute citation).
 
 ## 10. Livrables (classés par niveau)
 
@@ -4827,6 +5537,12 @@ une condition ou une autorité non vérifiée ne répare pas son affirmation.
   du vacataire (jurisprudence constante) ; nature de droit privé du contrat
   d'apprentissage ; absence de dispense de concours à l'issue de
   l'apprentissage.
+- **Lu le 07/12/2026** : nationalité du fonctionnaire (L321-1) ;
+  conditions du contractuel, dont séjour régulier (R331-2) ; exclusion des
+  emplois de souveraineté (R331-3) ; cessation de plein droit au
+  non-renouvellement du titre (décret 88-145, art. 39-1) ; texte des
+  articles du code du travail cités, **leur application à l'employeur
+  public restant à vérifier**.
 - **À vérifier** : fondements et durées des contrats ; portail et modalités de
   publicité ; règles CPF ; taux de contribution CNFPT ; droit à NBI du maître
   d'apprentissage ; statut du dispositif de titularisation handicap
@@ -4841,7 +5557,10 @@ une condition ou une autorité non vérifiée ne répare pas son affirmation.
 4. Acte défavorable → motivation + voies de recours ?
 5. Vacataire : les trois critères cumulatifs sont-ils vérifiés et
    documentés (pas de requalification larvée) ?
-6. Apprentissage : financement et éventuel droit à NBI vérifiés, voie de
+6. Contractuel étranger hors UE : poste qualifié au regard de R331-3,
+   séjour et autorisation de travail contrôlés, échéance du titre suivie,
+   réserve sur le code du travail conservée ?
+7. Apprentissage : financement et éventuel droit à NBI vérifiés, voie de
    titularisation handicap confirmée en vigueur si mobilisée ?
 
 ================================================================================
@@ -5805,10 +6524,14 @@ de changement.
 - Certaines productions RH doivent être **portées à la connaissance des agents**
   (ex. **LDG**, **RSU**, dispositifs **PSC**). La communication interne est le
   vecteur de cette obligation : vérifier ce qui doit être diffusé et selon
-  quelles modalités. Exemple d'actualité immédiate : la **participation
-  employeur PSC santé** est obligatoire depuis le **1er janvier 2026**
-  (ordonnance n° 2021-175, décret n° 2022-581) — sujet de communication
-  interne à traiter sans délai s'il ne l'a pas déjà été.
+  quelles modalités. Exemple d'actualité immédiate : la **participation de
+  l'employeur** à la PSC santé est obligatoire depuis le **1er janvier 2026**
+  (CGFP L827-10 ; ordonnance n° 2021-175, art. 4, I, 3°, version du
+  31/12/2025, consultée sur Légifrance le 07/12/2026), sous la réserve des
+  conventions de participation en cours au 1er janvier 2022 ; l'adhésion de
+  l'agent en santé reste facultative sauf accord (voir `references/qvt-sante.md` §5.6)
+  — sujet de communication interne à traiter sans délai s'il ne l'a pas
+  déjà été.
 
 ### 5.3 Marque employeur et supports
 - **Marque employeur** : attractivité, fidélisation, valorisation des métiers
@@ -5927,6 +6650,11 @@ vérifier la règle propre.
   principe) vs licenciement (motivation et procédure renforcées).
 - **Employeur d'origine** en cas de mobilité (portabilité du CDI, §5.3).
 - **Affiliation au CDG** : conditionne l'organisation de la CCP.
+- **Nationalité et titre de séjour** de l'agent recruté ou en poste
+  (ressortissant d'un pays tiers : titre, échéance, emploi exposé ou non à la
+  souveraineté) → `references/recrutement-formation.md` §5.2.
+- **Discipline** : CDD ou CDI (durée maximale de l'exclusion), date de
+  connaissance effective des faits, poursuites pénales en cours.
 
 ## 5. Règles métier
 
@@ -5956,9 +6684,17 @@ la loi n° 2019-828. Détail des cas de recours → `recrutement-formation.md`
 
 ### 5.2 Recrutement — spécificités contractuelles
 
+**Conditions de recrutement** : CGFP R331-2 et R331-3, en vigueur depuis le
+01/10/2025 ; l'ancien art. 2 du décret 88-145 est abrogé à cette date
+(consultés sur Légifrance le 07/12/2026). Le numéro du décret de
+recodification n'a pas été relu en session. Contractuel de nationalité
+étrangère : voir `references/recrutement-formation.md` §5.2. Le titre
+discipline (art. 36 à 37) reste dans le décret 88-145 (§5.7).
+
 **Contrat écrit obligatoire** (**CGFP, Livre III réglementaire**, art. R33x
 — ex-décret 88-145, recodifié depuis le 1er octobre 2025, décret
-n° 2025-695) : un arrêté seul ou un engagement verbal est irrégulier.
+n° 2025-695, numéro et articles exacts à vérifier) : un arrêté seul ou un
+engagement verbal est irrégulier.
 **Mentions obligatoires** (**liste précise et numérotation exacte des
 articles à vérifier en version consolidée**) : a minima article de
 fondement du
@@ -6091,23 +6827,78 @@ l'employeur (sauf convention France Travail) — vérifier le régime local.
 **Distincte de celle du titulaire** (CGFP L533-1) — ne jamais appliquer
 l'échelle des 4 groupes de `references/carriere-paie/statut-discipline.md` §5.5 à un contractuel.
 
-| Sanction | CCP disciplinaire |
+| Sanction (ordre de l'art. 36-1) | CCP disciplinaire |
 |---|---|
 | Avertissement | Non |
 | Blâme | Non |
-| Exclusion temporaire de fonctions ≤ 3 jours (plafond à vérifier) | Non |
-| Exclusion temporaire de fonctions au-delà de 3 jours (durées maximales CDD/CDI à vérifier) | Oui |
-| Licenciement disciplinaire | Oui |
+| Exclusion temporaire de fonctions de 3 jours au plus | Non |
+| Exclusion temporaire de 4 jours à 6 mois (CDD) ou de 4 jours à 1 an (CDI) | Oui |
+| Licenciement sans préavis ni indemnité de licenciement | Oui |
 
-Ordre exact et plafonds de durée des sanctions intermédiaires : **à
-vérifier en version consolidée**. **Droits de la défense** identiques en
-logique au titulaire (dossier intégral, assistance d'un défenseur, délai
-suffisant) : leur méconnaissance entache la sanction d'illégalité. **CCP en
+Source : décret 88-145, art. 36-1 (LEGIARTI000046185761, version du
+15/08/2022, consulté sur Légifrance le 07/12/2026). La consultation vise la
+CCP de L272-1 pour toute sanction autre que les trois premières ; la décision
+est motivée. L'exclusion temporaire est privative de la rémunération ; le
+texte prévoit un sursis total ou partiel d'un mois au plus pour l'agent en
+CDI (il ne le prévoit pas pour le CDD). L'avertissement n'est pas inscrit au
+dossier ; blâme et exclusion de 3 jours au plus sont effacés après 3 ans sans
+nouvelle sanction ; l'exclusion de plus de 3 jours peut être effacée sur
+demande après 10 ans de services effectifs, refus possible seulement si une
+autre sanction est intervenue. Relire l'article pour le détail du sursis
+et de l'effacement avant tout acte.
+
+**Faute et délai** : tout manquement aux obligations est une faute
+disciplinaire, sans préjudice des peines du code pénal. Aucune procédure au-delà
+de **3 ans** à compter de la connaissance effective de la réalité, de la
+nature et de l'ampleur des faits ; délai interrompu par des poursuites
+pénales jusqu'à la décision définitive, dans les mêmes termes que L532-2 pour
+le fonctionnaire (décret 88-145, art. 36, LEGIARTI000046185758, version du
+15/08/2022, consulté le 07/12/2026). C'est le **fondement propre** au
+contractuel : ne plus raisonner par analogie.
+
+**Droits de la défense** : le pouvoir disciplinaire appartient à l'autorité
+qui a recruté l'agent ; communication intégrale du dossier, assistance de
+défenseurs de son choix, information de l'agent sur ce droit (décret 88-145,
+art. 37, LEGIARTI000031936655, version du 01/01/2016, consulté le
+07/12/2026).
+**Avant la première audition sur les griefs après l'engagement disciplinaire**,
+informer aussi le contractuel du droit de se taire pour toute la procédure ;
+cela vaut également pour l'audition dans une enquête menée après engagement,
+même si aucune CCP n'est requise. Consigner la date et la preuve de cette
+information. Les échanges hiérarchiques ordinaires et les enquêtes préalables
+ne sont en principe pas concernés, sauf détournement. L'omission ne suffit pas
+à elle seule à faire annuler la sanction : vérifier si celle-ci repose de
+façon déterminante sur des déclarations ainsi recueillies. Sources : [CE,
+19 décembre 2024, n° 490157](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2024-12-19/490157)
+et [CE, 31 décembre 2025, n° 497978](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2025-12-31/497978),
+relus le 07/12/2026 ; retenir le principe général des agents publics, pas
+la procédure propre à ces affaires. **CCP en
 formation disciplinaire** = équivalent fonctionnel du conseil de discipline,
 mais **ce n'est pas la CAP** (composition selon CDG ou en propre).
-**Prescription** : par analogie 3 ans à compter de la connaissance effective
-des faits (cf. `references/carriere-paie/statut-discipline.md` §5.5), mais **fondement textuel propre aux
-contractuels à vérifier séparément**.
+
+**Suspension et procédure** (décret 88-145, art. 36 A, LEGIARTI000046182578,
+version du 15/08/2022 ; art. 37-1, LEGIARTI000050595763, et 37-4,
+LEGIARTI000050595757, versions du 01/02/2025 ; 37-2, LEGIARTI000053007840,
+version du 11/12/2025 ; lus le 07/12/2026) :
+- suspension pour faute grave par l'autorité territoriale, dans la limite de
+  la durée du contrat ; rémunération et prestations familiales obligatoires
+  maintenues ; 4 mois au plus sauf poursuites pénales ; retenue d'au plus la
+  moitié si l'agent poursuivi n'est pas rétabli ; information du magistrat,
+  du procureur et de la CCP (art. 36 A). Le texte ne prévoit pas de saisine
+  « sans délai » du conseil : ne pas transposer L531-1 ;
+- le conseil de discipline est une formation de la CCP présidée par un
+  magistrat administratif (art. 37-2) ; il est régi par les art. 3, 4, 6 à
+  14, 16, 17, 30 et 30-1 du décret 89-677, **applicables par renvoi**
+  (art. 37-1 : convocation 15 jours avant, délai d'avis, vote) ; saisine par
+  un rapport précisant faits et circonstances (art. 37-4).
+- **Incohérence à signaler** : l'art. 37-4 vise une saisine « pour l'une des
+  sanctions prévues aux 3° et 4° de l'article 36-1 », alors que l'art. 36-1
+  exclut la consultation pour le 3° et l'impose pour le 5° (licenciement).
+  Suivre l'art. 36-1 pour la consultation et faire vérifier ce point.
+Méthode de
+proportionnalité, articulation avec le pénal et note d'aide à la décision :
+`references/carriere-paie/statut-discipline.md` §5.5 (rubriques 5.5.3 et
+5.5.4), applicables comme méthode.
 
 ### 5.8 Congés, protection sociale et entretien professionnel
 
@@ -6167,7 +6958,13 @@ Ne jamais produire un montant ou un délai précis sur une valeur de mémoire.
   licenciement.
 - **Fin de contrat ou licenciement** envisagé → motif, procédure (entretien,
   CCP, reclassement), délai de prévenance, motivation, voies de recours.
-- **Sanction disciplinaire** → échelle propre du décret 88-145 + saisine CCP.
+- **Sanction disciplinaire** → échelle propre du décret 88-145 (art. 36-1)
+  + saisine CCP hors des trois premières sanctions + délai de 3 ans
+  (art. 36) ; suspension (art. 36 A) et procédure devant la CCP
+  (art. 37-1 à 37-4, renvoi au décret 89-677), voir §5.7.
+- **Titre de séjour d'un contractuel étranger** arrivant à échéance :
+  non-renouvellement = cessation de plein droit du contrat (décret 88-145,
+  art. 39-1) ; voir `references/recrutement-formation.md` §5.2.
 - Doute sur la **nature du contrat** (droit public vs droit privé).
 - **Succession de CDD** faisant suspecter une requalification.
 
@@ -6192,6 +6989,11 @@ Ne jamais produire un montant ou un délai précis sur une valeur de mémoire.
    vérifier le taux ou le mode de calcul en vigueur.
 9. Confondre **réévaluation triennale obligatoire** et avancement
    automatique (qui n'existe pas pour les contractuels).
+10. Prononcer contre un agent en **CDD** une exclusion de plus de 6 mois :
+   le plafond d'un an vaut pour le CDI (art. 36-1).
+11. Suspendre un contractuel sur le fondement de L531-1 (fonctionnaire) :
+   le fondement propre est l'art. 36 A du décret 88-145 (durée limitée à
+   celle du contrat).
 
 ## 9. Données volatiles à vérifier
 
@@ -6218,7 +7020,9 @@ confirmation sur la source officielle.
    de réévaluation triennale par agent.
 3. **Pilotage** — note au DGS sur le risque de requalification d'une série de
    CDD, cartographie des contractuels proches du seuil des 6 ans,
-   délibération sur le régime indemnitaire des contractuels.
+   délibération sur le régime indemnitaire des contractuels, note d'aide à
+   la décision sur une sanction (`assets/note-sanction-disciplinaire.md`,
+   échelle de l'art. 36-1 à substituer à celle du titulaire).
 4. **Communication** — réponse à une demande de CDIsation, lettre de
    non-renouvellement, notification de licenciement.
 
@@ -6233,6 +7037,12 @@ applicables. Toute conséquence conserve les réserves de sa prémisse, y compri
 dans les actes, formulaires et calendriers. Une réserve après une obligation,
 une condition ou une autorité non vérifiée ne répare pas son affirmation.
 
+- **Lu le 07/12/2026** (version et champ applicables) : échelle des
+  sanctions, consultation de la CCP, motivation (décret 88-145, art. 36-1) ;
+  délai de 3 ans et interruption pénale (art. 36) ; droits de la défense
+  (art. 37) ; suspension (art. 36 A) ; conseil de discipline et renvoi au
+  décret 89-677 (art. 37-1, 37-2, 37-4) ; conditions de recrutement et exclusion des emplois de
+  souveraineté (CGFP R331-2, R331-3).
 - **Repères documentaires à vérifier pour la réponse** : existence d'un texte d'application propre au contractuel
   (décret 88-145 pour rémunération/fin de contrat/licenciement/discipline,
   Livre III réglementaire du CGFP depuis le 1/10/2025 pour le recrutement) ;
@@ -6244,8 +7054,10 @@ une condition ou une autorité non vérifiée ne répare pas son affirmation.
   recodifié) renvoie chaque règle à la date de la réponse ; version
   consolidée du texte identifié (mentions du contrat, période d'essai,
   délai de prévenance, indemnité de
-  fin de contrat, calcul de l'indemnité de licenciement, échelle des
-  sanctions) ; conditions précises de la règle des 6 ans et de la
+  fin de contrat, calcul de l'indemnité de licenciement ; échelle des
+  sanctions relue à la date de la sanction) ; suspension et procédure
+  disciplinaire devant la CCP (art. 36 A, 37-1 à 37-4, lus le 07/12/2026 ;
+  art. 37-3 non exploité ; discordance 37-4 / 36-1 à faire trancher) ; conditions précises de la règle des 6 ans et de la
   portabilité du CDI ; motifs exacts de saisine de la CCP ; numéro de l'avis
   CE de 2013 ; régime des congés propres au contractuel.
 - **Débattu / mouvant** : frontière droit public/droit privé pour certains
@@ -6263,7 +7075,9 @@ une condition ou une autorité non vérifiée ne répare pas son affirmation.
 4. Si licenciement : entretien préalable, CCP (si requise), reclassement
    seulement si le motif l'impose, indemnité, motivation et voies de recours
    tous traités ?
-5. Discipline traitée avec l'échelle **propre** du décret 88-145 ?
+5. Discipline traitée avec l'échelle **propre** du décret 88-145
+   (art. 36-1 : durée d'exclusion selon CDD ou CDI) et le délai de 3 ans de
+   l'art. 36 calculé depuis la connaissance effective des faits ?
 6. Contractuel de droit public confirmé (pas apprenti, contrat aidé,
    personnel de droit privé d'un OPH) ?
 7. Valeurs chiffrées (délais, taux, plafonds) vérifiées en version
@@ -6478,7 +7292,8 @@ confirmer)
   **traçabilité** écrite. **Distincte** de la procédure disciplinaire (établit
   les faits ; la discipline en tire les conséquences — voir references/carriere-paie/statut-discipline.md
   §5.5). Articulation protection fonctionnelle : demandable sans attendre la
-  fin de l'enquête. Articulation pénale : **art. 40 CPP** (référence stable)
+  fin de l'enquête. Articulation pénale : **art. 40 CPP** (en abrogation différée au
+  01/01/2029, relevée le 07/12/2026 : relire la version applicable)
   — aviser sans délai le procureur si infraction possible, en parallèle de
   l'enquête.
 - ⚠️ **Piège** : l'**inaction de l'employeur** (ou une réponse
@@ -6651,7 +7466,8 @@ une condition ou une autorité non vérifiée ne répare pas son affirmation.
 > retire : un identifiant ne se reconstitue jamais de mémoire. Le registre ne
 > couvre que la mobilité (sections 1 à 7) et, depuis le 2026-12-07, la paie,
 > le temps de travail, les absences et la masse salariale (section 8), le CST
-> et le dialogue social (section 9).
+> et le dialogue social (section 9), la discipline, la santé au travail, le
+> recrutement et la protection sociale complémentaire (section 10).
 >
 > **Veille du 2026-11-24** (version 1, limitée au module
 > `references/carriere-paie/mobilite.md`). Identifiants renvoyés en session
@@ -6668,7 +7484,7 @@ une condition ou une autorité non vérifiée ne répare pas son affirmation.
 > **Statuts** : `vérifié (lu le AAAA-MM-JJ)` · `non vérifié` (identifiant vide,
 > ou texte non lu ; la référence reste utilisable par son objet seulement).
 >
-> **Veille du 2026-12-07** (sections 8 et 9) : identifiants renvoyés en session par
+> **Veille du 2026-12-07** (sections 8 à 10) : identifiants renvoyés en session par
 > l'API Légifrance, puis relecture indépendante le même jour.
 
 ## 1. Agents de maîtrise territoriaux
@@ -6948,6 +7764,111 @@ qui distingue les relations administration-agent.
 Relecture indépendante du 2026-12-07 : libellés L542-5, R213-46, R213-65 et décret 2001-623 art. 4 précisés ; identifiants inchangés.
 
 R253-7 a connu quatre versions depuis le 2025-02-01 : relire la version applicable.
+
+## 10. Discipline, santé au travail, recrutement, protection sociale complémentaire
+
+| Objet | Référence | Identifiant | En vigueur depuis | Statut | Branche |
+|---|---|---|---|---|---|
+| Procédure disciplinaire FPT | Décret n° 89-677 du 18 septembre 1989 | LEGITEXT000006067268 (JORFTEXT000000335719) | version du 2025-12-11 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Conseil de discipline, formation de la CAP | Décret 89-677, art. 1 | LEGIARTI000053007818 | 2025-12-11 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Convocation par le président, frais, autorité ne siégeant pas | Décret 89-677, art. 3 | LEGIARTI000006372222 | 1996-12-03 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Information de l'agent, dossier, conseils | Décret 89-677, art. 4 | LEGIARTI000053007836 | 2025-12-11 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Communication du rapport de saisine | Décret 89-677, art. 5 | LEGIARTI000053007831 | 2025-12-11 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Convocation 15 jours, LRAR, droits devant le conseil | Décret 89-677, art. 6 | LEGIARTI000006372226 | 1989-09-19 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Convocation et droits de l'autorité territoriale | Décret 89-677, art. 7 | LEGIARTI000006372227 | 1989-09-19 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Report unique par partie | Décret 89-677, art. 8 | LEGIARTI000006372228 | 1989-09-19 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Déroulement de la séance, huis clos, enquête | Décret 89-677, art. 9 à 11 | LEGIARTI000006372229 / LEGIARTI000006372230 / LEGIARTI000006372231 | 1989-09-19 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Vote du conseil de discipline | Décret 89-677, art. 12 | LEGIARTI000006372232 | 1989-09-19 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Délai d'avis 2 mois / 1 mois si suspension ; sursis pénal | Décret 89-677, art. 13 | LEGIARTI000006372233 | 1989-09-19 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Avis communiqué, décision motivée, exécution immédiate | Décret 89-677, art. 14 | LEGIARTI000042650806 | 2020-12-10 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Ancien recours au conseil de discipline de recours (abrogé) | Décret 89-677, art. 15 | LEGIARTI000006372236 | — | abrogé (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Effacement des sanctions des 2e et 3e groupes | Décret 89-677, art. 31 | LEGIARTI000006372261 | 1989-09-19 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Échelle des sanctions des fonctionnaires | CGFP, art. L533-1 | LEGIARTI000044425388 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Radiation du tableau, sanction complémentaire | CGFP, art. L533-2 | LEGIARTI000044425386 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Délai de 3 ans, interruption pénale (abrogation différée 2029) | CGFP, art. L532-2 | LEGIARTI000044425430 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Délai de 3 ans, version future (« classement judiciaire ») | CGFP, art. L532-2 | LEGIARTI000052848508 | 2029-01-01 (vigueur différée) | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Dossier et défenseurs | CGFP, art. L532-4 | LEGIARTI000052323864 | 2025-10-01 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Conseil de discipline obligatoire hors 1er groupe ; motivation | CGFP, art. L532-5 | LEGIARTI000044425422 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Témoin s'estimant victime de discrimination | CGFP, art. L532-6 | LEGIARTI000044425420 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Quorum du conseil de discipline | CGFP, art. L532-8 | LEGIARTI000044425410 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Saisine par rapport de l'autorité territoriale | CGFP, art. L532-9 | LEGIARTI000044425408 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Témoins | CGFP, art. L532-10 | LEGIARTI000044425406 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Parité de la CAP en formation disciplinaire | CGFP, art. L532-7 | LEGIARTI000044425412 | 2022-03-01 | vérifié (relecture, lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Présidence et parité des CCP siégeant en conseil de discipline (contractuels, non la CAP) | CGFP, art. L532-11 / L532-12 | LEGIARTI000044425402 / LEGIARTI000044425400 | 2022-03-01 | vérifié (lu le 2026-12-07) ; champ corrigé en relecture | carriere-paie/statut-discipline |
+| Effacement automatique blâme et exclusion du 1er groupe | CGFP, art. L533-5 | LEGIARTI000044425378 | 2022-03-01 | vérifié (relecture, lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Effacement des sanctions des 2e et 3e groupes (refus seulement si autre sanction) | CGFP, art. L533-6 | LEGIARTI000044425376 | 2022-03-01 | vérifié (relecture, lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Ancien recours limité à la sanction plus sévère que la proposition (abrogé) | Décret 89-677, art. 24 | LEGIARTI000006372251 | — | abrogé le 2020-12-10 (relecture, lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Sanction plus sévère que la proposition, motivation (référé, FPE) | CE, 30 avril 2025, n° 489176 (inédit) | CETATEXT000051538837 | décision du 2025-04-30 | vérifié (relecture, lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Suspension : conditions, traitement, 4 mois | CGFP, art. L531-1 | LEGIARTI000044425446 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Suspension : rétablissement à 4 mois | CGFP, art. L531-2 | LEGIARTI000044425444 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Suspension : affectation ou détachement provisoire | CGFP, art. L531-3 | LEGIARTI000044425442 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Suspension : retenue de moitié au plus | CGFP, art. L531-4 | LEGIARTI000044425440 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Avis au procureur (abrogation différée 2029) | Code de procédure pénale, art. 40 | LEGIARTI000006574933 | 2004-03-10 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Contrôle normal de proportionnalité ; comparaison avec d'autres agents sans incidence | CE, Ass., 13 novembre 2013, n° 347704 (Lebon) | CETATEXT000028195236 | décision du 2013-11-13 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Portée de la chose jugée au pénal ; communication de l'enquête | CE, 18 novembre 2022, n° 457565 (tables) | CETATEXT000046577816 | décision du 2022-11-18 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Contractuel : faute, délai de 3 ans | Décret 88-145, art. 36 | LEGIARTI000046185758 | 2022-08-15 | vérifié (lu le 2026-12-07) | contractuels |
+| Contractuel : échelle des sanctions, CCP | Décret 88-145, art. 36-1 | LEGIARTI000046185761 | 2022-08-15 | vérifié (lu le 2026-12-07) | contractuels |
+| Contractuel : pouvoir disciplinaire, droits de la défense | Décret 88-145, art. 37 | LEGIARTI000031936655 | 2016-01-01 | vérifié (lu le 2026-12-07) | contractuels |
+| Cessation du contrat au non-renouvellement du titre de séjour | Décret 88-145, art. 39-1 | LEGIARTI000031835110 | 2016-01-01 | vérifié (lu le 2026-12-07) | recrutement-formation |
+| Contractuel : suspension | Décret 88-145, art. 36 A | LEGIARTI000046182578 | 2022-08-15 | vérifié (relecture, lu le 2026-12-07) | contractuels, carriere-paie/statut-discipline |
+| Contractuel : renvoi au décret 89-677 pour le conseil de discipline | Décret 88-145, art. 37-1 | LEGIARTI000050595763 | 2025-02-01 | vérifié (relecture, lu le 2026-12-07) | contractuels |
+| Contractuel : conseil de discipline, formation de la CCP | Décret 88-145, art. 37-2 | LEGIARTI000053007840 | 2025-12-11 | vérifié (relecture, lu le 2026-12-07) | contractuels |
+| Contractuel : saisine par rapport (vise 3° et 4° de 36-1 : discordance) | Décret 88-145, art. 37-4 | LEGIARTI000050595757 | 2025-02-01 | vérifié (relecture, lu le 2026-12-07) | contractuels |
+| Ancien article sur les conditions de recrutement (abrogé au 2025-10-01) | Décret 88-145, art. 2 | LEGIARTI000046185910 | — | abrogé (lu le 2026-12-07) | contractuels |
+| Conseils médicaux et congés de maladie FPT | Décret n° 87-602 du 30 juillet 1987 | LEGITEXT000049428936 (JORFTEXT000000521836) | version du 2026-09-01 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Formation plénière : délai d'examen | Décret 87-602, art. 7 | LEGIARTI000045350588 | 2022-03-14 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Déclaration CITIS : formulaire, certificat | Décret 87-602, art. 37-2 | LEGIARTI000054641722 | 2026-08-01 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Délais de déclaration CITIS | Décret 87-602, art. 37-3 | LEGIARTI000038369041 | 2019-04-13 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Expertise et enquête pendant l'instruction | Décret 87-602, art. 37-4 | LEGIARTI000049428867 | 2024-04-18 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Délais d'instruction, prolongation, placement provisoire | Décret 87-602, art. 37-5 | LEGIARTI000049428863 | 2024-04-18 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Consultation du conseil médical (CITIS) | Décret 87-602, art. 37-6 | LEGIARTI000049428859 | 2024-04-18 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Décision, retrait du provisoire, point de départ | Décret 87-602, art. 37-9 | LEGIARTI000049428843 | 2024-04-18 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Contrôle par médecin agréé en CITIS | Décret 87-602, art. 37-10 | LEGIARTI000045350700 | 2022-03-14 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Présomption d'imputabilité de l'accident | CGFP, art. L822-18 | LEGIARTI000044424561 | 2022-03-01 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Droit au CITIS | CGFP, art. L822-21 | LEGIARTI000044424555 | 2022-03-01 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Traitement intégral en CITIS | CGFP, art. L822-22 | LEGIARTI000044424553 | 2022-03-01 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Médecine préventive FPT | Décret n° 85-603 du 10 juin 1985 | LEGITEXT000006065048 (JORFTEXT000000700869) | version du 2025-12-12 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Organisation du service, convention d'indépendance, téléconsultation | Décret 85-603, art. 11 | LEGIARTI000043498241 | 2023-01-01 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Temps minimal du médecin du travail | Décret 85-603, art. 11-1 | LEGIARTI000045589338 | 2022-04-16 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Indépendance, lettre de mission, rupture du lien | Décret 85-603, art. 11-2 | LEGIARTI000049428997 | 2024-04-18 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Protocole écrit du médecin | Décret 85-603, art. 13-1 | LEGIARTI000045583894 | 2022-04-16 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Tiers temps en milieu de travail | Décret 85-603, art. 19-1 | LEGIARTI000045589124 | 2022-04-16 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Périodicité des visites, surveillance particulière | Décret 85-603, art. 20, 20-1, 20-2, 21 | LEGIARTI000053013343 / LEGIARTI000053013347 / LEGIARTI000053013331 / LEGIARTI000053013350 | 2025-12-12 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Visite à la demande de l'agent ou de l'employeur | Décret 85-603, art. 21-1 / 21-2 | LEGIARTI000045584276 / LEGIARTI000045584278 | 2022-04-16 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Aménagements de poste proposés par le médecin | Décret 85-603, art. 24 | LEGIARTI000043498231 | 2023-01-01 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Rapport d'activité annuel | Décret 85-603, art. 26 | LEGIARTI000018706465 | 2008-04-17 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Obligation de service de médecine préventive | CGFP, art. L812-3 | LEGIARTI000044424631 | 2022-03-01 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Missions de la médecine préventive | CGFP, art. L812-4 / L812-5 | LEGIARTI000044424629 / LEGIARTI000044424627 | 2022-03-01 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Nationalité du fonctionnaire | CGFP, art. L321-1 | LEGIARTI000044427008 | 2022-03-01 | vérifié (lu le 2026-12-07) | recrutement-formation |
+| Conditions de recrutement du contractuel | CGFP, art. R331-2 | LEGIARTI000051962495 | 2025-10-01 | vérifié (lu le 2026-12-07) | recrutement-formation, contractuels |
+| Emplois de souveraineté exclus | CGFP, art. R331-3 | LEGIARTI000051962502 | 2025-10-01 | vérifié (lu le 2026-12-07) | recrutement-formation, contractuels |
+| Autorisation de travail limitée aux personnes employées sous le code du travail | Code du travail, art. R5221-1 | LEGIARTI000049999770 | 2024-09-01 | vérifié (relecture, lu le 2026-12-07) | recrutement-formation |
+| Autorisation de travail préalable | Code du travail, art. L5221-5 | LEGIARTI000050773226 | 2024-01-28 | vérifié (lu le 2026-12-07) ; application à l'employeur public non vérifiée | recrutement-formation |
+| Vérification du titre par l'employeur | Code du travail, art. L5221-8 | LEGIARTI000018766932 | 2008-05-01 | vérifié (lu le 2026-12-07) ; idem | recrutement-formation |
+| Renouvellement de l'autorisation de travail | Code du travail, art. R5221-32 | LEGIARTI000043320773 | 2021-04-01 | vérifié (lu le 2026-12-07) ; idem | recrutement-formation |
+| Saisine du préfet | Code du travail, art. R5221-41 | LEGIARTI000043320795 | 2021-04-01 | vérifié (lu le 2026-12-07) ; idem | recrutement-formation |
+| Délais de 2 jours ouvrables | Code du travail, art. R5221-42 | LEGIARTI000043320792 | 2021-04-01 | vérifié (lu le 2026-12-07) ; idem | recrutement-formation |
+| Dispense de vérification | Code du travail, art. R5221-43 | LEGIARTI000043320787 | 2021-04-01 | vérifié (lu le 2026-12-07) ; idem | recrutement-formation |
+| Interdiction d'emploi sans titre | Code du travail, art. L8251-1 | LEGIARTI000024197709 | 2011-06-18 | vérifié (lu le 2026-12-07) ; idem | recrutement-formation |
+| Amende administrative | Code du travail, art. L8253-1 | LEGIARTI000049049509 | 2024-01-28 | vérifié (lu le 2026-12-07) ; idem | recrutement-formation |
+| Sanctions pénales, exonération de bonne foi | Code du travail, art. L8256-2 | LEGIARTI000049049561 | 2024-01-28 | vérifié (lu le 2026-12-07) ; idem | recrutement-formation |
+| Calendrier PSC (L827-10 : 2026 ; L827-11 : 2025 ; conventions en cours) | Ordonnance n° 2021-175, art. 4 | LEGIARTI000053283388 | 2025-12-31 | vérifié (lu le 2026-12-07) | qvt-sante, communication-interne |
+| Participation santé, prévoyance facultative en règle commune | CGFP, art. L827-1 | LEGIARTI000044424414 | 2022-03-01 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Adhésion obligatoire par accord | CGFP, art. L827-2 | LEGIARTI000044424412 | 2022-03-01 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Contrats éligibles : label ou convention | CGFP, art. L827-4 | LEGIARTI000053146283 | 2025-12-24 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Convention de participation ; adhésion prévoyance obligatoire | CGFP, art. L827-6 | LEGIARTI000053146292 | 2025-12-24 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Conventions conclues par le CDG | CGFP, art. L827-7 | LEGIARTI000044424398 | 2022-03-01 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Participation FPT santé et prévoyance | CGFP, art. L827-9 | LEGIARTI000044424392 | 2022-03-01 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Participation santé FPT | CGFP, art. L827-10 | LEGIARTI000044424390 | 2022-03-01 | vérifié (lu le 2026-12-07) | qvt-sante, communication-interne |
+| Participation prévoyance FPT (version 2022, close au 2025-12-24) | CGFP, art. L827-11 | LEGIARTI000044424388 | 2022-03-01 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Participation prévoyance FPT (version loi 2025-1251) | CGFP, art. L827-11 | LEGIARTI000053146303 | 2025-12-24 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Loi PSC prévoyance | Loi n° 2025-1251 du 22 décembre 2025 | LEGITEXT000053145432 (JORFTEXT000053142418) | 2025-12-24 | vérifié (lu le 2026-12-07) | qvt-sante |
+| États pathologiques antérieurs | Loi n° 2025-1251, art. 4 | LEGIARTI000053145439 | 2025-12-24 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Agent en congé de santé à la prise d'effet | Loi n° 2025-1251, art. 5 | LEGIARTI000053145441 | 2025-12-24 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Application différée de la loi PSC | Loi n° 2025-1251, art. 6 | LEGIARTI000053145443 | 2025-12-24 | vérifié (lu le 2026-12-07) | qvt-sante |
+| Montants de référence PSC | Décret n° 2022-581 du 20 avril 2022 | LEGITEXT000045620870 (JORFTEXT000045614702) | | non vérifié | qvt-sante |
+| Garanties minimales prévoyance, contrats collectifs | Décrets n° 2026-986 et 2026-987 du 23 octobre 2026 | LEGITEXT000055014305 / LEGITEXT000055014890 | | non vérifié | qvt-sante |
+| Droits des étrangers autorisés à travailler | Décret n° 2026-1001 du 26 octobre 2026 | LEGITEXT000055024479 (JORFTEXT000055023061) | | non vérifié | recrutement-formation |
 
 ================================================================================
 ### SOURCE : RESTITUTION PROPORTIONNÉE

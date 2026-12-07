@@ -44,6 +44,11 @@ vérifier la règle propre.
   principe) vs licenciement (motivation et procédure renforcées).
 - **Employeur d'origine** en cas de mobilité (portabilité du CDI, §5.3).
 - **Affiliation au CDG** : conditionne l'organisation de la CCP.
+- **Nationalité et titre de séjour** de l'agent recruté ou en poste
+  (ressortissant d'un pays tiers : titre, échéance, emploi exposé ou non à la
+  souveraineté) → `references/recrutement-formation.md` §5.2.
+- **Discipline** : CDD ou CDI (durée maximale de l'exclusion), date de
+  connaissance effective des faits, poursuites pénales en cours.
 
 ## 5. Règles métier
 
@@ -73,9 +78,17 @@ la loi n° 2019-828. Détail des cas de recours → `recrutement-formation.md`
 
 ### 5.2 Recrutement — spécificités contractuelles
 
+**Conditions de recrutement** : CGFP R331-2 et R331-3, en vigueur depuis le
+01/10/2025 ; l'ancien art. 2 du décret 88-145 est abrogé à cette date
+(consultés sur Légifrance le 07/12/2026). Le numéro du décret de
+recodification n'a pas été relu en session. Contractuel de nationalité
+étrangère : voir `references/recrutement-formation.md` §5.2. Le titre
+discipline (art. 36 à 37) reste dans le décret 88-145 (§5.7).
+
 **Contrat écrit obligatoire** (**CGFP, Livre III réglementaire**, art. R33x
 — ex-décret 88-145, recodifié depuis le 1er octobre 2025, décret
-n° 2025-695) : un arrêté seul ou un engagement verbal est irrégulier.
+n° 2025-695, numéro et articles exacts à vérifier) : un arrêté seul ou un
+engagement verbal est irrégulier.
 **Mentions obligatoires** (**liste précise et numérotation exacte des
 articles à vérifier en version consolidée**) : a minima article de
 fondement du
@@ -208,23 +221,78 @@ l'employeur (sauf convention France Travail) — vérifier le régime local.
 **Distincte de celle du titulaire** (CGFP L533-1) — ne jamais appliquer
 l'échelle des 4 groupes de `references/carriere-paie/statut-discipline.md` §5.5 à un contractuel.
 
-| Sanction | CCP disciplinaire |
+| Sanction (ordre de l'art. 36-1) | CCP disciplinaire |
 |---|---|
 | Avertissement | Non |
 | Blâme | Non |
-| Exclusion temporaire de fonctions ≤ 3 jours (plafond à vérifier) | Non |
-| Exclusion temporaire de fonctions au-delà de 3 jours (durées maximales CDD/CDI à vérifier) | Oui |
-| Licenciement disciplinaire | Oui |
+| Exclusion temporaire de fonctions de 3 jours au plus | Non |
+| Exclusion temporaire de 4 jours à 6 mois (CDD) ou de 4 jours à 1 an (CDI) | Oui |
+| Licenciement sans préavis ni indemnité de licenciement | Oui |
 
-Ordre exact et plafonds de durée des sanctions intermédiaires : **à
-vérifier en version consolidée**. **Droits de la défense** identiques en
-logique au titulaire (dossier intégral, assistance d'un défenseur, délai
-suffisant) : leur méconnaissance entache la sanction d'illégalité. **CCP en
+Source : décret 88-145, art. 36-1 (LEGIARTI000046185761, version du
+15/08/2022, consulté sur Légifrance le 07/12/2026). La consultation vise la
+CCP de L272-1 pour toute sanction autre que les trois premières ; la décision
+est motivée. L'exclusion temporaire est privative de la rémunération ; le
+texte prévoit un sursis total ou partiel d'un mois au plus pour l'agent en
+CDI (il ne le prévoit pas pour le CDD). L'avertissement n'est pas inscrit au
+dossier ; blâme et exclusion de 3 jours au plus sont effacés après 3 ans sans
+nouvelle sanction ; l'exclusion de plus de 3 jours peut être effacée sur
+demande après 10 ans de services effectifs, refus possible seulement si une
+autre sanction est intervenue. Relire l'article pour le détail du sursis
+et de l'effacement avant tout acte.
+
+**Faute et délai** : tout manquement aux obligations est une faute
+disciplinaire, sans préjudice des peines du code pénal. Aucune procédure au-delà
+de **3 ans** à compter de la connaissance effective de la réalité, de la
+nature et de l'ampleur des faits ; délai interrompu par des poursuites
+pénales jusqu'à la décision définitive, dans les mêmes termes que L532-2 pour
+le fonctionnaire (décret 88-145, art. 36, LEGIARTI000046185758, version du
+15/08/2022, consulté le 07/12/2026). C'est le **fondement propre** au
+contractuel : ne plus raisonner par analogie.
+
+**Droits de la défense** : le pouvoir disciplinaire appartient à l'autorité
+qui a recruté l'agent ; communication intégrale du dossier, assistance de
+défenseurs de son choix, information de l'agent sur ce droit (décret 88-145,
+art. 37, LEGIARTI000031936655, version du 01/01/2016, consulté le
+07/12/2026).
+**Avant la première audition sur les griefs après l'engagement disciplinaire**,
+informer aussi le contractuel du droit de se taire pour toute la procédure ;
+cela vaut également pour l'audition dans une enquête menée après engagement,
+même si aucune CCP n'est requise. Consigner la date et la preuve de cette
+information. Les échanges hiérarchiques ordinaires et les enquêtes préalables
+ne sont en principe pas concernés, sauf détournement. L'omission ne suffit pas
+à elle seule à faire annuler la sanction : vérifier si celle-ci repose de
+façon déterminante sur des déclarations ainsi recueillies. Sources : [CE,
+19 décembre 2024, n° 490157](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2024-12-19/490157)
+et [CE, 31 décembre 2025, n° 497978](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2025-12-31/497978),
+relus le 07/12/2026 ; retenir le principe général des agents publics, pas
+la procédure propre à ces affaires. **CCP en
 formation disciplinaire** = équivalent fonctionnel du conseil de discipline,
 mais **ce n'est pas la CAP** (composition selon CDG ou en propre).
-**Prescription** : par analogie 3 ans à compter de la connaissance effective
-des faits (cf. `references/carriere-paie/statut-discipline.md` §5.5), mais **fondement textuel propre aux
-contractuels à vérifier séparément**.
+
+**Suspension et procédure** (décret 88-145, art. 36 A, LEGIARTI000046182578,
+version du 15/08/2022 ; art. 37-1, LEGIARTI000050595763, et 37-4,
+LEGIARTI000050595757, versions du 01/02/2025 ; 37-2, LEGIARTI000053007840,
+version du 11/12/2025 ; lus le 07/12/2026) :
+- suspension pour faute grave par l'autorité territoriale, dans la limite de
+  la durée du contrat ; rémunération et prestations familiales obligatoires
+  maintenues ; 4 mois au plus sauf poursuites pénales ; retenue d'au plus la
+  moitié si l'agent poursuivi n'est pas rétabli ; information du magistrat,
+  du procureur et de la CCP (art. 36 A). Le texte ne prévoit pas de saisine
+  « sans délai » du conseil : ne pas transposer L531-1 ;
+- le conseil de discipline est une formation de la CCP présidée par un
+  magistrat administratif (art. 37-2) ; il est régi par les art. 3, 4, 6 à
+  14, 16, 17, 30 et 30-1 du décret 89-677, **applicables par renvoi**
+  (art. 37-1 : convocation 15 jours avant, délai d'avis, vote) ; saisine par
+  un rapport précisant faits et circonstances (art. 37-4).
+- **Incohérence à signaler** : l'art. 37-4 vise une saisine « pour l'une des
+  sanctions prévues aux 3° et 4° de l'article 36-1 », alors que l'art. 36-1
+  exclut la consultation pour le 3° et l'impose pour le 5° (licenciement).
+  Suivre l'art. 36-1 pour la consultation et faire vérifier ce point.
+Méthode de
+proportionnalité, articulation avec le pénal et note d'aide à la décision :
+`references/carriere-paie/statut-discipline.md` §5.5 (rubriques 5.5.3 et
+5.5.4), applicables comme méthode.
 
 ### 5.8 Congés, protection sociale et entretien professionnel
 
@@ -284,7 +352,13 @@ Ne jamais produire un montant ou un délai précis sur une valeur de mémoire.
   licenciement.
 - **Fin de contrat ou licenciement** envisagé → motif, procédure (entretien,
   CCP, reclassement), délai de prévenance, motivation, voies de recours.
-- **Sanction disciplinaire** → échelle propre du décret 88-145 + saisine CCP.
+- **Sanction disciplinaire** → échelle propre du décret 88-145 (art. 36-1)
+  + saisine CCP hors des trois premières sanctions + délai de 3 ans
+  (art. 36) ; suspension (art. 36 A) et procédure devant la CCP
+  (art. 37-1 à 37-4, renvoi au décret 89-677), voir §5.7.
+- **Titre de séjour d'un contractuel étranger** arrivant à échéance :
+  non-renouvellement = cessation de plein droit du contrat (décret 88-145,
+  art. 39-1) ; voir `references/recrutement-formation.md` §5.2.
 - Doute sur la **nature du contrat** (droit public vs droit privé).
 - **Succession de CDD** faisant suspecter une requalification.
 
@@ -309,6 +383,11 @@ Ne jamais produire un montant ou un délai précis sur une valeur de mémoire.
    vérifier le taux ou le mode de calcul en vigueur.
 9. Confondre **réévaluation triennale obligatoire** et avancement
    automatique (qui n'existe pas pour les contractuels).
+10. Prononcer contre un agent en **CDD** une exclusion de plus de 6 mois :
+   le plafond d'un an vaut pour le CDI (art. 36-1).
+11. Suspendre un contractuel sur le fondement de L531-1 (fonctionnaire) :
+   le fondement propre est l'art. 36 A du décret 88-145 (durée limitée à
+   celle du contrat).
 
 ## 9. Données volatiles à vérifier
 
@@ -335,7 +414,9 @@ confirmation sur la source officielle.
    de réévaluation triennale par agent.
 3. **Pilotage** — note au DGS sur le risque de requalification d'une série de
    CDD, cartographie des contractuels proches du seuil des 6 ans,
-   délibération sur le régime indemnitaire des contractuels.
+   délibération sur le régime indemnitaire des contractuels, note d'aide à
+   la décision sur une sanction (`assets/note-sanction-disciplinaire.md`,
+   échelle de l'art. 36-1 à substituer à celle du titulaire).
 4. **Communication** — réponse à une demande de CDIsation, lettre de
    non-renouvellement, notification de licenciement.
 
@@ -350,6 +431,12 @@ applicables. Toute conséquence conserve les réserves de sa prémisse, y compri
 dans les actes, formulaires et calendriers. Une réserve après une obligation,
 une condition ou une autorité non vérifiée ne répare pas son affirmation.
 
+- **Lu le 07/12/2026** (version et champ applicables) : échelle des
+  sanctions, consultation de la CCP, motivation (décret 88-145, art. 36-1) ;
+  délai de 3 ans et interruption pénale (art. 36) ; droits de la défense
+  (art. 37) ; suspension (art. 36 A) ; conseil de discipline et renvoi au
+  décret 89-677 (art. 37-1, 37-2, 37-4) ; conditions de recrutement et exclusion des emplois de
+  souveraineté (CGFP R331-2, R331-3).
 - **Repères documentaires à vérifier pour la réponse** : existence d'un texte d'application propre au contractuel
   (décret 88-145 pour rémunération/fin de contrat/licenciement/discipline,
   Livre III réglementaire du CGFP depuis le 1/10/2025 pour le recrutement) ;
@@ -361,8 +448,10 @@ une condition ou une autorité non vérifiée ne répare pas son affirmation.
   recodifié) renvoie chaque règle à la date de la réponse ; version
   consolidée du texte identifié (mentions du contrat, période d'essai,
   délai de prévenance, indemnité de
-  fin de contrat, calcul de l'indemnité de licenciement, échelle des
-  sanctions) ; conditions précises de la règle des 6 ans et de la
+  fin de contrat, calcul de l'indemnité de licenciement ; échelle des
+  sanctions relue à la date de la sanction) ; suspension et procédure
+  disciplinaire devant la CCP (art. 36 A, 37-1 à 37-4, lus le 07/12/2026 ;
+  art. 37-3 non exploité ; discordance 37-4 / 36-1 à faire trancher) ; conditions précises de la règle des 6 ans et de la
   portabilité du CDI ; motifs exacts de saisine de la CCP ; numéro de l'avis
   CE de 2013 ; régime des congés propres au contractuel.
 - **Débattu / mouvant** : frontière droit public/droit privé pour certains
@@ -380,7 +469,9 @@ une condition ou une autorité non vérifiée ne répare pas son affirmation.
 4. Si licenciement : entretien préalable, CCP (si requise), reclassement
    seulement si le motif l'impose, indemnité, motivation et voies de recours
    tous traités ?
-5. Discipline traitée avec l'échelle **propre** du décret 88-145 ?
+5. Discipline traitée avec l'échelle **propre** du décret 88-145
+   (art. 36-1 : durée d'exclusion selon CDD ou CDI) et le délai de 3 ans de
+   l'art. 36 calculé depuis la connaissance effective des faits ?
 6. Contractuel de droit public confirmé (pas apprenti, contrat aidé,
    personnel de droit privé d'un OPH) ?
 7. Valeurs chiffrées (délais, taux, plafonds) vérifiées en version

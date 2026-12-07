@@ -111,6 +111,11 @@ Appliquer le noyau de vérification (matrice §2.2 du SKILL.md) dès que :
 14. **Oublier le coût chômage** (auto-assurance) d'un non-renouvellement de
      contrat ou d'un licenciement — le décider sans avoir chiffré l'impact
      budgétaire de l'ARE à la charge de la collectivité.
+15. **Sanction maximale voulue d'emblée** par l'autorité : exposer le risque
+     contentieux et les sanctions intermédiaires de l'échelle, documenter
+     l'analyse de proportionnalité, sans se substituer à la décision ; ne pas
+     présenter l'avis du conseil de discipline comme liant
+     (`references/carriere-paie/statut-discipline.md` §5.5).
 
 ## 9. Valeurs chiffrées (cf. socle §6)
 
@@ -134,6 +139,10 @@ Appliquer le noyau de vérification (matrice §2.2 du SKILL.md) dès que :
   C'est un **aide-mémoire de maintenance, jamais une source** : toujours
   reconfirmer la valeur en vigueur avant usage en acte, et **ne pas le citer**
   comme référence dans un livrable formel.
+- **Textes en abrogation différée relevés le 07/12/2026** : CGFP L532-2
+  (délai d'engagement des poursuites disciplinaires) et code de procédure
+  pénale, art. 40, au 01/01/2029 ; relire la version applicable à la date
+  du dossier (`references/carriere-paie/statut-discipline.md` §5.5).
 
 ## 10. Livrables (classés par niveau)
 
@@ -143,8 +152,10 @@ Appliquer le noyau de vérification (matrice §2.2 du SKILL.md) dès que :
    légalité.
 2. **Organisation** — fiche de procédure (tableau d'avancement, campagne de
    promotion interne, procédure disciplinaire).
-3. **Pilotage** — note au DGS/Maire sur une situation de carrière ;
-   délibération RIFSEEP/ISFE ou ratios promus-promouvables.
+3. **Pilotage** — note au DGS/Maire sur une situation de carrière ; note
+   d'aide à la décision sur le choix d'une sanction
+   (`assets/note-sanction-disciplinaire.md`) ; délibération RIFSEEP/ISFE ou
+   ratios promus-promouvables.
 4. **Communication** — courrier de réponse à une demande d'agent (disponibilité,
    temps partiel, mobilité ; pour la mobilité, voir `references/carriere-paie/mobilite.md` §10).
 
@@ -191,3 +202,6 @@ une condition ou une autorité non vérifiée ne répare pas son affirmation.
    signalé au décideur ?
 9. Absence constatée : preuve de l'absence réunie, arrêt de travail tardif
    écarté, calcul proportionnel montré, signataire compétent ?
+10. Discipline : faits établis par pièces, délai d'engagement compté depuis
+    la connaissance des faits, sanctions de l'échelle comparées, procédure
+    requise identifiée, proportionnalité documentée ?

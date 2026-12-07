@@ -203,7 +203,8 @@ confirmer)
   **traçabilité** écrite. **Distincte** de la procédure disciplinaire (établit
   les faits ; la discipline en tire les conséquences — voir references/carriere-paie/statut-discipline.md
   §5.5). Articulation protection fonctionnelle : demandable sans attendre la
-  fin de l'enquête. Articulation pénale : **art. 40 CPP** (référence stable)
+  fin de l'enquête. Articulation pénale : **art. 40 CPP** (en abrogation différée au
+  01/01/2029, relevée le 07/12/2026 : relire la version applicable)
   — aviser sans délai le procureur si infraction possible, en parallèle de
   l'enquête.
 - ⚠️ **Piège** : l'**inaction de l'employeur** (ou une réponse
