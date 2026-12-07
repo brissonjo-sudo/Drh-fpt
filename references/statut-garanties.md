@@ -208,9 +208,11 @@ Discipline et preuve : `references/carriere-paie/statut-discipline.md` §5.5.6.
   service public. Art. 226-2 (version
   du 01/03/1994) : conserver, divulguer ou utiliser cet enregistrement.
   Art. 226-6 (version du 09/10/2016, applicable jusqu'au 31/12/2028) :
-  poursuites **sur plainte de la victime** ; nouvelle version au 01/01/2029
-  (ord. n° 2025-1091, art. 31) maintenant la plainte préalable (« action
-  pénale »). Code civil, art. 9 : respect de la vie privée.
+  pour les faits visés par 226-1 à 226-2-1, l'action publique suppose la
+  plainte de la victime, de son représentant légal ou de ses ayants droit.
+  La [version au 01/01/2029](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052849698/2029-01-01)
+  maintient cette condition (ord. n° 2025-1091, art. 31). Code civil, art. 9 :
+  respect de la vie privée.
 - **Jurisprudence pénale lue** (Bulletin) : Cass. crim., 16/01/1990,
   n° 89-83.075, sous l'ancien art. 368 (propos d'employeurs sur un
   licenciement, relevant de leur seule activité professionnelle : pas
@@ -222,24 +224,24 @@ Discipline et preuve : `references/carriere-paie/statut-discipline.md` §5.5.6.
   n° 05-84.384 (conversations téléphoniques sur la seule activité
   professionnelle enregistrées par un interlocuteur à l'insu de l'autre :
   pas d'atteinte, rejet du pourvoi contre la relaxe).
-- **Prudence (interprétation, confiance modérée)** : au vu de ces arrêts
-  (enregistrement par un participant à l'échange), l'enregistrement
-  clandestin d'une réunion purement professionnelle n'entre pas
-  nécessairement dans 226-1 ; il peut y entrer s'il capte des propos privés
-  ou l'image d'une personne dans un lieu privé. Ni infraction ni licéité
-  à affirmer. Qualification : `recherche-juridique` ; poursuites par le
-  procureur, sur plainte de la victime ; décision : juge pénal. Jamais
-  « illégal » ni « pénalement puni » sans cette réserve. Jurisprudence
-  après 2006 non recherchée.
-- **Note interne** : aucun texte ; il appartient à tout chef de service de
-  prendre les mesures nécessaires au bon fonctionnement de l'administration
-  placée sous son autorité (CE, 06/12/2002, n° 222816, tables, consulté le
-  07/12/2026 ; espèce : ministre, règles d'action sociale facultative).
-  Fondement d'une note encadrant captation et appareils
-  (inférence) ; ses **limites** (nécessité, proportionnalité) ne sont **pas
-  vérifiées**. Règle de prudence, non règle de droit : motiver toute
-  interdiction d'appareils personnels par le service et la limiter (lieux,
-  moments, fonctions).
+- **Prudence (interprétation)** : les arrêts de 1990 et 2006 portent sur
+  des propos liés à l'activité professionnelle ; l'[arrêt de 1997](https://www.legifrance.gouv.fr/juri/id/JURITEXT000007069142)
+  porte au contraire sur des écoutes par un tiers, jugées intrusives. Ne
+  pas les traiter comme trois cas d'enregistrement par un interlocuteur.
+  Pour une réunion, qualifier séparément les paroles et les images, le
+  contexte et le consentement, sans déduire du seul cadre professionnel
+  la licéité ou l'infraction. Qualification → `recherche-juridique`.
+  La condition de plainte de l'art. 226-6 ne régit pas par elle-même la
+  discipline ni un signalement. Jurisprudence pénale après 2006 non recherchée.
+- **Note interne** : le pouvoir d'organisation reste borné aux mesures
+  nécessaires au fonctionnement du service ([CE, Sect., 07/02/1936,
+  Jamart, n° 43321](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/1936-02-07/43321) ;
+  CE, 06/12/2002, n° 222816). Son application à ces appareils est une
+  qualification au cas par cas, pas une habilitation générale. Avant de
+  retenir une restriction, établir le besoin, l'autorité compétente et son
+  périmètre, examiner une mesure moins restrictive et les exceptions utiles
+  (accessibilité, besoins de service). À défaut, s'en tenir au rappel ou
+  rendre un projet marqué `[À VALIDER]`, non diffusable en l'état.
 - **CST** : qualification au cas par cas ; fondements lus le 07/12/2026 :
   R253-7, 1° (fonctionnement et organisation des services, version du
   01/08/2026) ; L253-5, 7° (dispositifs de régulation de l'utilisation des

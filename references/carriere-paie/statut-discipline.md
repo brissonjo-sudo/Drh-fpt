@@ -440,6 +440,10 @@ Déontologie et volet pénal : `references/statut-garanties.md` §5.2.1.
   non confirmé par le Conseil d'État). Contexte seulement : Cass., Ass. plén., 22/12/2023,
   n° 20-20.648 (juridiction judiciaire, procès civil ; lu le 07/12/2026),
   non transposable au juge administratif.
-- **Méthode** : ne pas fonder une sanction sur le seul enregistrement ;
-  chercher d'autres éléments (constats, témoignages) ; analyse préalable par
-  `recherche-juridique` et `dpo-ct`.
+- **Méthode** : séparer le grief possible pour la captation, la licéité de
+  sa réutilisation et sa valeur probante. Documenter l'origine, la date,
+  le contexte et l'intégrité de la pièce ; rechercher des éléments
+  indépendants (constats, témoignages). Ne pas conclure automatiquement
+  à une faute ou à une preuve suffisante. Avant tout usage disciplinaire,
+  faire vérifier la loyauté et la qualification par `recherche-juridique`
+  et la réutilisation des données par `dpo-ct`.

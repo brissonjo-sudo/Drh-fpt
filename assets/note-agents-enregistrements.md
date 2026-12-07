@@ -30,9 +30,9 @@
 - Chaque agent est tenu à la discrétion professionnelle sur les faits,
   informations et documents connus dans l'exercice ou à l'occasion de ses
   fonctions [et, selon ses fonctions, au secret professionnel].
-- Chaque agent se conforme aux instructions de sa hiérarchie, dont la
-  présente note, sauf ordre manifestement illégal et de nature à
-  compromettre gravement un intérêt public.
+- Chaque agent se conforme aux instructions de sa hiérarchie, sauf ordre
+  manifestement illégal et de nature à compromettre gravement un intérêt
+  public. Ce rappel ne suffit pas à rendre une règle locale opposable.
 - Toute faute commise dans l'exercice ou à l'occasion des fonctions peut
   donner lieu à une sanction disciplinaire, sans préjudice des peines
   prévues par la loi pénale.
@@ -63,17 +63,16 @@ La règle interne ci-dessous complète ces obligations. Elle est fixée par
 **Règle applicable à compter du [date]** : [règle retenue].
 
 ### 5. Enregistrer une réunion pour en faire le compte rendu
-> Méthode recommandée, non obligation tirée d'un texte. À faire valider par
-> `dpo-ct` (base, information des personnes, durée de conservation) et par
-> `dsi-fpt` (outil) avant diffusion. Séances d'instances : appliquer leur
-> règlement intérieur (`references/cst-dialogue-social.md` §5.6).
-- **Décision** : le responsable de la réunion décide de l'enregistrement et
-  l'annonce [dans l'invitation et] en début de réunion.
-- **Information des participants** : ils sont informés, avant le début, de
-  l'objet de l'enregistrement et de sa durée de conservation, et peuvent
-  faire connaître leur opposition [suite donnée à une opposition, et
-  fondement du traitement : à décider avec `dpo-ct` ; ne pas présenter
-  l'accord des participants comme ce fondement sans son avis].
+> Procédure locale à arrêter avant toute captation avec l'autorité compétente,
+> le DPO (finalité, base, information, durée, droits) et la DSI (outil).
+> Pour une instance, vérifier aussi les règles propres à la séance ; pour
+> le CST, voir `references/cst-dialogue-social.md` §5.6. Si un élément manque,
+> ne pas enregistrer sur le seul fondement de ce gabarit.
+- **Décision** : [personne désignée par l'autorité compétente], dans le
+  cadre approuvé. Annoncer la captation dans l'invitation et avant le début.
+- **Information** : [notice validée par le DPO et modalités d'exercice des
+  droits selon la base retenue]. Une annonce ou un accord des participants
+  ne remplace pas l'examen de la base légale.
 - **Un seul enregistrement**, par la personne désignée, avec [outil
   approuvé] ; aucun autre enregistrement, aucun appareil personnel.
 - **Usage et suppression** : compte rendu seulement ; accès limité à
@@ -89,13 +88,12 @@ La règle interne ci-dessous complète ces obligations. Elle est fixée par
 - [Doute sur vos propres obligations : référent déontologue.]
 
 ### 7. Conséquences possibles
-- Le non-respect de la présente note ou des obligations du §3 peut donner
-  lieu à une procédure disciplinaire. Chaque situation est examinée au cas
-  par cas, dans le respect des droits de la défense.
-- Selon ce qu'il capte et ses conditions, un enregistrement peut aussi
-  relever de la loi pénale. La qualification appartient à l'autorité
-  judiciaire ; pour une atteinte à la vie privée, les poursuites supposent
-  une plainte de la victime.
+- Les suites s'apprécient au cas par cas, dans le respect des droits de la
+  défense, après vérification des faits et de l'opposabilité de la règle.
+  Cette note ne ferme aucun canal de signalement ni aucune voie de recours.
+- La qualification pénale dépend des faits. Pour les infractions visées
+  aux articles 226-1 à 226-2-1 du code pénal, l'article 226-6 prévoit une
+  plainte de la victime, de son représentant légal ou de ses ayants droit.
 
 **Contact** : [boîte fonctionnelle de la DRH — pas de contact nominatif].
 
