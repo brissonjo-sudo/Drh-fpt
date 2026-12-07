@@ -44,9 +44,10 @@
   **local**, pas national.
 - **Garanties minimales** : tout cycle de travail doit respecter les
   garanties minimales de temps de travail effectif et de repos, fixées par
-  **décret n° 2000-815 du 25 août 2000** (renvoi de principe). Ordres de
-  grandeur usuellement cités — **à confirmer en version consolidée avant
-  citation en acte** :
+  **décret n° 2000-815 du 25 août 2000** (renvoi de principe). Valeurs
+  relues le 07/12/2026 (art. 3, version du 01/01/2023) et détaillées avec
+  leurs conditions dans `references/cst-dialogue-social.md` §5.8 ; les
+  relire à la date du dossier avant citation en acte. Repères :
   - durée quotidienne de travail : maximum **10 heures** ;
   - durée hebdomadaire : maximum **48 heures** sur une semaine, et une moyenne
     sur une période de référence également plafonnée ;

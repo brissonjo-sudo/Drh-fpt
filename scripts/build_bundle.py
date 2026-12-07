@@ -47,6 +47,8 @@ SECTIONS = [
     ("GABARIT — délibération", ROOT / "assets/deliberation-modele.md"),
     ("GABARIT — courrier", ROOT / "assets/courrier-modele.md"),
     ("GABARIT — note", ROOT / "assets/note-modele.md"),
+    ("GABARIT — note au CST", ROOT / "assets/note-cst-modele.md"),
+    ("GABARIT — courrier aux organisations syndicales", ROOT / "assets/courrier-organisations-syndicales-modele.md"),
     ("GABARIT — procédure", ROOT / "assets/procedure-modele.md"),
     ("GABARIT — absence constatée", ROOT / "assets/procedure-absence-constatee.md"),
     ("GABARIT — préparation de rendez-vous", ROOT / "assets/preparation-rendez-vous-modele.md"),

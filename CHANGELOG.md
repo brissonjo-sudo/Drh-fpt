@@ -61,6 +61,50 @@ comportementale : non qualifié. La version déclarée reste 0.8.0.
 - `JOURNAL.md` : deux entrées du 07/12/2026, l'une intégrée ici, l'autre
   recensant les lacunes de fond restant à traiter par branche.
 
+### Ajouté (CST et dialogue social ; sources lues le 07/12/2026, non qualifié)
+Articles lus par outil sur Légifrance le 07/12/2026, puis relus le même jour
+par une relecture indépendante (sept corrections). Le §5.2 sur les élections
+professionnelles n'est pas modifié : lot séparé, après le scrutin.
+- `references/cst-dialogue-social.md` §5.5 « Saisine du CST » : cas de
+  consultation de R253-7 (version du 01/08/2026), création d'emploi isolée
+  (L313-1, aucun texte lu n'exige l'avis), création dans une
+  réorganisation, suppression d'emploi (L542-2, L542-3), délibérations de
+  temps de travail après avis (décret 2001-623).
+- §5.6 « Préparer une séance » : convocation, pièces, quorum et seconde
+  convocation, vote, réexamen, procès-verbal, suites (R254-35 à R254-74).
+- §5.3 : tableau des droits syndicaux par catégorie d'organisation (locaux,
+  réunions, heure mensuelle, affichage, distribution, numérique ; R213-24 à
+  R213-66). La définition de la représentativité de R213-24 vaut pour la
+  section des locaux : l'étendre ailleurs est signalé comme interprétation.
+- §5.7 « Réponses écrites aux organisations syndicales » : règles de
+  prudence étiquetées comme telles (aucun texte lu n'impose l'égalité
+  d'information ni la neutralité en période électorale) ; situation
+  individuelle d'un agent (L121-6, L121-7, CRPA L311-6), volet données
+  renvoyé à dpo-ct.
+- §5.8 grille de revue d'un projet de réorganisation porté par une autre
+  direction et §6.1 couverture d'un cycle en équivalents temps plein
+  (décrets 2000-815 art. 1 à 5 et 2001-623 ; L542-1, L542-4 à L542-6),
+  paramètres locaux laissés à vérifier.
+- **Gabarits** `assets/note-cst-modele.md` et
+  `assets/courrier-organisations-syndicales-modele.md`, enregistrés dans le
+  bundle, le chargeur de contexte, la fiche Copilot 04 et le README.
+- `references/references-verifiees.md` : section 9 ; lignes ajoutées en
+  section 8 pour CRPA L121-2, l'ordonnance 2015-682 (art. 13) et le décret
+  2002-60 (art. 9) ; décret 2018-1048 inscrit « non vérifié » (contenu non
+  rendu par l'outil).
+
+### Corrigé (CST et dialogue social, 07/12/2026)
+- §5.1 : décret n° 2021-571 signalé abrogé, renvoi au CGFP ; compétences
+  remplacées par les huit domaines de L253-5 ; seuil de 350 agents détaché
+  des textes du CST.
+- §4 : l'existence d'un CST propre dépend de l'effectif (L251-5), non de la
+  seule affiliation au centre de gestion.
+- Réexamen (R254-68) : c'est le comité qui délibère de nouveau ; exclu
+  après une seconde réunion tenue faute de quorum (R254-56).
+- §5.3 : décret n° 85-397 signalé abrogé.
+- `temps-fin-fonctions.md` §5.9 : garanties minimales, valeurs relues,
+  renvoi au §5.8 de la branche CST.
+
 ### Ajouté (paie, temps, absences, masse salariale ; sources lues le 07/12/2026, non qualifié)
 Articles lus par outil sur Légifrance le 07/12/2026, puis relus le même jour
 par une relecture indépendante (douze corrections, sept réserves ajoutées).
