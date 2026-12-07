@@ -4,15 +4,14 @@ Format : versionnage sémantique MAJEUR.MINEUR.PATCH.
 
 ## [0.9.0] — 2026-12-07 — Candidate non publiée — Retour d'usage : contrôle final, dialogue social, paie, discipline, santé, enregistrements
 
-Mineure : six gabarits et plusieurs sections s'ajoutent, sans rupture.
-Reprend les entrées « Non publié — v0.9.0 » du 07/12/2026, issues d'une
-revue de sept semaines d'usage. Règles de fond lues par outil sur
-Légifrance les 06 et 07/12/2026, puis relues deux fois. Aucune campagne
-comportementale : non qualifiée.
+Mineure : six gabarits et plusieurs sections s'ajoutent. Cette candidate
+regroupe les lots du 07/12/2026, issus d'une revue de sept semaines d'usage.
+Les vérifications juridiques sont ciblées : les réserves et points non relus
+restent indiqués dans les branches et le journal. Aucune campagne
+comportementale : candidate non qualifiée.
 
-Retour d'expérience terrain (07/12/2026) : méthode, forme des livrables et
-gabarits. Aucune règle de droit de fond ajoutée ; aucune campagne
-comportementale : non qualifié. La version déclarée reste 0.8.0.
+Le premier lot porte sur la méthode et la forme des livrables. Les lots
+suivants ajoutent et corrigent du contenu de fond.
 
 ### Modifié (auto-vérification et journal)
 - Journal : bloc anonymisé par défaut ; accord explicite avant écriture ou
