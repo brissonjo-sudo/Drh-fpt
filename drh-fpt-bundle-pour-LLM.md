@@ -5027,8 +5027,8 @@ Afficher le calcul en quatre lignes :
    (pièce : accusé ou cachet de réception). Pour la maladie, si les tableaux
    prescrivent des examens complémentaires, vérifier aussi la date de
    réception de leurs résultats : retenir la date à laquelle ces deux
-   éléments requis sont reçus ; sinon ne pas attendre un résultat non requis.
-   tableaux (pièce : leur date de réception).
+   éléments requis sont reçus (pièce : leur date de réception) ; sinon ne
+   pas attendre un résultat non requis.
 2. **Durée** : 1 mois (accident) ou 2 mois (maladie).
 3. **Prolongation** : + 3 mois si enquête (cas visés), examen par un médecin
    agréé ou saisine du conseil médical (pièces : courrier d'information de
