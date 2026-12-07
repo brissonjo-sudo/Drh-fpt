@@ -116,6 +116,8 @@ Appliquer le noyau de vérification (matrice §2.2 du SKILL.md) dès que :
      l'analyse de proportionnalité, sans se substituer à la décision ; ne pas
      présenter l'avis du conseil de discipline comme liant
      (`references/carriere-paie/statut-discipline.md` §5.5).
+16. **Enregistrement fait par un agent** pris pour faute en soi ou pour
+    preuve unique (`references/carriere-paie/statut-discipline.md` §5.5.6).
 
 ## 9. Valeurs chiffrées (cf. socle §6)
 

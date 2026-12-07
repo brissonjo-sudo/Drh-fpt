@@ -38,6 +38,7 @@ le format et les mentions obligatoires).
 | Pilotage | `note-sanction-disciplinaire.md` | Note d'aide à la décision sur le choix d'une sanction (diffusion restreinte) |
 | Pilotage | `deliberation-modele.md` | Délibération (avis préalable d'instance) |
 | Pilotage | `preparation-rendez-vous-modele.md` | Fiche de préparation d'un rendez-vous à enjeu |
+| Communication | `note-agents-enregistrements.md` | Note aux agents sur les enregistrements et les appareils connectés au travail |
 | Communication | `courrier-modele.md` | Courrier d'agent / note de service |
 | Communication | `courrier-organisations-syndicales-modele.md` | Réponse écrite à une organisation syndicale |
 
