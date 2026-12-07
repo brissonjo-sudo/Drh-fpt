@@ -7513,9 +7513,9 @@ Discipline et preuve : `references/carriere-paie/statut-discipline.md` §5.5.6.
 - **Note interne** : le pouvoir d'organisation reste borné aux mesures
   nécessaires au fonctionnement du service ([CE, Sect., 07/02/1936,
   Jamart, n° 43321](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/1936-02-07/43321) ;
-  CE, 06/12/2002, n° 222816 ; la décision de 1936, absente du fonds
-  Légifrance, n'a pas été relue par outil le 07/12/2026 : la règle citée
-  est celle de 2002). Son application à ces appareils est une
+  texte intégral relu sur ArianeWeb le 07/12/2026 ; CE, 06/12/2002,
+  n° 222816). L'arrêt Jamart ne tranche pas l'usage des appareils connectés.
+  L'application du pouvoir d'organisation à ces appareils est une
   qualification au cas par cas, pas une habilitation générale. Avant de
   retenir une restriction, établir le besoin, l'autorité compétente et son
   périmètre, examiner une mesure moins restrictive et les exceptions utiles
@@ -8166,7 +8166,7 @@ ils ne sont pas repris ici.
 | Conservation, diffusion ou utilisation d'un enregistrement illicite | Code pénal, art. 226-2 | LEGIARTI000006417930 | 1994-03-01 | vérifié (lu le 2026-12-07) | statut-garanties |
 | Poursuites sur plainte de la victime (version applicable jusqu'au 2028-12-31 ; nouvelle version LEGIARTI000052849698 au 2029-01-01, ord. n° 2025-1091 art. 31, même exigence de plainte, « action pénale ») | Code pénal, art. 226-6 | LEGIARTI000033219748 | 2016-10-09 | vérifié (lu le 2026-12-07, relecture) | statut-garanties |
 | Droit au respect de la vie privée | Code civil, art. 9 | LEGIARTI000006419288 | 1970-07-19 | vérifié (lu le 2026-12-07) | statut-garanties |
-| Pouvoir réglementaire du chef de service (décision de principe) | CE, Section, 07/02/1936, Jamart, n° 43321 | ArianeWeb (absente du fonds Légifrance CETAT) | décision du 1936-02-07 | non vérifié (non relue par outil le 2026-12-07) | statut-garanties |
+| Pouvoir réglementaire du chef de service (décision de principe) | CE, Section, 07/02/1936, Jamart, n° 43321 | [ArianeWeb, n° 43321](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/1936-02-07/43321) | décision du 1936-02-07 | vérifié (texte intégral lu le 2026-12-07 sur le site du Conseil d'État) | statut-garanties |
 | Pouvoir du chef de service d'organiser le service | CE, 06/12/2002, n° 222816 (tables) | CETATEXT000008127556 | décision du 2002-12-06 | vérifié (lu le 2026-12-07) | statut-garanties |
 | Preuve libre et loyauté de l'employeur public en matière disciplinaire | CE, Section, 16/07/2014, n° 355201 (Lebon) | CETATEXT000029255179 | décision du 2014-07-16 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
 | Pièce transmise par sa destinataire : pas de manquement à la loyauté (inédit, militaire) | CE, 11/07/2025, n° 500738 | CETATEXT000051885704 | décision du 2025-07-11 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |

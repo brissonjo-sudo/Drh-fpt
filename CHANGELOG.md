@@ -100,8 +100,9 @@ réserves). Volets données et technique traités dans `dpo-ct` et `dsi-fpt`.
   rappel de l'obéissance comme rendant la note opposable et exige un cadre
   approuvé avant toute captation de réunion ; la méthode de preuve sépare
   captation, réutilisation et valeur probante. La décision Jamart (CE
-  Section, 07/02/1936), citée pour le pouvoir du chef de service, est
-  marquée non relue par outil.
+  Section, 07/02/1936) a été relue sur ArianeWeb : elle fonde le pouvoir
+  d'organisation du chef de service, pas une interdiction générale
+  d'appareils connectés.
 - `references/statut-garanties.md` §5.2 : obéissance hiérarchique sourcée
   au point d'usage (L121-10) ; §9 : ligne orpheline recollée, sans règle
   nouvelle.
