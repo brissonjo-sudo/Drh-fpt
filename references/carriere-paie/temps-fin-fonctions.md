@@ -8,7 +8,17 @@
 
 **Temps de travail**
 - **Durée annuelle de référence** : **1 607 heures** (base légale, hors
-  sujétions particulières et jours de fractionnement).
+  sujétions particulières et jours de fractionnement ; non relu le
+  07/12/2026). La durée légale des fonctionnaires territoriaux à temps
+  complet est de **35 heures par semaine**, et la durée hebdomadaire des
+  emplois à temps non complet est fixée par l'organe délibérant (décret
+  n° 2001-623, art. 11, LEGIARTI000054089776, rédaction du décret n° 2026-366
+  du 7 mai 2026 en vigueur depuis le 01/08/2026, consultée sur Légifrance le
+  07/12/2026). Les 35 heures figuraient déjà dans la version de 2001
+  (LEGIARTI000006379399) : la rédaction de 2026 remplace seulement le renvoi à
+  l'art. 108 de la loi 84-53 par CGFP L613-2. Le décret 2001-623 renvoie, sous
+  réserve de ses propres dispositions, aux règles du décret n° 2000-815
+  (art. 1, LEGIARTI000006379388).
 - **Suppression des régimes dérogatoires antérieurs** : la loi n° 2019-828 du
   6 août 2019 (art. 47) a mis fin aux régimes de temps de travail plus
   favorables antérieurs à la loi du 3 janvier 2001, en imposant leur mise en
@@ -23,10 +33,13 @@
   (travail de nuit, travail le dimanche, travail en horaires décalés, travail
   pénible ou dangereux). Cette réduction doit être **justifiée** et fixée par
   **délibération** — ce n'est pas une faculté générale, elle suppose une
-  sujétion réelle et documentée.
+  sujétion réelle et documentée. L'organe délibérant la décide après avis du
+  CST (décret 2001-623, art. 2, LEGIARTI000043498477, depuis le 01/01/2023,
+  qui vise aussi les équipes et la modulation importante du cycle).
 - **Cycles de travail et annualisation** : l'organisation du temps de travail
   (cycles, annualisation) est fixée par **délibération**, prise **après avis
-  du CST**. Vérifier systématiquement l'existence et le contenu de cette
+  du CST** (décret 2001-623, art. 4, LEGIARTI000043498472, depuis le
+  01/01/2023, consulté le 07/12/2026). Vérifier systématiquement l'existence et le contenu de cette
   délibération avant de répondre sur un cycle donné : c'est un paramètre
   **local**, pas national.
 - **Garanties minimales** : tout cycle de travail doit respecter les
@@ -46,11 +59,28 @@
   **après avis du CST**, distinct selon la **filière** (les barèmes
   d'indemnisation ou de compensation en repos diffèrent, notamment entre
   filière technique et autres filières). Points de vigilance :
-  - distinguer **astreinte** (obligation de se tenir disponible au domicile ou
-    à proximité, sans être sur le lieu de travail), **permanence** (présence
-    sur place, hors temps de travail normal), et **intervention** (temps de
-    travail effectif dès le déclenchement, décompté et rémunéré/compensé comme
-    tel) — ne pas les confondre, leur régime indemnitaire diffère ;
+  - distinguer **astreinte** (obligation de demeurer à son domicile ou à
+    proximité pour pouvoir intervenir), **permanence** (présence sur le lieu
+    de travail ou un lieu désigné un samedi, un dimanche ou un jour férié), et
+    **intervention** (sa durée, trajet compris, est du temps de travail
+    effectif) — ne pas les confondre, leur régime indemnitaire diffère
+    (décret 2005-542, art. 2) ;
+  - **sources** : l'organe délibérant détermine, après avis du CST, les cas de
+    recours aux astreintes, leur organisation et la liste des emplois
+    concernés (décret 2001-623, art. 5), et de même les permanences (art. 9) ;
+    astreinte et permanence ouvrent droit à une indemnité non soumise à
+    retenue pour pension ou, à défaut, à un repos compensateur (décret
+    2005-542, art. 1) ; barèmes selon les décrets du 7 février 2002 (droit
+    commun) ou, pour la filière technique, du 15 avril 2003 et du 18 juin
+    2003 (non lus) ; **exclusion** des agents logés par nécessité absolue de
+    service et des bénéficiaires de certaines NBI de responsabilité
+    supérieure (art. 3). Une période d'astreinte ne se paie pas en heures
+    supplémentaires (`references/carriere-paie/remuneration-paie.md` §5.6).
+    Versions consultées sur Légifrance le 07/12/2026 : décret 2001-623,
+    art. 5 (LEGIARTI000043498470) et 9 (LEGIARTI000043498465), depuis le
+    01/01/2023 ; décret n° 2005-542 du 19/05/2005, art. 1
+    (LEGIARTI000006241431) et 2 (LEGIARTI000006241432), depuis le
+    27/05/2005, art. 3 (LEGIARTI000051728018), depuis le 14/06/2025 ;
   - **barèmes volatils** : montants et taux d'indemnisation des astreintes et
     permanences évoluent par arrêté et selon la filière — **jamais de mémoire**,
     vérifier l'arrêté en vigueur et la délibération locale avant tout calcul.
@@ -118,7 +148,36 @@
   qui assume seul la charge, sous réserve des nécessités de service
   (art. 13). Avant le 1er janvier 2027, le régime antérieur (délibération
   locale, textes en vigueur) reste à vérifier ; ne pas appliquer le décret
-  par anticipation.
+  par anticipation. **Contenu du décret non relu le 07/12/2026** (texte
+  inaccessible par outil) : seules sa publication au JO du 09/07/2026 et sa
+  version consolidée future datée du 01/01/2027 sont confirmées. Règle
+  « publié, en vigueur, applicable » : `references/socle-sources-verification.md`,
+  §3, « Toujours dater ».
+  **Socle législatif** (CGFP, versions consultées sur Légifrance le
+  07/12/2026) :
+  - L622-1 (LEGIARTI000051829288, depuis le 02/07/2025) : ASA liées à la
+    parentalité, notamment celles de l'art. L1225-16 du code du travail, et à
+    l'occasion de certains événements familiaux ; sans effet sur les droits à
+    congés annuels. L'article ne renvoie pas expressément au décret 2026-604.
+  - L622-2 (LEGIARTI000047864709, depuis le 21/07/2023) : ASA **de droit** de
+    douze jours ouvrables pour le décès d'un enfant, portée à quatorze jours
+    si l'enfant a moins de vingt-cinq ans, quel que soit son âge s'il était
+    lui-même parent, ou pour une personne de moins de vingt-cinq ans à charge
+    effective et permanente ; ASA complémentaire de huit jours, fractionnable,
+    dans un délai d'un an à compter du décès, « dans les conditions prévues
+    au deuxième alinéa » (renvoi au cas des quatorze jours, à vérifier sur la
+    mise en forme officielle de l'article : pas de droit général).
+  - L622-3 (LEGIARTI000044424972) : agent membre d'une association agréée de
+    sécurité civile mobilisé ; l'autorité ne peut s'y opposer que pour
+    nécessités de service ; aucune sanction pour ces absences.
+  - L622-4 (LEGIARTI000044424970) : administrateurs de mutuelles, renvoi au
+    code de la mutualité.
+  - L622-5 (LEGIARTI000044424968) : ASA non imputées sur les congés annuels
+    pour les agents territoriaux membres du Conseil commun de la fonction
+    publique et des organismes statutaires, ou des commissions d'agrément en
+    matière d'adoption.
+  L622-3 à L622-5 sont en vigueur depuis le 01/03/2022 ; L622-6 et L622-7
+  sont propres à la fonction publique hospitalière.
 
 **Fin de fonctions** : retraite (CNRACL/IRCANTEC ; âge et conditions selon la
 réforme des retraites en vigueur, à vérifier) ; **retraite progressive**
@@ -349,13 +408,20 @@ source applicable.
   cette obligation peut être sanctionné disciplinairement (régime distinct de
   la retenue sur traitement ci-dessous).
 - **Retenue sur traitement pour absence de service fait — piège majeur** :
-  ⚠️ à la différence de la **fonction publique de l'État**, où s'applique la
-  règle du **trentième indivisible** (toute absence, même de quelques heures,
-  entraîne la retenue d'un trentième du traitement mensuel), **cette règle ne
-  s'applique pas à la fonction publique territoriale**. Dans la FPT, la
-  retenue pour absence de service fait (dont la grève) est **proportionnelle
-  à la durée réelle de l'absence** (retenue horaire, calculée sur la base de la
-  durée effective de non-exécution du service).
+  ⚠️ la retenue de la **fraction indivisible** de la rémunération (le
+  « trentième ») pour toute absence pendant une fraction de journée est
+  prévue par CGFP L711-3, dont les dispositions sont « applicables aux seuls
+  agents publics de l'Etat déclarés grévistes » (LEGIARTI000044424829,
+  version en vigueur depuis le 01/03/2022, consultée sur Légifrance le
+  07/12/2026). **Elle ne s'applique pas à la fonction publique
+  territoriale**, et ne pas la présenter comme la règle de toute absence
+  dans la FPE : les sources lues ne le confirment pas hors grève. Dans la
+  FPT, la retenue pour absence de service fait (dont la grève) est
+  **proportionnelle à la durée réelle de l'absence**, rapportée aux
+  obligations de service de la période : règle jurisprudentielle posée pour
+  la grève par CE Section, 17/07/2009, n° 303588 (ci-dessus) ; pour
+  l'absence hors grève, sources et portée dans « Absence constatée et
+  service non fait (hors grève) » ci-dessous.
 - **Conséquences paie** : le service paie doit calculer la retenue au
   **prorata exact des heures non travaillées**, et non par journée entière ou
   trentième forfaitaire. Piège de gestion fréquent : réutiliser par réflexe la
@@ -414,6 +480,85 @@ source applicable.
   gestionnaire RH doit **évaluer le risque et le coût chômage** en
   auto-assurance et le signaler au décideur — c'est un paramètre budgétaire,
   pas seulement statutaire.
+
+### Absence constatée et service non fait (hors grève)
+
+**Fondement** (CGFP, versions en vigueur depuis le 01/03/2022, consultées sur
+Légifrance le 07/12/2026) : la rémunération des agents publics est exigible
+**après service fait** (L711-1, LEGIARTI000044424835). Il n'y a pas service
+fait quand l'agent s'abstient d'effectuer tout ou partie de ses heures de
+service, ou quand, présent, il n'exécute pas tout ou partie de ses
+obligations de service (L711-2, LEGIARTI000044424833). Le trentième
+indivisible de L711-3 ne vise que les agents de l'État grévistes (§5.12).
+
+**Calcul proportionnel et preuve** — Principe : CE Section, 17/07/2009,
+n° 303588 (CETATEXT000020871105, **publié au Lebon**, sapeurs-pompiers
+professionnels d'un SDIS, lu le 07/12/2026) : l'absence de service fait d'un
+fonctionnaire territorial, « due en particulier à sa participation à une
+grève », donne lieu à retenue ; faute de disposition législative applicable,
+son montant est proportionné à la durée de la grève rapportée aux
+obligations de service de la période. Application hors grève : CAA Paris,
+29/05/2019, n° 17PA20981 (CETATEXT000038534643, **décision inédite de cour
+administrative d'appel**, lue le 07/12/2026), qui reprend ce considérant
+pour la durée de l'absence : pour un agent communal à qui était reprochée
+une absence d'une matinée, qu'il contestait, la retenue d'un trentième est
+annulée, le trentième ne s'appliquant pas aux agents territoriaux.
+**L'administration doit établir la réalité de l'absence** : le constat
+produit a été jugé insuffisamment probant, de sorte qu'aucune retenue
+n'était due, et la sanction disciplinaire prononcée pour la même absence a
+été annulée faute de preuve des faits. Niveau : principe établi par une
+décision de Section pour la grève ; son extension à toute absence hors
+grève repose sur la formule générale de cette décision et sur une seule
+décision inédite (déduction solide, non confirmée par le Conseil d'État hors
+grève). Les deux décisions sont antérieures au CGFP : L711-3 ayant réservé le
+trentième aux agents de l'État grévistes, aucun texte lu ne remet en cause ce
+raisonnement. Ne pas écrire que la retenue « n'est pas une
+sanction » comme règle sourcée : elle découle de L711-1 et L711-2 ; une
+poursuite disciplinaire suit sa propre procédure.
+
+**Arrêt de travail transmis en retard : pas une absence injustifiée**
+(déduction : l'art. 15 attache au retard sa propre conséquence, la
+réduction de rémunération ci-dessous, sans le traiter en absence de service
+fait). Le fonctionnaire en congé de maladie transmet l'avis d'arrêt dans les
+**quarante-huit heures** ; un premier envoi tardif donne lieu à un courrier
+d'information ; un nouvel envoi tardif dans les **vingt-quatre mois** réduit
+de moitié la rémunération de la période entre l'établissement et l'envoi,
+sauf hospitalisation ou justification sous huit jours (décret 87-602,
+art. 15, LEGIARTI000054641709, version depuis le 01/08/2026 issue du décret
+n° 2026-705, consultée le 07/12/2026). Ces règles des quarante-huit heures
+et de l'envoi tardif figuraient déjà, dans les mêmes termes, dans la version
+du 14/03/2022 (LEGIARTI000045350622) ; la rédaction de 2026 ajoute notamment
+que la rémunération n'est maintenue en cas de prolongation que si celle-ci
+respecte CSS L162-4-4. L'absence injustifiée au contrôle administratif à
+domicile ou le refus du contrôle interrompt la rémunération jusqu'à la fin de
+l'arrêt (art. 26-1, LEGIARTI000054641691, créé par le décret 2026-705).
+Détail, contre-visite et règle transitoire du décret 2026-705 (congés
+débutant ou prolongés à compter du 01/09/2026) : `references/qvt-sante.md`
+§5.3. Avant de
+reprendre une note d'une autre collectivité, vérifier qu'elle cite la
+version applicable de l'art. 15. Contractuels : régime non lu ici (décret
+n° 88-145).
+
+**Procédure managériale (méthode recommandée)** — aucun texte lu n'impose de
+circuit interne, de formulaire, de délai de remontée ni d'entretien
+préalable : c'est de l'organisation. Gabarit :
+`assets/procedure-absence-constatee.md`.
+1. **Constat daté par l'encadrant** : date, heures de service prévues et
+   non faites, faits observés, témoins ou relevés ; jamais de motif médical
+   recueilli.
+2. **Information de la DRH** par le circuit prévu localement, avec le
+   constat.
+3. **Demande de justification à l'agent**, par écrit, avec un délai de
+   réponse.
+4. **Décision de retenue** par l'autorité compétente ou son délégataire,
+   calculée au prorata des heures non faites. Motivation et contradictoire
+   préalable (CRPA L211-2 et L121-1) : leur application dépend de la
+   qualification de la décision, **non tranchée** par les sources lues ;
+   prévoir voies et délais de recours.
+5. **Suites distinctes** : retenue, abandon de poste (§5.10 : mise en demeure
+   préalable, que la retenue n'exige pas) et discipline
+   (`references/carriere-paie/statut-discipline.md` §5.5) sont trois voies
+   distinctes ; la retenue n'empêche pas les deux autres.
 
 ### Suppression d'emploi — prise en charge et missions
 

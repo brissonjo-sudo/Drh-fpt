@@ -45,6 +45,8 @@ DELIVERABLE_ASSETS = {
     "procédure": "assets/procedure-modele.md",
     "procedure": "assets/procedure-modele.md",
     "rendez-vous": "assets/preparation-rendez-vous-modele.md",
+    "absence constatée": "assets/procedure-absence-constatee.md",
+    "service non fait": "assets/procedure-absence-constatee.md",
     "profil": "assets/fiche-profil-collectivite.md",
 }
 

@@ -61,6 +61,44 @@ comportementale : non qualifié. La version déclarée reste 0.8.0.
 - `JOURNAL.md` : deux entrées du 07/12/2026, l'une intégrée ici, l'autre
   recensant les lacunes de fond restant à traiter par branche.
 
+### Ajouté (paie, temps, absences, masse salariale ; sources lues le 07/12/2026, non qualifié)
+Articles lus par outil sur Légifrance le 07/12/2026, puis relus le même jour
+par une relecture indépendante (douze corrections, sept réserves ajoutées).
+- `references/si-rh-masse-salariale.md` : §5.5 contraintes juridiques qui
+  bornent un levier (création et suppression d'emploi, CGFP L313-1, L542-1
+  à L542-4, L542-6 ; CST, L253-5 ; caractère exécutoire, CGCT L2131-1) ;
+  §6.1 méthode de chiffrage par levier ; §6.2 garde-fous contre les
+  économies irréalistes ; pièges 6 à 12 ; checklist 5 à 8. La date d'effet
+  d'une mesure est présentée comme une déduction.
+- §5.2 : déclaration sociale nominative sourcée (CSS L133-5-3, R133-14,
+  R243-6, L133-5-4), sous réserve : ces articles ne nomment ni les
+  employeurs publics ni les fonctionnaires ; échéance à vérifier.
+- `references/carriere-paie/remuneration-paie.md` : heures supplémentaires
+  sourcées (décret 91-875 art. 2 ; décret 2002-60 art. 2 à 4 et 6 à 9), le
+  rattachement au décret 2002-60 étant présenté comme une lecture ; titre
+  de recettes (CGCT L1617-5) et son délai propre ; méthodes « Sécurisation
+  de la paie » et « Erreur de paie collective ».
+- `references/carriere-paie/temps-fin-fonctions.md` : section « Absence
+  constatée et service non fait (hors grève) » (CGFP L711-1, L711-2 ;
+  principe proportionnel posé pour la grève par CE Section, 17/07/2009,
+  n° 303588, étendu hors grève par déduction, appuyée sur CAA Paris
+  n° 17PA20981, inédite ; décret 87-602 art. 15, version du 01/08/2026, et
+  art. 26-1) ; socle CGFP L622-1 à L622-5 des autorisations d'absence ;
+  sources des cycles, astreintes et permanences (décrets 2001-623 et
+  2005-542).
+- **Gabarit** `assets/procedure-absence-constatee.md`, enregistré dans le
+  bundle, le chargeur de contexte, la fiche Copilot 04 et le README.
+- `references/references-verifiees.md` : section 8 (paie, temps, absences,
+  masse salariale) ; l'avertissement d'en-tête est élargi.
+- `references/carriere-paie.md` : modules, piège 12 et checklist alignés.
+
+### Corrigé (07/12/2026)
+- `temps-fin-fonctions.md` §5.12 : le trentième indivisible n'est plus
+  présenté comme la règle de « toute absence » dans la fonction publique
+  de l'État ; CGFP L711-3 le réserve aux agents de l'État grévistes.
+- §5.9 : définition de la permanence alignée sur le décret 2005-542,
+  art. 2 ; décret 2026-604 marqué « contenu non relu le 07/12/2026 ».
+
 ## [0.8.0] — 2026-11-24 — Candidate non publiée — Mobilité, registre d'identifiants, prémisses
 
 Mineure : un module et une référence s'ajoutent. Reprend les entrées

@@ -399,7 +399,8 @@ Produits à la demande, **classés par niveau** (le niveau guide le format) :
 4. **Communication** — courrier, note de service, FAQ.
 
 Gabarits et éléments obligatoires par type → `assets/`. Quand un livrable
-revient, **proposer d'en créer le gabarit**. Voir aussi `assets/preparation-rendez-vous-modele.md`
+revient, **proposer d'en créer le gabarit**. Voir aussi `assets/preparation-rendez-vous-modele.md`,
+`assets/procedure-absence-constatee.md`
 et les variantes « Note de situation » et « Note à l'autorité territoriale » de
 `assets/note-modele.md`. Forme d'un document → rubrique « Forme des documents »
 de `references/restitution-proportionnee.md`. **Questionnaire aux agents** :
@@ -1661,6 +1662,104 @@ de situation individuelle).
 - [ ] Notification / publicité / transmission effectuées.
 
 ================================================================================
+### SOURCE : GABARIT — absence constatée
+================================================================================
+
+# Gabarit — Procédure : absence constatée et retenue pour service non fait
+
+> Niveau **Organisation**. Décrit *comment faire* quand un encadrant constate
+> une absence non justifiée, hors grève : constat, information de la DRH,
+> justification demandée, décision de retenue. Orienté étapes, acteurs, délais
+> et points de contrôle. Champs entre `[ ]`. Fond juridique :
+> `references/carriere-paie/temps-fin-fonctions.md`, « Absence constatée et
+> service non fait (hors grève) ».
+
+---
+
+## [Absence constatée — signalement et retenue pour service non fait]
+
+**Finalité** : établir de façon probante une absence de service fait et, le
+cas échéant, opérer une retenue proportionnée à sa durée.
+**Champ** : [agents titulaires et stagiaires ; contractuels : régime de
+l'arrêt de travail à vérifier séparément].
+**Périmètre du skill** : collectivité > 350 agents (adapter en deçà).
+
+### Variables à lever en amont
+- [Statut de l'agent : titulaire / stagiaire / contractuel].
+- [Cycle de travail et heures de service prévues le jour de l'absence :
+  délibération sur le temps de travail, planning].
+- [Absence couverte ou non par un congé, une ASA, un arrêt de travail transmis
+  tardivement (régime propre de l'art. 15 du décret 87-602, pas une absence
+  injustifiée)].
+- [Circuit local de signalement à la DRH : interlocuteur, support, délai — à
+  fixer localement, aucun texte lu ne l'impose].
+- [Délégation de signature pour la décision de retenue].
+
+### Fondements et points de vérification
+- Textes de référence : CGFP L711-1 et L711-2 (service fait) ; L711-3 réservé
+  aux agents de l'État grévistes ; calcul proportionnel en FPT posé pour la
+  grève par CE Section, 17/07/2009, n° 303588, et appliqué hors grève par une
+  décision inédite de CAA — voir la branche, versions à relire à la date de
+  l'absence.
+- Arrêt de travail : décret 87-602, art. 15 et 26-1, dans la version
+  applicable à la date du congé (`references/qvt-sante.md` §5.3).
+- Données volatiles éventuelles : [traitement et éléments de rémunération de
+  l'agent à la date de l'absence].
+
+### Étapes
+
+| # | Étape | Acteur | Délai / échéance | Point de contrôle |
+|---|-------|--------|------------------|-------------------|
+| 1 | Constat écrit et daté : date, heures prévues et non faites, faits observés, témoins ou relevés | Encadrant | [jour même — délai local] | Constat circonstancié et vérifiable ; **aucun motif médical recueilli** |
+| 2 | Information de la DRH avec le constat | Encadrant | [délai local] | Circuit prévu ; pièce jointe |
+| 3 | Vérification : congé, ASA, arrêt transmis, erreur de planning | DRH | [à réception] | Absence réellement non couverte ? |
+| 4 | Demande écrite de justification à l'agent | DRH ou encadrant | [délai de réponse fixé dans le courrier] | Trace de l'envoi ; réponse versée au dossier |
+| 5 | Décision de retenue, au prorata des heures non faites rapportées aux obligations de service | Autorité territoriale ou délégataire | [mois de paie suivant la décision] | Signataire compétent ; motivation et contradictoire à apprécier ; voies et délais de recours |
+| 6 | Notification à l'agent | DRH | [avant la paie concernée] | Montant, période, mode de calcul, recours |
+| 7 | Saisie de la retenue | Service paie | [clôture des éléments variables] | Calcul horaire, jamais un trentième forfaitaire |
+
+### Ce qui est notifié à l'agent
+- La demande de justification (étape 4), avec le délai de réponse.
+- La décision de retenue (étapes 5 et 6) : faits constatés, heures retenues,
+  mode de calcul, montant, mois de paie, voies et délais de recours.
+
+### Points à vérifier juridiquement avant toute retenue
+- [ ] La réalité de l'absence est établie par une pièce : la charge de la
+      preuve pèse sur l'administration.
+- [ ] Aucun congé, aucune ASA ni aucun arrêt de travail ne couvre la période.
+- [ ] La retenue est proportionnelle à la durée de l'absence, sans trentième
+      indivisible.
+- [ ] Le signataire est compétent ou délégataire.
+- [ ] L'application de la motivation et du contradictoire préalable (CRPA
+      L211-2 et L121-1) a été appréciée : point non tranché par les sources
+      de la branche.
+- [ ] La version des textes est celle applicable à la date de l'absence
+      (décret 87-602 modifié en 2026).
+
+### Pièges fréquents
+- Recopier la note ou la procédure d'une autre collectivité sans vérifier la
+  version des textes qu'elle cite.
+- Traiter un arrêt de travail transmis en retard comme une absence
+  injustifiée.
+- Confondre retenue pour service non fait, abandon de poste (mise en demeure
+  préalable, `references/carriere-paie/temps-fin-fonctions.md` §5.10) et
+  procédure disciplinaire : trois voies distinctes.
+- Demander ou consigner un motif médical.
+
+### Livrables associés
+- [Décision de retenue : `decision-modele.md`] · [Demande de justification :
+  `courrier-modele.md`] · [Note aux encadrants ou aux agents :
+  `courrier-modele.md`].
+
+### Check-list de clôture
+- [ ] Variables déterminantes levées.
+- [ ] Constat daté et justificatifs au dossier.
+- [ ] Décision produite par une autorité compétente, avec voies et délais de
+      recours.
+- [ ] Notification effectuée avant la paie concernée.
+- [ ] Retenue saisie et contrôlée.
+
+================================================================================
 ### SOURCE : GABARIT — préparation de rendez-vous
 ================================================================================
 
@@ -1770,8 +1869,8 @@ sont pas levées.
 ## 5. Règles métier — modules à charger selon le dossier
 
 - Statut, carrière, instances et discipline : `references/carriere-paie/statut-discipline.md`.
-- Traitement, régime indemnitaire, cotisations et affiliation retraite : `references/carriere-paie/remuneration-paie.md`.
-- Temps de travail, retraite progressive, départ à la retraite, rupture conventionnelle, chômage, insuffisance professionnelle, abandon de poste, emplois fonctionnels et grève : `references/carriere-paie/temps-fin-fonctions.md`.
+- Traitement, régime indemnitaire, heures supplémentaires, cotisations, affiliation retraite, indus, sécurisation de la paie et erreur de paie collective : `references/carriere-paie/remuneration-paie.md`.
+- Temps de travail, retraite progressive, départ à la retraite, rupture conventionnelle, chômage, insuffisance professionnelle, abandon de poste, emplois fonctionnels, grève, absence constatée et service non fait : `references/carriere-paie/temps-fin-fonctions.md`.
 - Détachement, intégration directe, classement à équivalence de grade, fin de détachement, mutation et mise à disposition : `references/carriere-paie/mobilite.md`.
 
 Lire plusieurs modules si le dossier les croise. Le fichier présent conserve les calculs, déclencheurs de vérification, pièges, livrables et contrôles communs.
@@ -1826,9 +1925,11 @@ Appliquer le noyau de vérification (matrice §2.2 du SKILL.md) dès que :
 10. Basculer à tort un agent à **temps partiel** vers l'IRCANTEC (il reste
    CNRACL).
 11. Confondre **détachement** et **mise à disposition** (→ `references/carriere-paie/mobilite.md`).
-12. Appliquer la règle du **trentième indivisible** (propre à l'**État**) à
-     une retenue pour grève dans la **FPT** — la retenue FPT est
-     **proportionnelle à la durée réelle** de l'absence de service fait.
+12. Appliquer la règle du **trentième indivisible** (CGFP L711-3 : agents
+     de l'**État** grévistes) à une retenue dans la **FPT** — la retenue
+     FPT est **proportionnelle à la durée réelle** de l'absence de service
+     fait ; hors grève, lire `references/carriere-paie/temps-fin-fonctions.md`
+     (absence constatée) avant de retenir.
 13. **Décharger un emploi fonctionnel dans les 6 mois** suivant le plus
      tardif de la nomination de l'agent dans l'emploi ou de la désignation de
      l'autorité territoriale (protection d'ordre public, cause d'illégalité
@@ -1914,6 +2015,8 @@ une condition ou une autorité non vérifiée ne répare pas son affirmation.
    CNFPT/CDG, effet différé tous vérifiés avant toute décharge ?
 8. Fin de fonctions : impact budgétaire du chômage (auto-assurance) évalué et
    signalé au décideur ?
+9. Absence constatée : preuve de l'absence réunie, arrêt de travail tardif
+   écarté, calcul proportionnel montré, signataire compétent ?
 
 ================================================================================
 ### SOURCE : MODULE — Carrière, statut et discipline
@@ -2142,8 +2245,51 @@ citation en acte). Conditions d'attribution :
 part proportionnelle entre parents, à vérifier) ; **indemnité de résidence**
 (selon zone) ; **GIPA** (garantie individuelle du pouvoir d'achat, dispositif
 reconduit par décret — vérifier l'application de l'année) ; **IHTS** (heures
-supplémentaires, agents éligibles, décret 2002-60 — conditions et plafond à
-vérifier).
+supplémentaires : ci-dessous).
+
+**Heures supplémentaires (IHTS)** — versions en vigueur consultées sur
+Légifrance le 07/12/2026.
+- **Source FPT** : l'assemblée délibérante fixe la liste des emplois ouvrant
+  droit aux IHTS, versées dans les conditions prévues pour le corps de
+  référence ; pour la détermination du montant, seuls les emplois inscrits
+  au budget et effectivement pourvus sont pris en compte (décret 91-875,
+  art. 2, LEGIARTI000054242308, depuis le 01/07/2026). Le renvoi est écrit,
+  mais il vise « les conditions prévues pour leur corps de référence » sans
+  nommer de décret ; le décret n° 2002-60 régit les IHTS des personnels
+  civils de l'État (art. 1). Appliquer ses règles aux agents territoriaux est
+  donc une **lecture du renvoi** (déduction solide, à présenter comme telle) ;
+  les adaptations (délibération au lieu de l'arrêté ministériel, CST au lieu
+  du comité de l'État) ne sont écrites dans aucun texte lu.
+- **Bénéficiaires** : fonctionnaires de catégories C et B dont les missions
+  impliquent des heures supplémentaires ; contractuels de même niveau sous
+  conditions ; versement subordonné à un **contrôle automatisé**, un décompte
+  déclaratif contrôlable étant admis hors des locaux ou sur des sites de moins
+  de dix agents éligibles (art. 2).
+- **Définition** : heures effectuées à la demande du chef de service au-delà
+  des bornes du cycle de travail ; de 22 h à 7 h, heures de nuit (art. 4).
+- **Repos ou paiement** : compensation possible en repos compensateur ; une
+  même heure ne peut être à la fois récupérée et indemnisée (art. 3).
+- **Contingent** : 25 heures par mois ; dépassement possible pour
+  circonstances exceptionnelles et pour une période limitée, sur décision du
+  chef de service, avec information
+  immédiate des représentants du personnel au comité social ; dérogations par
+  arrêté pour certaines fonctions (art. 6). Le texte vise le comité de l'État :
+  sa transposition au CST passe par le renvoi de 91-875 et n'est pas écrite
+  dans les textes lus.
+- **Calcul** (à défaut de repos) : taux horaire = (traitement brut annuel +
+  indemnité de résidence) / 1 820, multiplié par 1,25 pour les quatorze
+  premières heures et 1,27 au-delà (art. 7) ; majoration de 100 % la nuit et
+  des deux tiers le dimanche ou un jour férié, non cumulables (art. 8). Le
+  montant en euros dépend du traitement, donc de la valeur du point
+  (volatile).
+- **Astreinte** : une période d'astreinte ne peut être rémunérée en heures
+  supplémentaires ; les interventions pendant l'astreinte non compensées
+  peuvent l'être (art. 9).
+Sources : décret n° 2002-60 du 14/01/2002 (LEGITEXT000005632103, version du
+01/01/2023), art. 2 (LEGIARTI000006207435), 3 (LEGIARTI000006207436), 4
+(LEGIARTI000006207437), 6 (LEGIARTI000042562006, depuis le 01/01/2023), 7
+(LEGIARTI000018196586), 8 (LEGIARTI000006207442), 9 (LEGIARTI000006207443).
+Chiffrer une économie sur les heures supplémentaires : `references/si-rh-masse-salariale.md` §6.1.
 
 ### 5.7 Rémunération — régime indemnitaire (point de vigilance majeur)
 
@@ -2283,7 +2429,100 @@ requête `02-request.json` et réponse originale `02-response.json`, conservées
 dans l'archive locale du chantier du 17/10/2026, hors dépôt.
 Le régime transitoire de l'article 37-1 est à conserver :
 application à l'action dont le délai commence ou dont une cause interruptive
-intervient à compter du 01/01/2022.
+intervient à compter du 01/01/2022 (non relu le 07/12/2026).
+Art. 37-1 et L274 relus le 07/12/2026 : versions inchangées, en vigueur depuis
+le 01/01/2022.
+
+**Titre de recettes local** — CGCT L1617-5 (LEGIARTI000042914550, version en
+vigueur depuis le 01/01/2022, consultée sur Légifrance le 07/12/2026) : le
+titre a force exécutoire en l'absence de contestation ; l'action devant le
+juge sur le bien-fondé se prescrit par **deux mois** à compter de la
+réception du titre (ou, à défaut, du premier acte qui en procède ou de la
+notification d'un acte de poursuite), et l'introduction de l'instance
+suspend la force exécutoire ; une ampliation est adressée au redevable, et
+le titre (ou l'extrait du titre collectif) mentionne les nom, prénoms et
+qualité de l'émetteur et les voies et délais de recours ; le comptable met
+en demeure avant le premier acte d'exécution forcée donnant lieu à frais.
+L1617-5 fixe aussi une prescription de **quatre ans à compter de la prise en
+charge du titre** pour l'action du comptable, alors que L274 LPF (auquel
+renvoie l'art. 37-1) part de l'envoi du titre exécutoire et réserve les
+« dispositions contraires » : mêmes durées, points de départ différents.
+**Ne pas trancher leur articulation** sans décision lue ;
+signaler les deux. Émission et recouvrement du titre : renvoyer à `dirfi-fpt`
+(exécution de la recette).
+
+**Retenue sur la paie et quotité saisissable** : le code du travail limite la
+saisie et la cession des rémunérations à des proportions et seuils fixés par
+décret (L3252-2, LEGIARTI000006902878) ; le barème par tranches est à R3252-2
+(LEGIARTI000053193584, version du 01/01/2026, seuils révisés : **volatils**).
+Aucun texte lu ne dit que ce barème s'applique au précompte d'un indu sur le
+traitement d'un fonctionnaire territorial : **ne pas fixer de quotité de
+retenue** sans cette vérification.
+
+**Jurisprudence d'espèce** — CAA Versailles, 27/06/2019, n° 16VE03592
+(CETATEXT000038703438, **inédite**, agent d'un établissement public de l'État,
+lue le 07/12/2026) : les courriers du service paie annonçant un trop-perçu et
+sa régularisation sur la paie sont des **décisions faisant grief** ; annulés
+faute de délégation de l'ordonnateur à leur signataire ; titres annulés faute
+des nom, prénom et qualité de l'émetteur ; l'annulation pour vice de forme
+n'éteint pas la créance, qui peut être régularisée. Portée limitée (FPE,
+décision inédite antérieure au CGFP) : en retenir les contrôles, pas une règle.
+
+**Contradictoire préalable** : CRPA L211-2 (LEGIARTI000031367505) liste les
+décisions défavorables à motiver, dont celles qui retirent ou abrogent une
+décision créatrice de droits ou opposent une prescription ; L121-1
+(LEGIARTI000031367424) soumet ces décisions à une procédure contradictoire
+préalable (versions en vigueur depuis le 01/01/2016, consultées le
+07/12/2026). Leur application à la récupération d'un indu dépend de la
+qualification de la décision : **non tranché** par les sources lues. Aucun
+texte lu n'impose spécialement une lettre avant le titre pour un indu de
+rémunération.
+
+### Sécurisation de la paie — méthode d'organisation
+
+Organisation interne recommandée, **pas obligation réglementaire**. À adapter
+au logiciel et au circuit local (marquer « local à compléter » ce qui en
+dépend).
+- **Calendrier de paie daté à rebours du mandatement** : partir de la date de
+  mandatement convenue avec les finances et le comptable, puis fixer pour
+  chaque mois la date du contrôle final, du calcul, de la **clôture de saisie
+  des éléments variables** (heures supplémentaires, astreintes, absences,
+  retenues) et de leur transmission par les services. Le publier pour l'année.
+  Un élément reçu après la clôture passe le mois suivant, en rappel.
+- **Circuit des consignes** (blocage, suspension, retenue, levée de blocage) :
+  consigne écrite, adressée à une boîte de service ou au gestionnaire et à son
+  suppléant, avec **accusé de lecture** ; toute levée de blocage validée par
+  l'encadrement de la paie.
+- **Contrôle de cohérence avant mandatement** : rapprocher le bordereau de
+  cotisations, le journal de paie et la DSN du mois ; analyser les variations
+  d'un mois sur l'autre et exiger un justificatif pour chacune. Obligations
+  DSN (mensualité, régularisation, pénalité) : `references/si-rh-masse-salariale.md` §5.2.
+- **Séparation des fonctions** : la personne qui saisit n'est pas celle qui
+  contrôle ; tracer les contrôles réalisés.
+
+### Erreur de paie collective — conduite du dossier
+
+Étapes de méthode ; le fond juridique est ci-dessus (« Indus de rémunération »).
+1. **Établir les faits et le périmètre** : agents, mois, rubriques, montant
+   par agent, cause ; rattacher chaque fait à une pièce.
+2. **Chiffrer en disant brut ou net**, et garder la même base dans la note,
+   les courriers et les titres. La base à répéter (brut, net, traitement des
+   cotisations) est **à vérifier** avec le comptable : aucun texte lu ne la
+   fixe. Contrôler le délai de répétition de l'art. 37-1 versement par
+   versement.
+3. **Informer la hiérarchie** : variante « Note de situation » de
+   `assets/note-modele.md` (chronologie, établi / à confirmer, circuit en
+   cause sans qualification disciplinaire, régularisation, mesures).
+4. **Informer chaque agent par écrit avant toute retenue ou tout titre**
+   (méthode recommandée ; voir ci-dessus le contradictoire, non tranché) :
+   montant, période, cause, base brut ou net, modalités proposées, contact.
+   La décision de retenue est signée par une autorité compétente ou
+   délégataire et mentionne les voies et délais de recours.
+5. **Proposer un échéancier**. Délais de paiement et remise gracieuse : non
+   vérifiés ici ; circuit ordonnateur et comptable à voir dans `dirfi-fpt`.
+6. **Tracer** chaque courrier, accord et titre (mentions de L1617-5).
+7. **Corriger la cause** : consigne, contrôle, formulaire ou paramétrage ;
+   pilote et échéance (« Sécurisation de la paie »).
 
 ================================================================================
 ### SOURCE : MODULE — Temps de travail et fin de fonctions
@@ -2299,7 +2538,17 @@ intervient à compter du 01/01/2022.
 
 **Temps de travail**
 - **Durée annuelle de référence** : **1 607 heures** (base légale, hors
-  sujétions particulières et jours de fractionnement).
+  sujétions particulières et jours de fractionnement ; non relu le
+  07/12/2026). La durée légale des fonctionnaires territoriaux à temps
+  complet est de **35 heures par semaine**, et la durée hebdomadaire des
+  emplois à temps non complet est fixée par l'organe délibérant (décret
+  n° 2001-623, art. 11, LEGIARTI000054089776, rédaction du décret n° 2026-366
+  du 7 mai 2026 en vigueur depuis le 01/08/2026, consultée sur Légifrance le
+  07/12/2026). Les 35 heures figuraient déjà dans la version de 2001
+  (LEGIARTI000006379399) : la rédaction de 2026 remplace seulement le renvoi à
+  l'art. 108 de la loi 84-53 par CGFP L613-2. Le décret 2001-623 renvoie, sous
+  réserve de ses propres dispositions, aux règles du décret n° 2000-815
+  (art. 1, LEGIARTI000006379388).
 - **Suppression des régimes dérogatoires antérieurs** : la loi n° 2019-828 du
   6 août 2019 (art. 47) a mis fin aux régimes de temps de travail plus
   favorables antérieurs à la loi du 3 janvier 2001, en imposant leur mise en
@@ -2314,10 +2563,13 @@ intervient à compter du 01/01/2022.
   (travail de nuit, travail le dimanche, travail en horaires décalés, travail
   pénible ou dangereux). Cette réduction doit être **justifiée** et fixée par
   **délibération** — ce n'est pas une faculté générale, elle suppose une
-  sujétion réelle et documentée.
+  sujétion réelle et documentée. L'organe délibérant la décide après avis du
+  CST (décret 2001-623, art. 2, LEGIARTI000043498477, depuis le 01/01/2023,
+  qui vise aussi les équipes et la modulation importante du cycle).
 - **Cycles de travail et annualisation** : l'organisation du temps de travail
   (cycles, annualisation) est fixée par **délibération**, prise **après avis
-  du CST**. Vérifier systématiquement l'existence et le contenu de cette
+  du CST** (décret 2001-623, art. 4, LEGIARTI000043498472, depuis le
+  01/01/2023, consulté le 07/12/2026). Vérifier systématiquement l'existence et le contenu de cette
   délibération avant de répondre sur un cycle donné : c'est un paramètre
   **local**, pas national.
 - **Garanties minimales** : tout cycle de travail doit respecter les
@@ -2337,11 +2589,28 @@ intervient à compter du 01/01/2022.
   **après avis du CST**, distinct selon la **filière** (les barèmes
   d'indemnisation ou de compensation en repos diffèrent, notamment entre
   filière technique et autres filières). Points de vigilance :
-  - distinguer **astreinte** (obligation de se tenir disponible au domicile ou
-    à proximité, sans être sur le lieu de travail), **permanence** (présence
-    sur place, hors temps de travail normal), et **intervention** (temps de
-    travail effectif dès le déclenchement, décompté et rémunéré/compensé comme
-    tel) — ne pas les confondre, leur régime indemnitaire diffère ;
+  - distinguer **astreinte** (obligation de demeurer à son domicile ou à
+    proximité pour pouvoir intervenir), **permanence** (présence sur le lieu
+    de travail ou un lieu désigné un samedi, un dimanche ou un jour férié), et
+    **intervention** (sa durée, trajet compris, est du temps de travail
+    effectif) — ne pas les confondre, leur régime indemnitaire diffère
+    (décret 2005-542, art. 2) ;
+  - **sources** : l'organe délibérant détermine, après avis du CST, les cas de
+    recours aux astreintes, leur organisation et la liste des emplois
+    concernés (décret 2001-623, art. 5), et de même les permanences (art. 9) ;
+    astreinte et permanence ouvrent droit à une indemnité non soumise à
+    retenue pour pension ou, à défaut, à un repos compensateur (décret
+    2005-542, art. 1) ; barèmes selon les décrets du 7 février 2002 (droit
+    commun) ou, pour la filière technique, du 15 avril 2003 et du 18 juin
+    2003 (non lus) ; **exclusion** des agents logés par nécessité absolue de
+    service et des bénéficiaires de certaines NBI de responsabilité
+    supérieure (art. 3). Une période d'astreinte ne se paie pas en heures
+    supplémentaires (`references/carriere-paie/remuneration-paie.md` §5.6).
+    Versions consultées sur Légifrance le 07/12/2026 : décret 2001-623,
+    art. 5 (LEGIARTI000043498470) et 9 (LEGIARTI000043498465), depuis le
+    01/01/2023 ; décret n° 2005-542 du 19/05/2005, art. 1
+    (LEGIARTI000006241431) et 2 (LEGIARTI000006241432), depuis le
+    27/05/2005, art. 3 (LEGIARTI000051728018), depuis le 14/06/2025 ;
   - **barèmes volatils** : montants et taux d'indemnisation des astreintes et
     permanences évoluent par arrêté et selon la filière — **jamais de mémoire**,
     vérifier l'arrêté en vigueur et la délibération locale avant tout calcul.
@@ -2409,7 +2678,36 @@ intervient à compter du 01/01/2022.
   qui assume seul la charge, sous réserve des nécessités de service
   (art. 13). Avant le 1er janvier 2027, le régime antérieur (délibération
   locale, textes en vigueur) reste à vérifier ; ne pas appliquer le décret
-  par anticipation.
+  par anticipation. **Contenu du décret non relu le 07/12/2026** (texte
+  inaccessible par outil) : seules sa publication au JO du 09/07/2026 et sa
+  version consolidée future datée du 01/01/2027 sont confirmées. Règle
+  « publié, en vigueur, applicable » : `references/socle-sources-verification.md`,
+  §3, « Toujours dater ».
+  **Socle législatif** (CGFP, versions consultées sur Légifrance le
+  07/12/2026) :
+  - L622-1 (LEGIARTI000051829288, depuis le 02/07/2025) : ASA liées à la
+    parentalité, notamment celles de l'art. L1225-16 du code du travail, et à
+    l'occasion de certains événements familiaux ; sans effet sur les droits à
+    congés annuels. L'article ne renvoie pas expressément au décret 2026-604.
+  - L622-2 (LEGIARTI000047864709, depuis le 21/07/2023) : ASA **de droit** de
+    douze jours ouvrables pour le décès d'un enfant, portée à quatorze jours
+    si l'enfant a moins de vingt-cinq ans, quel que soit son âge s'il était
+    lui-même parent, ou pour une personne de moins de vingt-cinq ans à charge
+    effective et permanente ; ASA complémentaire de huit jours, fractionnable,
+    dans un délai d'un an à compter du décès, « dans les conditions prévues
+    au deuxième alinéa » (renvoi au cas des quatorze jours, à vérifier sur la
+    mise en forme officielle de l'article : pas de droit général).
+  - L622-3 (LEGIARTI000044424972) : agent membre d'une association agréée de
+    sécurité civile mobilisé ; l'autorité ne peut s'y opposer que pour
+    nécessités de service ; aucune sanction pour ces absences.
+  - L622-4 (LEGIARTI000044424970) : administrateurs de mutuelles, renvoi au
+    code de la mutualité.
+  - L622-5 (LEGIARTI000044424968) : ASA non imputées sur les congés annuels
+    pour les agents territoriaux membres du Conseil commun de la fonction
+    publique et des organismes statutaires, ou des commissions d'agrément en
+    matière d'adoption.
+  L622-3 à L622-5 sont en vigueur depuis le 01/03/2022 ; L622-6 et L622-7
+  sont propres à la fonction publique hospitalière.
 
 **Fin de fonctions** : retraite (CNRACL/IRCANTEC ; âge et conditions selon la
 réforme des retraites en vigueur, à vérifier) ; **retraite progressive**
@@ -2640,13 +2938,20 @@ source applicable.
   cette obligation peut être sanctionné disciplinairement (régime distinct de
   la retenue sur traitement ci-dessous).
 - **Retenue sur traitement pour absence de service fait — piège majeur** :
-  ⚠️ à la différence de la **fonction publique de l'État**, où s'applique la
-  règle du **trentième indivisible** (toute absence, même de quelques heures,
-  entraîne la retenue d'un trentième du traitement mensuel), **cette règle ne
-  s'applique pas à la fonction publique territoriale**. Dans la FPT, la
-  retenue pour absence de service fait (dont la grève) est **proportionnelle
-  à la durée réelle de l'absence** (retenue horaire, calculée sur la base de la
-  durée effective de non-exécution du service).
+  ⚠️ la retenue de la **fraction indivisible** de la rémunération (le
+  « trentième ») pour toute absence pendant une fraction de journée est
+  prévue par CGFP L711-3, dont les dispositions sont « applicables aux seuls
+  agents publics de l'Etat déclarés grévistes » (LEGIARTI000044424829,
+  version en vigueur depuis le 01/03/2022, consultée sur Légifrance le
+  07/12/2026). **Elle ne s'applique pas à la fonction publique
+  territoriale**, et ne pas la présenter comme la règle de toute absence
+  dans la FPE : les sources lues ne le confirment pas hors grève. Dans la
+  FPT, la retenue pour absence de service fait (dont la grève) est
+  **proportionnelle à la durée réelle de l'absence**, rapportée aux
+  obligations de service de la période : règle jurisprudentielle posée pour
+  la grève par CE Section, 17/07/2009, n° 303588 (ci-dessus) ; pour
+  l'absence hors grève, sources et portée dans « Absence constatée et
+  service non fait (hors grève) » ci-dessous.
 - **Conséquences paie** : le service paie doit calculer la retenue au
   **prorata exact des heures non travaillées**, et non par journée entière ou
   trentième forfaitaire. Piège de gestion fréquent : réutiliser par réflexe la
@@ -2705,6 +3010,85 @@ source applicable.
   gestionnaire RH doit **évaluer le risque et le coût chômage** en
   auto-assurance et le signaler au décideur — c'est un paramètre budgétaire,
   pas seulement statutaire.
+
+### Absence constatée et service non fait (hors grève)
+
+**Fondement** (CGFP, versions en vigueur depuis le 01/03/2022, consultées sur
+Légifrance le 07/12/2026) : la rémunération des agents publics est exigible
+**après service fait** (L711-1, LEGIARTI000044424835). Il n'y a pas service
+fait quand l'agent s'abstient d'effectuer tout ou partie de ses heures de
+service, ou quand, présent, il n'exécute pas tout ou partie de ses
+obligations de service (L711-2, LEGIARTI000044424833). Le trentième
+indivisible de L711-3 ne vise que les agents de l'État grévistes (§5.12).
+
+**Calcul proportionnel et preuve** — Principe : CE Section, 17/07/2009,
+n° 303588 (CETATEXT000020871105, **publié au Lebon**, sapeurs-pompiers
+professionnels d'un SDIS, lu le 07/12/2026) : l'absence de service fait d'un
+fonctionnaire territorial, « due en particulier à sa participation à une
+grève », donne lieu à retenue ; faute de disposition législative applicable,
+son montant est proportionné à la durée de la grève rapportée aux
+obligations de service de la période. Application hors grève : CAA Paris,
+29/05/2019, n° 17PA20981 (CETATEXT000038534643, **décision inédite de cour
+administrative d'appel**, lue le 07/12/2026), qui reprend ce considérant
+pour la durée de l'absence : pour un agent communal à qui était reprochée
+une absence d'une matinée, qu'il contestait, la retenue d'un trentième est
+annulée, le trentième ne s'appliquant pas aux agents territoriaux.
+**L'administration doit établir la réalité de l'absence** : le constat
+produit a été jugé insuffisamment probant, de sorte qu'aucune retenue
+n'était due, et la sanction disciplinaire prononcée pour la même absence a
+été annulée faute de preuve des faits. Niveau : principe établi par une
+décision de Section pour la grève ; son extension à toute absence hors
+grève repose sur la formule générale de cette décision et sur une seule
+décision inédite (déduction solide, non confirmée par le Conseil d'État hors
+grève). Les deux décisions sont antérieures au CGFP : L711-3 ayant réservé le
+trentième aux agents de l'État grévistes, aucun texte lu ne remet en cause ce
+raisonnement. Ne pas écrire que la retenue « n'est pas une
+sanction » comme règle sourcée : elle découle de L711-1 et L711-2 ; une
+poursuite disciplinaire suit sa propre procédure.
+
+**Arrêt de travail transmis en retard : pas une absence injustifiée**
+(déduction : l'art. 15 attache au retard sa propre conséquence, la
+réduction de rémunération ci-dessous, sans le traiter en absence de service
+fait). Le fonctionnaire en congé de maladie transmet l'avis d'arrêt dans les
+**quarante-huit heures** ; un premier envoi tardif donne lieu à un courrier
+d'information ; un nouvel envoi tardif dans les **vingt-quatre mois** réduit
+de moitié la rémunération de la période entre l'établissement et l'envoi,
+sauf hospitalisation ou justification sous huit jours (décret 87-602,
+art. 15, LEGIARTI000054641709, version depuis le 01/08/2026 issue du décret
+n° 2026-705, consultée le 07/12/2026). Ces règles des quarante-huit heures
+et de l'envoi tardif figuraient déjà, dans les mêmes termes, dans la version
+du 14/03/2022 (LEGIARTI000045350622) ; la rédaction de 2026 ajoute notamment
+que la rémunération n'est maintenue en cas de prolongation que si celle-ci
+respecte CSS L162-4-4. L'absence injustifiée au contrôle administratif à
+domicile ou le refus du contrôle interrompt la rémunération jusqu'à la fin de
+l'arrêt (art. 26-1, LEGIARTI000054641691, créé par le décret 2026-705).
+Détail, contre-visite et règle transitoire du décret 2026-705 (congés
+débutant ou prolongés à compter du 01/09/2026) : `references/qvt-sante.md`
+§5.3. Avant de
+reprendre une note d'une autre collectivité, vérifier qu'elle cite la
+version applicable de l'art. 15. Contractuels : régime non lu ici (décret
+n° 88-145).
+
+**Procédure managériale (méthode recommandée)** — aucun texte lu n'impose de
+circuit interne, de formulaire, de délai de remontée ni d'entretien
+préalable : c'est de l'organisation. Gabarit :
+`assets/procedure-absence-constatee.md`.
+1. **Constat daté par l'encadrant** : date, heures de service prévues et
+   non faites, faits observés, témoins ou relevés ; jamais de motif médical
+   recueilli.
+2. **Information de la DRH** par le circuit prévu localement, avec le
+   constat.
+3. **Demande de justification à l'agent**, par écrit, avec un délai de
+   réponse.
+4. **Décision de retenue** par l'autorité compétente ou son délégataire,
+   calculée au prorata des heures non faites. Motivation et contradictoire
+   préalable (CRPA L211-2 et L121-1) : leur application dépend de la
+   qualification de la décision, **non tranchée** par les sources lues ;
+   prévoir voies et délais de recours.
+5. **Suites distinctes** : retenue, abandon de poste (§5.10 : mise en demeure
+   préalable, que la retenue n'exige pas) et discipline
+   (`references/carriere-paie/statut-discipline.md` §5.5) sont trois voies
+   distinctes ; la retenue n'empêche pas les deux autres.
 
 ### Suppression d'emploi — prise en charge et missions
 
@@ -4435,7 +4819,9 @@ emplois et des compétences.
 
 Masse salariale (chapitre 012), facteurs d'évolution (GVT, effet report, effet
 de noria), DSN, tableaux de bord RH, RSU et base de données sociales, GPEEC,
-tableau des effectifs, contrôle financier.
+tableau des effectifs, contrôle financier. Chiffrage d'un levier d'économie
+(non-remplacement d'un départ, vacance de poste, heures supplémentaires,
+astreintes, gel ou suppression d'emploi) et réalisme d'un plan d'économies.
 
 ## 3. Arbre de traitement
 
@@ -4449,6 +4835,14 @@ tableau des effectifs, contrôle financier.
   impacte la masse et les cotisations.
 - **Outil SI RH** en place (paie, carrière, gestion des temps) : conditionne la
   qualité des données et la production DSN.
+- **Base de référence d'un chiffrage** : budget primitif, compte administratif
+  ou réalisé à date ; coût brut ou chargé ; année civile d'effet ou année
+  pleine. Une seule base pour tous les leviers d'une même note.
+- **Calendrier des instances et du conseil** : dates des prochains CST et des
+  séances de l'assemblée ; il borne la date d'effet de tout levier qui suppose
+  un avis ou une délibération (§5.5, §6.2).
+- **Statut de chaque mesure** : acquise, décision de la collectivité à prendre,
+  ou potentielle.
 
 ## 5. Règles métier
 
@@ -4469,6 +4863,28 @@ tableau des effectifs, contrôle financier.
 ### 5.2 Déclarations et données
 - **DSN** (déclaration sociale nominative) : déclaration **mensuelle**
   dématérialisée, vecteur unique des données sociales vers les organismes.
+  CSS L133-5-3 vise « tout employeur de personnel salarié ou assimilé » ;
+  aucun des articles lus ci-dessous ne nomme les employeurs publics ni les
+  fonctionnaires : leur application à une collectivité, notamment pour ses
+  fonctionnaires et pour la pénalité, est **à vérifier** (texte ou doctrine
+  propre aux employeurs publics), pas acquise. Contenu de l'obligation :
+  rémunérations, cotisations, durée de travail, événements, avec obligation
+  de **régulariser** les données inexactes ou incomplètes des mois précédents.
+  R133-14 impose l'envoi chaque mois, même sans rémunération versée, aux dates
+  de R243-6 ; R243-6 fixe deux échéances (le 5 ou le 15 du mois suivant selon
+  l'effectif et le mois de paie). **Ne pas écrire l'échéance d'une
+  collectivité (5 ou 15)** sans vérifier le régime qui lui est applicable : les
+  textes lus ne règlent ni l'assimilation des fonctionnaires territoriaux aux
+  salariés pour ce calcul, ni la notion d'effectif appliquée à une collectivité.
+  L133-5-4 prévoit une **pénalité** pour DSN tardive, omise, inexacte ou non
+  corrigée, plafonnée à 1,5 % du plafond mensuel de la sécurité sociale par
+  personne concernée ; barème de R243-12 à R243-14 **non lu**. Contrôle de la
+  DSN avant mandatement : méthode dans
+  `references/carriere-paie/remuneration-paie.md` (« Sécurisation de la paie »).
+  Sources (versions en vigueur consultées sur Légifrance le 07/12/2026) : CSS
+  L133-5-3 (LEGIARTI000051287164, depuis le 28/02/2025), R133-14
+  (LEGIARTI000054167679, depuis le 01/07/2026), R243-6 (LEGIARTI000034668597,
+  depuis le 01/01/2018), L133-5-4 (LEGIARTI000041395197, depuis le 01/01/2020).
 - **RSU** (rapport social unique) : **annuel**, alimente la **base de données
   sociales** ; source des indicateurs RH (voir branche CST).
 
@@ -4485,6 +4901,60 @@ tableau des effectifs, contrôle financier.
   légalité** et au **contrôle financier** ; la **chambre régionale des comptes**
   (CRC) peut examiner la gestion, dont la masse salariale.
 
+### 5.5 Contraintes juridiques qui bornent un levier
+
+Sources de ce paragraphe : versions en vigueur consultées sur Légifrance le
+07/12/2026.
+
+- **Création et suppression d'emploi.** Les emplois sont créés par l'organe
+  délibérant, et aucune création n'est possible si les crédits du chapitre ne
+  le permettent pas (CGFP L313-1, LEGIARTI000044427026, depuis le 01/03/2022).
+  Dès qu'un emploi est susceptible d'être supprimé, l'autorité territoriale
+  recherche le reclassement du fonctionnaire (L542-1, LEGIARTI000044425364).
+  La suppression n'intervient qu'**après avis du CST sur rapport** de la
+  collectivité ; le procès-verbal est transmis aux représentants du CST et au
+  président du centre de gestion du ressort, ou au CNFPT pour certains cadres A
+  (L542-2, LEGIARTI000044425362). Une modification de la durée d'un emploi à
+  temps non complet n'est pas une suppression si elle n'excède pas 10 % et ne
+  fait pas perdre l'affiliation CNRACL (L542-3, LEGIARTI000044425360).
+- **Suppression d'un emploi occupé : la charge ne disparaît pas tout de
+  suite.** Faute d'emploi de son grade, le fonctionnaire est maintenu en
+  **surnombre pendant un an** (L542-4, LEGIARTI000044425358), puis pris en
+  charge par le CNFPT ou le centre de gestion (L542-6, LEGIARTI000044425352) ;
+  rémunération pendant la prise en charge : voir
+  `references/carriere-paie/temps-fin-fonctions.md` (« Suppression d'emploi —
+  prise en charge et missions »). Le coût de la prise en charge pour la
+  collectivité n'a pas été lu : **ne pas le chiffrer**, le signaler à vérifier.
+  Tous ces articles CGFP sont en vigueur depuis le 01/03/2022.
+- **Heures supplémentaires.** Elles sont effectuées **à la demande du chef de
+  service** au-delà des bornes du cycle de travail (décret 2002-60, art. 4) ;
+  la liste des emplois ouvrant droit aux IHTS est fixée par délibération
+  (décret 91-875, art. 2). Régime détaillé, contingent et calcul :
+  `references/carriere-paie/remuneration-paie.md` §5.6.
+- **Astreintes et permanences.** Cas de recours, organisation et emplois
+  concernés sont fixés par délibération après avis du CST ; certains agents
+  sont exclus de l'indemnisation. Régime : `references/carriere-paie/temps-fin-fonctions.md`
+  §5.9.
+- **Organisation du travail.** Le CST connaît notamment de l'organisation et
+  du fonctionnement des services, des orientations de la politique
+  indemnitaire et de l'organisation du travail (CGFP L253-5,
+  LEGIARTI000044427240, depuis le 01/01/2023) : vérifier sa consultation avant
+  de dater l'effet d'un levier qui touche ces sujets.
+- **Caractère exécutoire.** Les actes communaux sont exécutoires dès leur
+  publication ou notification et, pour ceux soumis à transmission, dès leur
+  transmission au préfet (CGCT L2131-1, LEGIARTI000044190563, depuis le
+  01/07/2022). Pour un département, une région ou un établissement public,
+  vérifier l'article équivalent.
+
+**Conséquence pour la date d'effet** (déduction des textes ci-dessus, pas
+principe autonome cité) : un levier qui suppose une délibération ne produit
+d'effet qu'après le vote et le caractère exécutoire de la délibération, et,
+lorsqu'un texte lu l'exige, après l'avis du CST (astreintes, permanences,
+cycles, suppression d'emploi). Pour la liste des emplois ouvrant droit aux
+IHTS (décret 91-875, art. 2), aucun texte lu n'impose cet avis : le vérifier
+au regard de L253-5 avant de l'ajouter au calendrier. Le principe général de non-rétroactivité des actes
+administratifs n'a pas été lu en session : ne pas le citer comme source.
+
 ## 6. Calculs
 
 Cœur de la branche. Pour toute projection de masse salariale ou simulation :
@@ -4497,12 +4967,64 @@ Cœur de la branche. Pour toute projection de masse salariale ou simulation :
 
 Ne jamais produire une projection ferme sur des paramètres de mémoire.
 
+### 6.1 Chiffrer un levier (méthode recommandée)
+
+Méthode de travail, pas règle de droit. Pour chaque levier, écrire cinq
+éléments : **base de calcul** (coût brut ou chargé, dit explicitement) ;
+**période** ; **date d'effet** ; **nature** de l'économie (réelle et durable,
+ou simple report) ; **effet en année d'effet et en année pleine**.
+
+Formule commune : économie de l'année N = coût mensuel × nombre de mois entre
+la date d'effet et le 31 décembre ; année pleine = coût mensuel × 12 ; effet
+report sur N+1 = année pleine − économie de N. Les taux de cotisation
+employeur sont **volatils** (§9) : les vérifier pour passer du brut au chargé.
+
+| Levier | Base de calcul | Date d'effet | Économie réelle ou report |
+|---|---|---|---|
+| **Non-remplacement d'un départ** | Coût chargé du poste libéré, après déduction de ce qui le compense (heures supplémentaires, renfort contractuel, redéploiement) | Date réelle de cessation de l'agent ; décision de ne pas remplacer | Réelle si le poste reste durablement non pourvu et la charge n'est pas reportée ailleurs. Un redéploiement interne déplace l'économie sur le poste d'origine : la compter une seule fois. Déduire les coûts de départ (indemnités, chômage en auto-assurance : `references/carriere-paie/temps-fin-fonctions.md` §5.13) |
+| **Vacance de poste** (délai de recrutement) | Mois de vacance × coût mensuel chargé, moins les coûts de compensation | Constatée mois par mois | **Report** : économie de trésorerie ponctuelle, non reconductible ; ne pas l'inscrire comme économie structurelle |
+| **Heures supplémentaires** | Volume payé sur douze mois glissants × taux réellement payé (majorations comprises), charges selon la base retenue | Date de la décision d'organisation (plannings, cycles, recrutement, repos compensateur) ; si les cycles changent, délibération après avis du CST | Réelle seulement si le besoin est réduit ou couvert autrement. La compensation en repos ne coûte pas de dépense mais retire du temps de travail : ce n'est pas une économie neutre |
+| **Astreintes** | Indemnités versées sur la période, hors agents exclus de l'indemnisation | Délibération modifiée, après avis du CST, exécutoire | Réelle si le besoin d'intervention disparaît ; sinon il se reporte (rappels, heures supplémentaires) : chiffrer cet effet-retour |
+| **Gel d'emploi** | Coût chargé de l'emploi non pourvu | Décision de gestion de ne pas pourvoir | **Report** tant que l'emploi existe et peut être pourvu |
+| **Suppression d'emploi vacant** | Coût chargé de l'emploi | Délibération après avis du CST, exécutoire | Réelle et durable |
+| **Suppression d'emploi occupé** | Coût chargé de l'agent | Délibération exécutoire, puis surnombre d'un an | Pas d'économie pendant le surnombre (déduction : l'agent est maintenu en surnombre par la collectivité, L542-4) ; coût de la prise en charge ensuite **non lu, à vérifier** |
+
+Effets à chiffrer à part, jamais à omettre : **perte de rémunération des
+agents** concernés (heures supplémentaires, astreintes : risque social et
+d'attractivité) ; **coût de remplacement** ou de compensation ; **transfert
+vers un autre chapitre** (prestation externalisée), qui n'est pas une
+économie pour la collectivité.
+
+### 6.2 Garde-fous contre les économies irréalistes (méthode recommandée)
+
+1. **Pas d'économie avant sa date d'effet juridique.** Pour un levier qui
+   suppose une délibération, compter à partir de la date où celle-ci est
+   exécutoire, après avis du CST lorsqu'il est requis (§5.5). Chaque mois de retard réduit
+   l'économie de l'année d'un douzième de l'année pleine.
+2. **Pas de double compte.** Un même poste n'apparaît qu'une fois (départ non
+   remplacé et suppression d'emploi ; heures supplémentaires et astreintes d'un
+   même service ; redéploiement). Vérifier aussi que deux mesures ne se
+   contredisent pas.
+3. **Trois statuts distincts** : *acquis* (déjà décidé ou constaté) ;
+   *décision de la collectivité* (à prendre, avec son calendrier) ; *potentiel*
+   (hypothèse). Inscrire au budget l'hypothèse basse ; présenter le reste comme
+   potentiel.
+4. **Heures supplémentaires et astreintes** : une économie suppose une
+   **décision d'organisation** identifiée (qui, quoi, à quelle date), pas une
+   ligne budgétaire réduite. Sans elle, le besoin se reportera en dépense.
+5. **Une seule base** (budget primitif ou réalisé) et une seule convention
+   (brut ou chargé) dans toute la note ; signaler chaque choix fait par défaut
+   comme « à valider ».
+
 ## 7. Déclencheurs de vérification
 
 - **Valeur du point** et **taux de cotisation** pour tout chiffrage.
-- **Règles DSN** et obligations déclaratives.
+- **Règles DSN** et obligations déclaratives, dont l'échéance applicable.
 - **Format et obligations du RSU**.
 - Tout **acte budgétaire** soumis au contrôle.
+- Tout levier qui suppose un **avis du CST** ou une **délibération** :
+  calendrier des séances et caractère exécutoire (§5.5).
+- **Suppression d'emploi** : CGFP L542-1 et suivants, version applicable.
 
 ## 8. Pièges & confusions fréquentes
 
@@ -4511,20 +5033,45 @@ Ne jamais produire une projection ferme sur des paramètres de mémoire.
 3. Mélanger **mesures générales** (point) et **mesures individuelles** (GVT).
 4. Recruter sans **emploi inscrit** au tableau des effectifs.
 5. Chiffrer une masse salariale avec une **valeur du point** de mémoire.
+6. Compter une économie **avant sa date d'effet** (CST et délibération non
+   encore passés).
+7. Compter deux fois le même poste ou la même heure entre deux leviers.
+8. Présenter une **vacance** ou un **gel** comme une économie structurelle.
+9. Compter la **suppression d'un emploi occupé** en année pleine dès N, en
+   oubliant le surnombre d'un an.
+10. Réduire les crédits d'heures supplémentaires ou d'astreintes **sans
+    décision d'organisation**, ou compter l'astreinte d'agents exclus de
+    l'indemnisation.
+11. Mélanger les bases (budget primitif et compte administratif, brut et
+    chargé, cumul pluriannuel et effet annuel).
+12. **L'exécutif attend un résultat immédiat.** Séparer ce qui est mobilisable
+    dans l'année (départs déjà connus non remplacés, vacances, décisions
+    d'organisation du chef de service sur les heures supplémentaires dans le
+    cadre délibéré existant) de ce qui ne l'est pas ou seulement en partie
+    (mesures supposant avis du CST et délibération, suppression d'emploi
+    occupé). Dire le nombre de mois réellement couverts.
 
 ## 9. Données volatiles à vérifier
 
 Valeur du point d'indice ; taux de cotisation (CNRACL, IRCANTEC, RAFP,
-chômage) ; barèmes et plafonds indemnitaires ; format et items du RSU et de la
-DSN de l'année.
+chômage) ; barèmes et plafonds indemnitaires ; montants d'astreinte et de
+permanence (arrêtés) ; format et items du RSU et de la DSN de l'année ;
+échéance DSN applicable.
 
 ## 10. Livrables (classés par niveau)
 
 1. **Décision** — délibération du tableau des effectifs, autorisation de
    recrutement.
-2. **Organisation** — procédure de production DSN, calendrier de paie.
+2. **Organisation** — procédure de production DSN, calendrier de paie
+   (méthode : `references/carriere-paie/remuneration-paie.md`, « Sécurisation
+   de la paie »).
 3. **Pilotage** — **note de prévision de masse salariale**, tableau de bord RH,
-   RSU, plan GPEEC.
+   RSU, plan GPEEC. **Note de chiffrage d'un levier ou d'un plan
+   d'économies** : variante « Note à l'autorité territoriale » de
+   `assets/note-modele.md`, avec le tableau d'hypothèses et son degré de
+   certitude (acquis / décision de la collectivité / potentiel) ; y ajouter
+   pour chaque mesure la base de calcul, la date d'effet et sa condition
+   juridique (avis, délibération).
 4. **Communication** — restitution d'indicateurs aux élus, synthèse du RSU.
 
 ## 11. Niveau de confiance (repères de la branche)
@@ -4537,8 +5084,15 @@ dans les actes, formulaires et calendriers. Une réserve après une obligation,
 une condition ou une autorité non vérifiée ne répare pas son affirmation.
 
 - **Repères documentaires à vérifier pour la réponse** : mécanique du chapitre 012, définition du GVT / noria / report,
-  principe DSN et RSU, tableau des effectifs.
-- **À vérifier** : toute valeur chiffrée ; format DSN et RSU de l'année.
+  principe DSN et RSU, tableau des effectifs ; articles lus le 07/12/2026 du
+  §5.2 et du §5.5 (création et suppression d'emploi, surnombre, compétences
+  du CST, caractère exécutoire, DSN).
+- **Méthode, non normative** : §6.1 et §6.2 (bases de calcul, statuts,
+  garde-fous) ; la date d'effet d'un levier est une déduction des textes
+  du §5.5.
+- **À vérifier** : toute valeur chiffrée ; format DSN et RSU de l'année ;
+  échéance DSN de la collectivité ; coût de la prise en charge d'un
+  fonctionnaire privé d'emploi.
 - **Débattu / mouvant** : évolutions des items du RSU et des obligations
   déclaratives.
 
@@ -4548,6 +5102,12 @@ une condition ou une autorité non vérifiée ne répare pas son affirmation.
 2. Mesures générales / catégorielles / individuelles distinguées ?
 3. Valeurs volatiles (point, cotisations) vérifiées ?
 4. Recrutement adossé à un emploi inscrit au tableau des effectifs ?
+5. Pour chaque levier : base, période, date d'effet, réel ou report, année
+   d'effet et année pleine écrits ?
+6. Date d'effet compatible avec le calendrier du CST et du conseil ?
+7. Aucun double compte ; hypothèse basse au budget, le reste en potentiel ?
+8. Économie sur heures supplémentaires ou astreintes adossée à une décision
+   d'organisation ?
 
 ================================================================================
 ### SOURCE : BRANCHE — Communication interne
@@ -5437,7 +5997,8 @@ une condition ou une autorité non vérifiée ne répare pas son affirmation.
 > la version applicable à la date du dossier, avant de fonder une règle. Une
 > référence absente d'ici et non lue par outil en session se réserve ou se
 > retire : un identifiant ne se reconstitue jamais de mémoire. Le registre ne
-> couvre que la mobilité.
+> couvre que la mobilité (sections 1 à 7) et, depuis le 2026-12-07, la paie,
+> le temps de travail, les absences et la masse salariale (section 8).
 >
 > **Veille du 2026-11-24** (version 1, limitée au module
 > `references/carriere-paie/mobilite.md`). Identifiants renvoyés en session
@@ -5451,8 +6012,11 @@ une condition ou une autorité non vérifiée ne répare pas son affirmation.
 > **Aucune valeur chiffrée ici** (indice, durée, délai) : elles sont dans les
 > modules, avec leur date de lecture.
 >
-> **Statuts** : `vérifié (lu le 2026-11-24)` · `non vérifié` (identifiant vide,
+> **Statuts** : `vérifié (lu le AAAA-MM-JJ)` · `non vérifié` (identifiant vide,
 > ou texte non lu ; la référence reste utilisable par son objet seulement).
+>
+> **Veille du 2026-12-07** (section 8) : identifiants renvoyés en session par
+> l'API Légifrance, puis relecture indépendante le même jour.
 
 ## 1. Agents de maîtrise territoriaux
 
@@ -5551,6 +6115,66 @@ une condition ou une autorité non vérifiée ne répare pas son affirmation.
 | Objet | Référence | Identifiant | En vigueur depuis | Statut | Branche |
 |---|---|---|---|---|---|
 | Classement en détachement dans un corps de l'État (cité par CE 410972) | Décret n° 85-986 du 16 septembre 1985, art. 26-1 | | | non vérifié | carriere-paie/mobilite |
+
+## 8. Paie, temps de travail, absences, masse salariale
+
+| Objet | Référence | Identifiant | En vigueur depuis | Statut | Branche |
+|---|---|---|---|---|---|
+| Rémunération après service fait | CGFP, art. L711-1 | LEGIARTI000044424835 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| Définition de l'absence de service fait | CGFP, art. L711-2 | LEGIARTI000044424833 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| Trentième indivisible limité aux agents de l'État grévistes | CGFP, art. L711-3 | LEGIARTI000044424829 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| Retenue proportionnelle à la durée de la grève en FPT (principe) | CE Section, 17 juillet 2009, n° 303588 (Lebon) | CETATEXT000020871105 | décision du 2009-07-17 | vérifié (lu le 2026-12-07, relecteur) | carriere-paie/temps-fin-fonctions |
+| Retenue proportionnelle en FPT, preuve de l'absence hors grève (inédit, antérieur au CGFP) | CAA Paris, 29 mai 2019, n° 17PA20981 | CETATEXT000038534643 | décision du 2019-05-29 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| Arrêt : version antérieure (mêmes 48 h et envoi tardif) | Décret 87-602, art. 15 | LEGIARTI000045350622 | 2022-03-14 (fin 2026-08-01) | vérifié (lu le 2026-12-07, relecteur) | carriere-paie/temps-fin-fonctions |
+| Arrêt : 48 h, envoi tardif, contre-visite | Décret 87-602, art. 15 | LEGIARTI000054641709 | 2026-08-01 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| Contrôle administratif de l'arrêt | Décret 87-602, art. 26-1 | LEGIARTI000054641691 | 2026-08-01 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| ASA parentalité et événements familiaux (principe) | CGFP, art. L622-1 | LEGIARTI000051829288 | 2025-07-02 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| ASA décès d'un enfant | CGFP, art. L622-2 | LEGIARTI000047864709 | 2023-07-21 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| ASA sécurité civile | CGFP, art. L622-3 | LEGIARTI000044424972 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| ASA administrateurs de mutuelles (renvoi) | CGFP, art. L622-4 | LEGIARTI000044424970 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| ASA membres d'organismes statutaires (FPT) | CGFP, art. L622-5 | LEGIARTI000044424968 | 2022-03-01 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| ASA parentalité (décret, contenu non lu) | Décret n° 2026-604 du 6 juillet 2026 | LEGITEXT000054400804 (JORFTEXT000054399653) | version du 2027-01-01 (future) | non vérifié | carriere-paie/temps-fin-fonctions |
+| Renvoi au décret 2000-815 | Décret 2001-623, art. 1 | LEGIARTI000006379388 | 2001-07-14 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| Réduction pour sujétions après avis du CST | Décret 2001-623, art. 2 | LEGIARTI000043498477 | 2023-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| Cycles par délibération après avis du CST | Décret 2001-623, art. 4 | LEGIARTI000043498472 | 2023-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| Astreintes par délibération après avis du CST | Décret 2001-623, art. 5 | LEGIARTI000043498470 | 2023-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| Permanences par délibération après avis du CST | Décret 2001-623, art. 9 | LEGIARTI000043498465 | 2023-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| Durée légale 35 h, version de 2001 (renvoi à l'art. 108 loi 84-53) | Décret 2001-623, art. 11 | LEGIARTI000006379399 | 2001-07-14 (fin 2026-08-01) | vérifié (lu le 2026-12-07, relecteur) | carriere-paie/temps-fin-fonctions |
+| Durée légale 35 h (L613-2) ; durée des TNC | Décret 2001-623, art. 11 | LEGIARTI000054089776 | 2026-08-01 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| Indemnité ou repos compensateur | Décret 2005-542, art. 1 | LEGIARTI000006241431 | 2005-05-27 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| Définitions astreinte / permanence | Décret 2005-542, art. 2 | LEGIARTI000006241432 | 2005-05-27 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| Barèmes par filière ; exclusions NAS et NBI | Décret 2005-542, art. 3 | LEGIARTI000051728018 | 2025-06-14 | vérifié (lu le 2026-12-07) | carriere-paie/temps-fin-fonctions |
+| IHTS | Décret n° 2002-60 du 14 janvier 2002 | LEGITEXT000005632103 (JORFTEXT000000409758) | version du 2023-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| IHTS : bénéficiaires, contrôle automatisé | Décret 2002-60, art. 2 | LEGIARTI000006207435 | 2007-11-20 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| IHTS : repos ou paiement, non-cumul | Décret 2002-60, art. 3 | LEGIARTI000006207436 | 2002-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| IHTS : définition, heures de nuit | Décret 2002-60, art. 4 | LEGIARTI000006207437 | 2002-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| IHTS : contingent de 25 heures | Décret 2002-60, art. 6 | LEGIARTI000042562006 | 2023-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| IHTS : calcul | Décret 2002-60, art. 7 | LEGIARTI000018196586 | 2008-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| IHTS : majorations nuit, dimanche, férié | Décret 2002-60, art. 8 | LEGIARTI000006207442 | 2002-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| Astreinte non payable en heures supplémentaires | Décret 2002-60, art. 9 | LEGIARTI000006207443 | 2002-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| Liste des emplois IHTS par délibération | Décret 91-875, art. 2 | LEGIARTI000054242308 | 2026-07-01 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| Répétition des indus de rémunération | Loi n° 2000-321, art. 37-1 | LEGIARTI000042914580 | 2022-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| Prescription de l'action en recouvrement | LPF, art. L274 | LEGIARTI000042914471 | 2022-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| Titre de recettes local : recours, mentions, prescription | CGCT, art. L1617-5 | LEGIARTI000042914550 | 2022-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| Décisions défavorables à motiver | CRPA, art. L211-2 | LEGIARTI000031367505 | 2016-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| Procédure contradictoire préalable | CRPA, art. L121-1 | LEGIARTI000031367424 | 2016-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| Quotité saisissable (principe) | Code du travail, art. L3252-2 | LEGIARTI000006902878 | 2008-05-01 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| Quotité saisissable (barème 2026) | Code du travail, art. R3252-2 | LEGIARTI000053193584 | 2026-01-01 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| Retenue d'indu : décision faisant grief, compétence, mentions du titre (FPE, inédit) | CAA Versailles, 27 juin 2019, n° 16VE03592 | CETATEXT000038703438 | décision du 2019-06-27 | vérifié (lu le 2026-12-07) | carriere-paie/remuneration-paie |
+| Création d'emploi par l'organe délibérant | CGFP, art. L313-1 | LEGIARTI000044427026 | 2022-03-01 | vérifié (lu le 2026-12-07) | si-rh-masse-salariale |
+| Recherche de reclassement dès la suppression envisagée | CGFP, art. L542-1 | LEGIARTI000044425364 | 2022-03-01 | vérifié (lu le 2026-12-07) | si-rh-masse-salariale |
+| Suppression d'emploi après avis du CST | CGFP, art. L542-2 | LEGIARTI000044425362 | 2022-03-01 | vérifié (lu le 2026-12-07) | si-rh-masse-salariale |
+| Modification de durée d'un TNC ≠ suppression | CGFP, art. L542-3 | LEGIARTI000044425360 | 2022-03-01 | vérifié (lu le 2026-12-07) | si-rh-masse-salariale |
+| Surnombre d'un an | CGFP, art. L542-4 | LEGIARTI000044425358 | 2022-03-01 | vérifié (lu le 2026-12-07) | si-rh-masse-salariale |
+| Prise en charge CNFPT / CDG | CGFP, art. L542-6 | LEGIARTI000044425352 | 2022-03-01 | vérifié (lu le 2026-12-07) | si-rh-masse-salariale |
+| Compétences du CST | CGFP, art. L253-5 | LEGIARTI000044427240 | 2023-01-01 | vérifié (lu le 2026-12-07) | si-rh-masse-salariale |
+| Caractère exécutoire des actes communaux | CGCT, art. L2131-1 | LEGIARTI000044190563 | 2022-07-01 | vérifié (lu le 2026-12-07) | si-rh-masse-salariale |
+| DSN : obligation et régularisation | CSS, art. L133-5-3 | LEGIARTI000051287164 | 2025-02-28 | vérifié (lu le 2026-12-07) | si-rh-masse-salariale |
+| DSN : échéance mensuelle et événements | CSS, art. R133-14 | LEGIARTI000054167679 | 2026-07-01 | vérifié (lu le 2026-12-07) | si-rh-masse-salariale |
+| Échéances du 5 ou du 15 | CSS, art. R243-6 | LEGIARTI000034668597 | 2018-01-01 | vérifié (lu le 2026-12-07) | si-rh-masse-salariale |
+| Pénalité DSN (plafond) | CSS, art. L133-5-4 | LEGIARTI000041395197 | 2020-01-01 | vérifié (lu le 2026-12-07) | si-rh-masse-salariale |
+
+Relecture indépendante du 07/12/2026 : lignes « relecteur » ajoutées ; DSN (CSS L133-5-3, R133-14, R243-6, L133-5-4) : application aux employeurs publics territoriaux non établie par ces articles, réserve ajoutée dans la branche.
 
 ================================================================================
 ### SOURCE : RESTITUTION PROPORTIONNÉE

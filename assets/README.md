@@ -32,6 +32,7 @@ le format et les mentions obligatoires).
 |--------|---------|-------|
 | Décision | `decision-modele.md` | Arrêté / décision individuelle (acte faisant grief) |
 | Organisation | `procedure-modele.md` | Fiche de procédure / mode opératoire |
+| Organisation | `procedure-absence-constatee.md` | Absence constatée et retenue pour service non fait |
 | Pilotage | `note-modele.md` | Note d'aide à la décision |
 | Pilotage | `deliberation-modele.md` | Délibération (avis préalable d'instance) |
 | Pilotage | `preparation-rendez-vous-modele.md` | Fiche de préparation d'un rendez-vous à enjeu |
