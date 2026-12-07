@@ -23,6 +23,30 @@ Une entrée par cas, au format ci-dessous.
 
 ## Entrées
 
+### 2026-12-07 — CST et dialogue social : lot de fond
+- Type : lacune + erreur + livrable récurrent
+- Branche : cst-dialogue-social
+- Contexte (anonymisé) : suite de la revue d'usage du même jour ; cas types
+  d'une note au comité pour créer et supprimer un poste, de l'analyse d'un
+  projet de réorganisation porté par une autre direction avant son passage
+  en comité, et de réponses écrites à des organisations syndicales dont une
+  seule siège.
+- Constat : la branche citait encore comme base un décret abrogé, donnait
+  une liste incomplète des compétences du comité, liait son existence à
+  l'affiliation au centre de gestion et laissait ambigu le réexamen après
+  avis défavorable unanime. Aucun gabarit de note au comité ni de courrier
+  syndical, demandés plusieurs fois. Aucune méthode de revue d'une
+  réorganisation. La relecture indépendante a corrigé sept points du
+  premier jet, dont l'extension abusive d'une définition de la
+  représentativité propre à une section.
+- Action proposée : voir CHANGELOG. Restent à traiter, faute de texte lu :
+  autorisations d'absence, décharges et crédit de temps syndical ;
+  rattachement des commissions paritaires selon l'affiliation ; contenu du
+  rapport de suppression d'emploi et sort d'un contractuel ; dérogations
+  aux garanties minimales propres à une filière ; journée de solidarité ;
+  élections professionnelles (§5.2, après le scrutin).
+- Statut : intégré (non publié, v0.9.0, non qualifié) ; reliquat à traiter.
+
 ### 2026-12-07 — Paie, temps, absences, masse salariale : lot de fond
 - Type : lacune + erreur
 - Branche : si-rh-masse-salariale + carrière-paie

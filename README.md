@@ -110,6 +110,8 @@ drh-fpt/
 │   ├── procedure-modele.md               Gabarit fiche de procédure
 │   ├── procedure-absence-constatee.md    Procédure absence constatée et service non fait
 │   ├── note-modele.md                    Gabarit note d'aide à la décision
+│   ├── note-cst-modele.md                Gabarit note au comité social territorial
+│   ├── courrier-organisations-syndicales-modele.md  Gabarit réponse à une organisation syndicale
 │   ├── deliberation-modele.md            Gabarit délibération
 │   ├── preparation-rendez-vous-modele.md Gabarit préparation de rendez-vous à enjeu
 │   └── courrier-modele.md                Gabarit courrier d'agent / note de service

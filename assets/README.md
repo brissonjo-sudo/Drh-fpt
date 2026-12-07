@@ -34,9 +34,11 @@ le format et les mentions obligatoires).
 | Organisation | `procedure-modele.md` | Fiche de procédure / mode opératoire |
 | Organisation | `procedure-absence-constatee.md` | Absence constatée et retenue pour service non fait |
 | Pilotage | `note-modele.md` | Note d'aide à la décision |
+| Pilotage | `note-cst-modele.md` | Note (rapport) présentée au comité social territorial |
 | Pilotage | `deliberation-modele.md` | Délibération (avis préalable d'instance) |
 | Pilotage | `preparation-rendez-vous-modele.md` | Fiche de préparation d'un rendez-vous à enjeu |
 | Communication | `courrier-modele.md` | Courrier d'agent / note de service |
+| Communication | `courrier-organisations-syndicales-modele.md` | Réponse écrite à une organisation syndicale |
 
 Ces modèles sont **génériques** : les dupliquer sous un nom d'objet précis
 (ex. `decision-mise-en-disponibilite.md`) et les compléter au cas d'espèce.
