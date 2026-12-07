@@ -406,3 +406,40 @@ lu.** Documenter chaque critère par une pièce :
 6. Attendre la décision pénale par principe, ou au contraire tenir une relaxe
    au bénéfice du doute pour une preuve de l'absence de faute.
 7. Fonder la sévérité, ou son allègement, sur le traitement d'autres agents.
+8. Fonder une sanction sur le seul enregistrement fait par un agent, ou
+   tenir tout enregistrement pour une faute en soi (§5.5.6).
+
+#### 5.5.6 Enregistrement fait par un agent : grief et preuve
+
+Déontologie et volet pénal : `references/statut-garanties.md` §5.2.1.
+- **Grief** : aucune décision du Conseil d'État lue ne qualifie
+  l'enregistrement clandestin d'un collègue de faute en soi ; rattacher le
+  grief, au cas par cas, à une obligation lue (dignité ou probité, L121-1 ;
+  discrétion en cas de diffusion, L121-7). Illustrations, non règles (inédits, lus le 07/12/2026) : CAA
+  Lyon, 28/09/2010, n° 09LY00531 (conversations de collègues enregistrées à
+  plusieurs reprises, établies par une décision pénale définitive :
+  « manquements aux obligations de l'agent », obligation non nommée ;
+  sanction justifiée, avec d'autres griefs) ; CAA Marseille, 05/12/2019,
+  n° 19MA02446 (caméras clandestines, menace d'utiliser les enregistrements,
+  autres fautes : manquement grave à la probité, révocation non
+  disproportionnée).
+- **Preuve — principe** (CE, Section, 16/07/2014, n° 355201, Lebon, lu le
+  07/12/2026) : preuve par tout moyen devant le juge administratif, sauf
+  disposition législative contraire ; tenu d'une
+  **obligation de loyauté**, l'employeur public ne peut fonder une sanction
+  sur des pièces obtenues en la méconnaissant, sauf intérêt public majeur.
+- **Prudences** : un courriel de l'agent poursuivi, transmis à la
+  hiérarchie par sa destinataire, n'est pas une pièce déloyale (CE, 11/07/2025, n° 500738, inédit,
+  militaire, point 8) ; l'étendre à un enregistrement remis spontanément par
+  un tiers est une inférence. Enregistrement constituant lui-même le délit
+  de 226-1 (utilisation visée par 226-2) : aucune décision lue, risque non
+  résolu. L'agent peut produire devant le juge des enregistrements faits à
+  l'insu de ses interlocuteurs, sans préjudice de poursuites (CAA
+  Marseille, 20/12/2024, n° 23MA00917, inédit, point 11 : recours de
+  l'agent contre sa commune, harcèlement et sanction déguisée allégués ;
+  non confirmé par le Conseil d'État). Contexte seulement : Cass., Ass. plén., 22/12/2023,
+  n° 20-20.648 (juridiction judiciaire, procès civil ; lu le 07/12/2026),
+  non transposable au juge administratif.
+- **Méthode** : ne pas fonder une sanction sur le seul enregistrement ;
+  chercher d'autres éléments (constats, témoignages) ; analyse préalable par
+  `recherche-juridique` et `dpo-ct`.

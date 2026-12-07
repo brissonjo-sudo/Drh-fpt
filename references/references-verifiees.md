@@ -410,3 +410,25 @@ R253-7 a connu quatre versions depuis le 2025-02-01 : relire la version applicab
 | Montants de référence PSC | Décret n° 2022-581 du 20 avril 2022 | LEGITEXT000045620870 (JORFTEXT000045614702) | | non vérifié | qvt-sante |
 | Garanties minimales prévoyance, contrats collectifs | Décrets n° 2026-986 et 2026-987 du 23 octobre 2026 | LEGITEXT000055014305 / LEGITEXT000055014890 | | non vérifié | qvt-sante |
 | Droits des étrangers autorisés à travailler | Décret n° 2026-1001 du 26 octobre 2026 | LEGITEXT000055024479 (JORFTEXT000055023061) | | non vérifié | recrutement-formation |
+
+## 11. Enregistrements par un agent, objets connectés portés en service
+
+Références lues par outil sur Légifrance le 07/12/2026, puis relecture
+indépendante. Les décisions de la chambre criminelle (1990, 1997, 2006), les
+arrêts de cours administratives d'appel inédits et l'arrêt d'Assemblée
+plénière de 2023 sont cités dans les branches avec leur date et leur portée ;
+ils ne sont pas repris ici.
+
+| Objet | Référence | Identifiant | En vigueur depuis | Statut | Branche |
+|---|---|---|---|---|---|
+| Dignité, impartialité, intégrité, probité | CGFP, art. L121-1 | LEGIARTI000044427913 | 2022-03-01 | vérifié (lu le 2026-12-07) | statut-garanties |
+| Obéissance hiérarchique et ses deux conditions cumulatives d'exception | CGFP, art. L121-10 | LEGIARTI000044427895 | 2022-03-01 | vérifié (lu le 2026-12-07) | statut-garanties |
+| Faute disciplinaire, sans préjudice des peines pénales ; contractuels | CGFP, art. L530-1 | LEGIARTI000044425450 | 2022-03-01 | vérifié (lu le 2026-12-07) | statut-garanties ; carriere-paie/statut-discipline |
+| Atteinte à l'intimité de la vie privée par captation de paroles ou d'images | Code pénal, art. 226-1 | LEGIARTI000049312755 | 2024-03-23 | vérifié (lu le 2026-12-07) | statut-garanties |
+| Conservation, diffusion ou utilisation d'un enregistrement illicite | Code pénal, art. 226-2 | LEGIARTI000006417930 | 1994-03-01 | vérifié (lu le 2026-12-07) | statut-garanties |
+| Poursuites sur plainte de la victime (version applicable jusqu'au 2028-12-31 ; nouvelle version LEGIARTI000052849698 au 2029-01-01, ord. n° 2025-1091 art. 31, même exigence de plainte, « action pénale ») | Code pénal, art. 226-6 | LEGIARTI000033219748 | 2016-10-09 | vérifié (lu le 2026-12-07, relecture) | statut-garanties |
+| Droit au respect de la vie privée | Code civil, art. 9 | LEGIARTI000006419288 | 1970-07-19 | vérifié (lu le 2026-12-07) | statut-garanties |
+| Pouvoir du chef de service d'organiser le service | CE, 06/12/2002, n° 222816 (tables) | CETATEXT000008127556 | décision du 2002-12-06 | vérifié (lu le 2026-12-07) | statut-garanties |
+| Preuve libre et loyauté de l'employeur public en matière disciplinaire | CE, Section, 16/07/2014, n° 355201 (Lebon) | CETATEXT000029255179 | décision du 2014-07-16 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Pièce transmise par sa destinataire : pas de manquement à la loyauté (inédit, militaire) | CE, 11/07/2025, n° 500738 | CETATEXT000051885704 | décision du 2025-07-11 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Finalité et minimisation (art. 5.1.b-c) | Règlement (UE) 2016/679 | CELEX 32016R0679 | | non vérifié (extraits WebFetch de 125 caractères, version consolidée non lue) | communication-interne |

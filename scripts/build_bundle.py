@@ -49,6 +49,7 @@ SECTIONS = [
     ("GABARIT — note", ROOT / "assets/note-modele.md"),
     ("GABARIT — note au CST", ROOT / "assets/note-cst-modele.md"),
     ("GABARIT — note sur une sanction disciplinaire", ROOT / "assets/note-sanction-disciplinaire.md"),
+    ("GABARIT — note aux agents sur les enregistrements", ROOT / "assets/note-agents-enregistrements.md"),
     ("GABARIT — courrier aux organisations syndicales", ROOT / "assets/courrier-organisations-syndicales-modele.md"),
     ("GABARIT — procédure", ROOT / "assets/procedure-modele.md"),
     ("GABARIT — absence constatée", ROOT / "assets/procedure-absence-constatee.md"),

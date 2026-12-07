@@ -36,6 +36,7 @@ FICHES = [
       "assets/procedure-absence-constatee.md",
       "assets/note-cst-modele.md",
       "assets/note-sanction-disciplinaire.md",
+      "assets/note-agents-enregistrements.md",
       "assets/courrier-organisations-syndicales-modele.md",
       "assets/preparation-rendez-vous-modele.md"], "gabarits-livrables"),
     ("05", "Carrière et paie : règles communes", ["references/carriere-paie.md"], "carriere-paie-regles-communes"),

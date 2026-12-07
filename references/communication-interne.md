@@ -66,7 +66,8 @@ Sans objet.
 - **Obligation d'information** : quelles productions doivent être diffusées
   (LDG, RSU, PSC) et comment.
 - **RGPD** : toute diffusion de données relatives aux agents doit respecter la
-  protection des données (minimisation, finalité, accès).
+  protection des données (finalité et minimisation : RGPD art. 5.1.b-c, lus
+  par extraits le 07/12/2026 ; règles d'accès à faire confirmer par `dpo-ct`).
 - **Cohérence avec le dialogue social** : information des instances avant la
   communication générale quand requis.
 
@@ -90,7 +91,8 @@ en vigueur (LDG, RSU) et les règles RGPD applicables.
 2. **Organisation** — plan de communication interne, parcours d'onboarding.
 3. **Pilotage** — note de cadrage d'une campagne (PSC, réorganisation).
 4. **Communication** — **livret d'accueil**, note de service, article intranet,
-   FAQ agents, courrier d'information.
+   FAQ agents, courrier d'information ; note aux agents sur les
+   enregistrements et appareils connectés (`assets/note-agents-enregistrements.md`).
 
 ## 11. Niveau de confiance (repères de la branche)
 

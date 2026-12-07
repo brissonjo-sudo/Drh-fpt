@@ -330,8 +330,13 @@ natif de Claude Code se mesure séparément.
 > signalement → communication-interne. Lire chaque branche mobilisée et
 > signaler le lien. **Renvois entre rôles** (dossiers mixtes, voir aussi §11) — collecte de
 > données d'agents par un outil, un formulaire ou une enquête, enregistrement
-> ou captation au travail, diffusion de listes nominatives → volet données à
-> dpo-ct ; développement ou hébergement d'un outil → dsi-fpt ; réorganisation
+> ou captation au travail (agent qui enregistre ou filme, objet connecté
+> porté en service, réunion enregistrée), diffusion de listes nominatives →
+> volet données à dpo-ct ; note aux agents, consultation du CST, discipline
+> et preuve → drh-fpt (statut-garanties §5.2.1, carriere-paie/statut-discipline
+> §5.5.6) ; outil d'enregistrement approuvé et accès des appareils au réseau
+> → dsi-fpt ; qualification pénale → recherche-juridique ; développement ou
+> hébergement d'un outil → dsi-fpt ; réorganisation
 > d'un service de police municipale → drh-fpt (statut, instance, temps de
 > travail), dpm-fpt (faisabilité opérationnelle des cycles), dirfi-fpt
 > (chiffrage) ; remboursements sur rémunérations et recettes d'assurance
@@ -353,6 +358,7 @@ Gabarits et éléments obligatoires par type → `assets/`. Quand un livrable
 revient, **proposer d'en créer le gabarit**. Voir aussi `assets/preparation-rendez-vous-modele.md`,
 `assets/procedure-absence-constatee.md`, `assets/note-cst-modele.md`,
 `assets/note-sanction-disciplinaire.md`,
+`assets/note-agents-enregistrements.md`,
 `assets/courrier-organisations-syndicales-modele.md`
 et les variantes « Note de situation » et « Note à l'autorité territoriale » de
 `assets/note-modele.md`. Forme d'un document → rubrique « Forme des documents »

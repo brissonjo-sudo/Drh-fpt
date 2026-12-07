@@ -23,6 +23,37 @@ Une entrée par cas, au format ci-dessous.
 
 ## Entrées
 
+### 2026-12-07 — Agent qui enregistre, objets connectés, note aux agents
+- Type : lacune
+- Branche : statut-garanties + carrière-paie (discipline) +
+  communication-interne
+- Contexte (anonymisé) : cas type d'une collectivité qui apprend que des
+  agents enregistrent ou filment des collègues avec un téléphone ou un objet
+  connecté, et veut rappeler les règles par une note.
+- Constat : le skill renvoyait le volet données à `dpo-ct` sans traiter le
+  volet RH (obligations de l'agent, note interne, instance, discipline,
+  preuve) ; aucun gabarit de note aux agents sur ce thème.
+- Action proposée : §5.2.1 de statut-garanties, §5.5.6 de statut-discipline,
+  gabarit `assets/note-agents-enregistrements.md`, renvoi §7 complété.
+- Statut : intégré (non publié, v0.9.0)
+
+### 2026-12-07 — Enregistrements au travail : points non tranchés
+- Type : lacune
+- Branche : statut-garanties + carrière-paie (discipline)
+- Contexte (anonymisé) : même lot.
+- Constat : non vérifiés ou non tranchés par les sources lues — caractère
+  de « lieu privé » d'un bureau ou d'une salle de réunion (code pénal,
+  226-1 2°) ; jurisprudence pénale postérieure à 2006 sur des propos
+  professionnels enregistrés ; limites du pouvoir du chef de service pour
+  restreindre des appareils personnels ; position du Conseil d'État sur un
+  enregistrement fait par un collègue et utilisé comme preuve disciplinaire,
+  surtout s'il constitue lui-même l'infraction ; RGPD art. 5.1.b-c lus par
+  extraits seulement ; affichage des listes de candidats aux élections
+  professionnelles (réservé au lot élections).
+- Action proposée : à vérifier par `recherche-juridique` avant toute
+  affirmation ; ne rien écrire d'ici là.
+- Statut : à traiter
+
 ### 2026-12-07 — Discipline, santé, recrutement, PSC : lot de fond
 - Type : lacune + erreur
 - Branche : carrière-paie + qvt-sante + recrutement-formation +

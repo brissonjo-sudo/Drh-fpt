@@ -379,8 +379,13 @@ natif de Claude Code se mesure séparément.
 > signalement → communication-interne. Lire chaque branche mobilisée et
 > signaler le lien. **Renvois entre rôles** (dossiers mixtes, voir aussi §11) — collecte de
 > données d'agents par un outil, un formulaire ou une enquête, enregistrement
-> ou captation au travail, diffusion de listes nominatives → volet données à
-> dpo-ct ; développement ou hébergement d'un outil → dsi-fpt ; réorganisation
+> ou captation au travail (agent qui enregistre ou filme, objet connecté
+> porté en service, réunion enregistrée), diffusion de listes nominatives →
+> volet données à dpo-ct ; note aux agents, consultation du CST, discipline
+> et preuve → drh-fpt (statut-garanties §5.2.1, carriere-paie/statut-discipline
+> §5.5.6) ; outil d'enregistrement approuvé et accès des appareils au réseau
+> → dsi-fpt ; qualification pénale → recherche-juridique ; développement ou
+> hébergement d'un outil → dsi-fpt ; réorganisation
 > d'un service de police municipale → drh-fpt (statut, instance, temps de
 > travail), dpm-fpt (faisabilité opérationnelle des cycles), dirfi-fpt
 > (chiffrage) ; remboursements sur rémunérations et recettes d'assurance
@@ -402,6 +407,7 @@ Gabarits et éléments obligatoires par type → `assets/`. Quand un livrable
 revient, **proposer d'en créer le gabarit**. Voir aussi `assets/preparation-rendez-vous-modele.md`,
 `assets/procedure-absence-constatee.md`, `assets/note-cst-modele.md`,
 `assets/note-sanction-disciplinaire.md`,
+`assets/note-agents-enregistrements.md`,
 `assets/courrier-organisations-syndicales-modele.md`
 et les variantes « Note de situation » et « Note à l'autorité territoriale » de
 `assets/note-modele.md`. Forme d'un document → rubrique « Forme des documents »
@@ -1857,6 +1863,145 @@ de l'autorité territoriale** : [à compléter par l'autorité].
 > au-delà.
 
 ================================================================================
+### SOURCE : GABARIT — note aux agents sur les enregistrements
+================================================================================
+
+# Gabarit — Note aux agents sur les enregistrements et les appareils connectés au travail
+
+> Niveau **Communication**. Rappel des règles et règle interne sur les
+> enregistrements par les agents et les appareils connectés portés en
+> service. Règles : `references/statut-garanties.md` §5.2.1 ;
+> `references/carriere-paie/statut-discipline.md` §5.5.6. Données →
+> `dpo-ct` ; outils → `dsi-fpt` ; pénal → `recherche-juridique`. Modèle
+> local éventuel : `fiche-profil-collectivite.md`. Champs `[ ]`.
+
+---
+
+**NOTE À L'ENSEMBLE DES AGENTS** — [employeur(s) couvert(s)]
+**N°** [ ] — **Date** : [date] — **Date d'application** : [date]
+**Objet** : enregistrements, prises de vue et appareils connectés pendant le service
+
+### 1. Pourquoi cette note
+[Deux ou trois phrases, sans fait individuel ni situation reconnaissable.]
+
+### 2. Qui et où
+- **Agents concernés** : tous les agents, quel que soit leur statut
+  (fonctionnaires, stagiaires, contractuels). [Autres personnes accueillies
+  en service : à décider.]
+- **Lieux et temps** : locaux de la collectivité et temps de service
+  [réunions à distance, interventions extérieures : à décider].
+- **Personnes protégées** : collègues, encadrants, élus, usagers.
+
+### 3. Les règles qui s'appliquent déjà
+- Chaque agent exerce ses fonctions avec dignité, impartialité, intégrité
+  et probité.
+- Chaque agent est tenu à la discrétion professionnelle sur les faits,
+  informations et documents connus dans l'exercice ou à l'occasion de ses
+  fonctions [et, selon ses fonctions, au secret professionnel].
+- Chaque agent se conforme aux instructions de sa hiérarchie, dont la
+  présente note, sauf ordre manifestement illégal et de nature à
+  compromettre gravement un intérêt public.
+- Toute faute commise dans l'exercice ou à l'occasion des fonctions peut
+  donner lieu à une sanction disciplinaire, sans préjudice des peines
+  prévues par la loi pénale.
+- Chacun a droit au respect de sa vie privée. La loi pénale punit
+  notamment le fait de porter volontairement atteinte à l'intimité de la vie
+  privée d'autrui en enregistrant, sans consentement, des paroles prononcées
+  à titre privé ou confidentiel ou l'image d'une personne se trouvant dans
+  un lieu privé, ainsi que la conservation, la diffusion ou l'utilisation
+  d'un tel enregistrement.
+
+La règle interne ci-dessous complète ces obligations. Elle est fixée par
+[l'autorité territoriale] au titre de l'organisation du service.
+
+### 4. Règle interne retenue
+> [À décider par l'autorité territoriale. Garder une option, l'adapter,
+> supprimer les autres et ce bloc avant diffusion.]
+> - **Option A — rappel seul** du §3, avec invitation à ne pas enregistrer
+>   sans l'accord des personnes. *Réserve* : effet limité ; aucun texte lu
+>   ne dit si un simple rappel doit être soumis au CST.
+> - **Option B — enregistrement soumis à autorisation** de [responsable],
+>   hors cas du §5. *Réserve* : pouvoir d'organisation du chef de service,
+>   dont les limites ne sont pas vérifiées ; motiver par le service.
+> - **Option C — appareils capables de filmer ou d'enregistrer rangés ou
+>   désactivés** [en réunion, à l'accueil du public, dans (lieux)].
+>   *Réserve* : règle de prudence, non règle de droit ; motiver par le
+>   service, limiter (lieux, moments, fonctions). Technique → `dsi-fpt`.
+
+**Règle applicable à compter du [date]** : [règle retenue].
+
+### 5. Enregistrer une réunion pour en faire le compte rendu
+> Méthode recommandée, non obligation tirée d'un texte. À faire valider par
+> `dpo-ct` (base, information des personnes, durée de conservation) et par
+> `dsi-fpt` (outil) avant diffusion. Séances d'instances : appliquer leur
+> règlement intérieur (`references/cst-dialogue-social.md` §5.6).
+- **Décision** : le responsable de la réunion décide de l'enregistrement et
+  l'annonce [dans l'invitation et] en début de réunion.
+- **Information des participants** : ils sont informés, avant le début, de
+  l'objet de l'enregistrement et de sa durée de conservation, et peuvent
+  faire connaître leur opposition [suite donnée à une opposition, et
+  fondement du traitement : à décider avec `dpo-ct` ; ne pas présenter
+  l'accord des participants comme ce fondement sans son avis].
+- **Un seul enregistrement**, par la personne désignée, avec [outil
+  approuvé] ; aucun autre enregistrement, aucun appareil personnel.
+- **Usage et suppression** : compte rendu seulement ; accès limité à
+  [rédacteur, responsable] ; suppression après validation du compte rendu
+  [délai à fixer avec `dpo-ct`].
+
+### 6. Si vous pensez être enregistré ou filmé sans votre accord
+- Parlez-en à [votre encadrant / la direction des ressources humaines —
+  voie à décider].
+- Si les faits relèvent de violences, de harcèlement, de discriminations ou
+  d'agissements sexistes : [dispositif de signalement de la collectivité —
+  coordonnées].
+- [Doute sur vos propres obligations : référent déontologue.]
+
+### 7. Conséquences possibles
+- Le non-respect de la présente note ou des obligations du §3 peut donner
+  lieu à une procédure disciplinaire. Chaque situation est examinée au cas
+  par cas, dans le respect des droits de la défense.
+- Selon ce qu'il capte et ses conditions, un enregistrement peut aussi
+  relever de la loi pénale. La qualification appartient à l'autorité
+  judiciaire ; pour une atteinte à la vie privée, les poursuites supposent
+  une plainte de la victime.
+
+**Contact** : [boîte fonctionnelle de la DRH — pas de contact nominatif].
+
+[L'autorité territoriale ou son délégataire — un bloc par employeur]
+
+---
+
+## Signataire : pourquoi l'autorité
+
+Méthode recommandée : l'autorité territoriale (ou son délégataire, à
+vérifier) signe, car la règle repose sur le pouvoir d'organisation du chef
+de service (`references/statut-garanties.md` §5.2.1) ; une signature par la
+DRH seule suppose de vérifier qu'elle dispose d'une délégation.
+
+## À vérifier avant diffusion
+
+- [ ] **Avis de `dpo-ct` obtenu** (§5 surtout : base, information, durée).
+- [ ] **Outil validé par `dsi-fpt`** (et technique de l'option C).
+- [ ] **Qualification de la consultation du CST faite** (R253-7, 1° ;
+      L253-5, 7° ; `references/cst-dialogue-social.md` §5.5) ; avis recueilli
+      avant signature s'il est requis.
+- [ ] **Références relues à la date de diffusion** : CGFP L121-1, L121-6,
+      L121-7, L121-10, L530-1 ; code pénal, art. 226-1, 226-2 et 226-6
+      (nouvelle version au 01/01/2029) ; code civil, art. 9.
+- [ ] Option motivée et limitée ; blocs de réserve retirés ; aucune
+      réunion enregistrée dite « illégale » ou « pénalement punie ».
+- [ ] Voie du §6 conforme aux dispositifs existants
+      (`references/statut-garanties.md` §5.2 et §5.3), sans circuit inventé.
+- [ ] Signataire, délégation, employeurs distincts vérifiés ; aucun fait
+      individuel ; instances informées avant diffusion si requis.
+
+## Fiche interne de références (facultative, non diffusée)
+
+Une fiche interne (références lues et datées, décisions avec leur portée et
+leurs réserves, points non tranchés) peut accompagner la note. Elle n'est
+pas diffusée aux agents et ne contient aucune donnée nominative.
+
+================================================================================
 ### SOURCE : GABARIT — courrier aux organisations syndicales
 ================================================================================
 
@@ -2283,6 +2428,8 @@ Appliquer le noyau de vérification (matrice §2.2 du SKILL.md) dès que :
      l'analyse de proportionnalité, sans se substituer à la décision ; ne pas
      présenter l'avis du conseil de discipline comme liant
      (`references/carriere-paie/statut-discipline.md` §5.5).
+16. **Enregistrement fait par un agent** pris pour faute en soi ou pour
+    preuve unique (`references/carriere-paie/statut-discipline.md` §5.5.6).
 
 ## 9. Valeurs chiffrées (cf. socle §6)
 
@@ -2785,6 +2932,43 @@ lu.** Documenter chaque critère par une pièce :
 6. Attendre la décision pénale par principe, ou au contraire tenir une relaxe
    au bénéfice du doute pour une preuve de l'absence de faute.
 7. Fonder la sévérité, ou son allègement, sur le traitement d'autres agents.
+8. Fonder une sanction sur le seul enregistrement fait par un agent, ou
+   tenir tout enregistrement pour une faute en soi (§5.5.6).
+
+#### 5.5.6 Enregistrement fait par un agent : grief et preuve
+
+Déontologie et volet pénal : `references/statut-garanties.md` §5.2.1.
+- **Grief** : aucune décision du Conseil d'État lue ne qualifie
+  l'enregistrement clandestin d'un collègue de faute en soi ; rattacher le
+  grief, au cas par cas, à une obligation lue (dignité ou probité, L121-1 ;
+  discrétion en cas de diffusion, L121-7). Illustrations, non règles (inédits, lus le 07/12/2026) : CAA
+  Lyon, 28/09/2010, n° 09LY00531 (conversations de collègues enregistrées à
+  plusieurs reprises, établies par une décision pénale définitive :
+  « manquements aux obligations de l'agent », obligation non nommée ;
+  sanction justifiée, avec d'autres griefs) ; CAA Marseille, 05/12/2019,
+  n° 19MA02446 (caméras clandestines, menace d'utiliser les enregistrements,
+  autres fautes : manquement grave à la probité, révocation non
+  disproportionnée).
+- **Preuve — principe** (CE, Section, 16/07/2014, n° 355201, Lebon, lu le
+  07/12/2026) : preuve par tout moyen devant le juge administratif, sauf
+  disposition législative contraire ; tenu d'une
+  **obligation de loyauté**, l'employeur public ne peut fonder une sanction
+  sur des pièces obtenues en la méconnaissant, sauf intérêt public majeur.
+- **Prudences** : un courriel de l'agent poursuivi, transmis à la
+  hiérarchie par sa destinataire, n'est pas une pièce déloyale (CE, 11/07/2025, n° 500738, inédit,
+  militaire, point 8) ; l'étendre à un enregistrement remis spontanément par
+  un tiers est une inférence. Enregistrement constituant lui-même le délit
+  de 226-1 (utilisation visée par 226-2) : aucune décision lue, risque non
+  résolu. L'agent peut produire devant le juge des enregistrements faits à
+  l'insu de ses interlocuteurs, sans préjudice de poursuites (CAA
+  Marseille, 20/12/2024, n° 23MA00917, inédit, point 11 : recours de
+  l'agent contre sa commune, harcèlement et sanction déguisée allégués ;
+  non confirmé par le Conseil d'État). Contexte seulement : Cass., Ass. plén., 22/12/2023,
+  n° 20-20.648 (juridiction judiciaire, procès civil ; lu le 07/12/2026),
+  non transposable au juge administratif.
+- **Méthode** : ne pas fonder une sanction sur le seul enregistrement ;
+  chercher d'autres éléments (constats, témoignages) ; analyse préalable par
+  `recherche-juridique` et `dpo-ct`.
 
 ================================================================================
 ### SOURCE : MODULE — Rémunération et paie
@@ -6552,7 +6736,8 @@ Sans objet.
 - **Obligation d'information** : quelles productions doivent être diffusées
   (LDG, RSU, PSC) et comment.
 - **RGPD** : toute diffusion de données relatives aux agents doit respecter la
-  protection des données (minimisation, finalité, accès).
+  protection des données (finalité et minimisation : RGPD art. 5.1.b-c, lus
+  par extraits le 07/12/2026 ; règles d'accès à faire confirmer par `dpo-ct`).
 - **Cohérence avec le dialogue social** : information des instances avant la
   communication générale quand requis.
 
@@ -6576,7 +6761,8 @@ en vigueur (LDG, RSU) et les règles RGPD applicables.
 2. **Organisation** — plan de communication interne, parcours d'onboarding.
 3. **Pilotage** — note de cadrage d'une campagne (PSC, réorganisation).
 4. **Communication** — **livret d'accueil**, note de service, article intranet,
-   FAQ agents, courrier d'information.
+   FAQ agents, courrier d'information ; note aux agents sur les
+   enregistrements et appareils connectés (`assets/note-agents-enregistrements.md`).
 
 ## 11. Niveau de confiance (repères de la branche)
 
@@ -7134,6 +7320,8 @@ données.
   saisine dans la collectivité.
 - **Mutualisation CDG** du dispositif de signalement et/ou du référent
   déontologue.
+- **Enregistrement par un agent** (§5.2.1) : quoi (paroles, images), quel
+  cadre, consigne déjà donnée, diffusion ou usage, note envisagée.
 
 ## 5. Règles métier
 
@@ -7267,7 +7455,73 @@ confirmer)
   **discrétion professionnelle** ; **obéissance hiérarchique**, sauf **double
   condition cumulative** — ordre **manifestement illégal ET** de nature à
   compromettre gravement un intérêt public. Une seule des deux conditions ne
-  suffit pas.
+  suffit pas (CGFP L121-10, LEGIARTI000044427895, version du 01/03/2022,
+  consultée sur Légifrance le 07/12/2026).
+
+#### 5.2.1 Enregistrement ou captation par un agent ; objets connectés portés en service
+
+Cas types : un agent enregistre ou filme collègues, hiérarchie ou usagers
+(téléphone, dictaphone, lunettes ou montre connectées) ; l'autorité veut
+encadrer ces usages. Ici : volet RH. Données → `dpo-ct` ; outils et
+appareils → `dsi-fpt` ; qualification pénale → `recherche-juridique`.
+Discipline et preuve : `references/carriere-paie/statut-discipline.md` §5.5.6.
+
+- **Aucun texte lu n'interdit en tant que tel** d'enregistrer ou de porter
+  un objet connecté. Obligations mobilisables, générales : dignité et
+  probité (L121-1) ; discrétion professionnelle, notamment en cas de
+  diffusion (L121-7) ; secret professionnel selon les fonctions (L121-6) ;
+  obéissance une fois la consigne donnée (L121-10) ; toute faute expose à
+  une sanction, sans préjudice des peines pénales (L530-1). CGFP, versions
+  du 01/03/2022, consultées le 07/12/2026.
+- **Pénal — textes lus le 07/12/2026.** Code pénal, art. 226-1 (version du
+  23/03/2024) : atteinte **volontaire** à l'intimité de la vie privée en
+  enregistrant sans consentement des **paroles prononcées à titre privé ou
+  confidentiel** (1°) ou l'image d'une personne **se trouvant dans un lieu
+  privé** (2°) ; consentement présumé si les actes ont eu lieu au vu et au
+  su des intéressés, sans qu'ils s'y opposent alors qu'ils le pouvaient ;
+  peine aggravée notamment si la victime est chargée d'une mission de
+  service public. Art. 226-2 (version
+  du 01/03/1994) : conserver, divulguer ou utiliser cet enregistrement.
+  Art. 226-6 (version du 09/10/2016, applicable jusqu'au 31/12/2028) :
+  poursuites **sur plainte de la victime** ; nouvelle version au 01/01/2029
+  (ord. n° 2025-1091, art. 31) maintenant la plainte préalable (« action
+  pénale »). Code civil, art. 9 : respect de la vie privée.
+- **Jurisprudence pénale lue** (Bulletin) : Cass. crim., 16/01/1990,
+  n° 89-83.075, sous l'ancien art. 368 (propos d'employeurs sur un
+  licenciement, relevant de leur seule activité professionnelle : pas
+  d'atteinte) ; Cass. crim., 07/10/1997, n° 96-81.485 (écoutes
+  téléphoniques clandestines posées pour des commanditaires, au domicile ou
+  au bureau professionnel : rejet du pourvoi contre la condamnation, les
+  juges du fond ayant retenu que, par leur conception, leur objet et leur
+  durée, elles pénétraient la vie privée) ; Cass. crim., 14/02/2006,
+  n° 05-84.384 (conversations téléphoniques sur la seule activité
+  professionnelle enregistrées par un interlocuteur à l'insu de l'autre :
+  pas d'atteinte, rejet du pourvoi contre la relaxe).
+- **Prudence (interprétation, confiance modérée)** : au vu de ces arrêts
+  (enregistrement par un participant à l'échange), l'enregistrement
+  clandestin d'une réunion purement professionnelle n'entre pas
+  nécessairement dans 226-1 ; il peut y entrer s'il capte des propos privés
+  ou l'image d'une personne dans un lieu privé. Ni infraction ni licéité
+  à affirmer. Qualification : `recherche-juridique` ; poursuites par le
+  procureur, sur plainte de la victime ; décision : juge pénal. Jamais
+  « illégal » ni « pénalement puni » sans cette réserve. Jurisprudence
+  après 2006 non recherchée.
+- **Note interne** : aucun texte ; il appartient à tout chef de service de
+  prendre les mesures nécessaires au bon fonctionnement de l'administration
+  placée sous son autorité (CE, 06/12/2002, n° 222816, tables, consulté le
+  07/12/2026 ; espèce : ministre, règles d'action sociale facultative).
+  Fondement d'une note encadrant captation et appareils
+  (inférence) ; ses **limites** (nécessité, proportionnalité) ne sont **pas
+  vérifiées**. Règle de prudence, non règle de droit : motiver toute
+  interdiction d'appareils personnels par le service et la limiter (lieux,
+  moments, fonctions).
+- **CST** : qualification au cas par cas ; fondements lus le 07/12/2026 :
+  R253-7, 1° (fonctionnement et organisation des services, version du
+  01/08/2026) ; L253-5, 7° (dispositifs de régulation de l'utilisation des
+  outils numériques). Note de simple rappel : aucun texte lu ne tranche.
+  Méthode : `references/cst-dialogue-social.md` §5.5.
+- **Réunion enregistrée pour le compte rendu** : méthode et note aux agents
+  → `assets/note-agents-enregistrements.md` (validation `dpo-ct`, `dsi-fpt`).
 
 ### 5.3 Signalements et harcèlement
 
@@ -7356,7 +7610,10 @@ Appliquer le noyau de vérification (matrice §2.2 du SKILL.md) dès que :
 - une question porte sur une **durée de conservation** → référentiel CNIL en
   vigueur, jamais de mémoire ;
 - une **réforme récente** conditionne la réponse (décrets/lois cités) →
-  signaler « à confirmer » tant que non vérifié sur Légifrance.
+  signaler « à confirmer » tant que non vérifié sur Légifrance ;
+- un agent **enregistre ou filme** en service, ou une note sur les appareils
+  est envisagée (§5.2.1) → qualification pénale (`recherche-juridique`),
+  volet données (`dpo-ct`), consultation du CST qualifiée.
 
 ## 8. Pièges & confusions fréquentes
 
@@ -7384,6 +7641,9 @@ Appliquer le noyau de vérification (matrice §2.2 du SKILL.md) dès que :
     explicitement (régi par l'arrêté du 21 décembre 2012).
 11. Confondre l'accès **ordinaire** au dossier et le droit de **communication
     intégrale** propre à la discipline (references/carriere-paie/statut-discipline.md §5.5).
+12. Écrire qu'enregistrer une réunion est « illégal » ou « pénalement puni »
+    sans réserve, ou présenter une interdiction générale d'appareils
+    personnels comme une règle de droit (§5.2.1).
 
 ## 9. Données volatiles à vérifier
 
@@ -7392,12 +7652,16 @@ consolidée** : CGFP art. R123-7 à R123-13 (activités accessoires, ex-décret
 n° 2020-69), CGFP art. R135-1 à R135-10 (dispositif de signalement,
 ex-décret n° 2020-256), loi n° 2022-401 (lanceurs d'alerte), loi
 n° 2021-1109 (CRPR, référent laïcité), périmètre des emplois soumis à HATVP,
-seuils d'effectifs du dispositif d'alerte. Le **dossier individuel de
-l'agent public** relève de l'**arrêté du 21 décembre 2012**, et non du
+seuils d'effectifs du dispositif d'alerte. Code pénal, art. 226-6 (plainte
+préalable de la victime) : version actuelle applicable jusqu'au 31/12/2028 ;
+nouvelle version au **01/01/2029** (ord. n° 2025-1091, art. 31 ; « action
+pénale »), relevée le 07/12/2026 : relire la version applicable. Le
+**dossier individuel de l'agent public** relève de l'**arrêté du 21 décembre 2012**, et non du
 référentiel CNIL généraliste « gestion des ressources humaines » (qui
 l'exclut explicitement) — ne pas appliquer par erreur les durées de
-conservation de ce dernier au dossier individuel.
-des données RH, délais de notification CNIL en cas de violation de données.
+conservation de ce dernier au dossier individuel. Également à vérifier :
+durées de conservation des données RH, délais de notification CNIL en cas
+de violation de données.
 
 ## 10. Livrables (classés par niveau)
 
@@ -7411,7 +7675,9 @@ des données RH, délais de notification CNIL en cas de violation de données.
    du dispositif de signalement ; cartographie des emplois exposés.
 4. **Communication** — courrier de réponse à une demande de protection ou de
    cumul ; information des agents sur les référents et le dispositif de
-   signalement (articuler avec `communication-interne`).
+   signalement (articuler avec `communication-interne`) ; note aux agents sur
+   les enregistrements et appareils connectés
+   (`assets/note-agents-enregistrements.md`).
 
 Gabarits → `assets/`.
 
@@ -7434,6 +7700,11 @@ une condition ou une autorité non vérifiée ne répare pas son affirmation.
   prise en charge financière de la protection fonctionnelle.
 - **Débattu** : frontière de la faute personnelle détachable — casuistique,
   éviter toute synthèse péremptoire.
+- **Enregistrement par un agent (§5.2.1)** : texte de 226-1, 226-2, 226-6 et
+  obligations du CGFP lus ; enregistrement de réunion purement
+  professionnelle hors 226-1 = interprétation (confiance modérée), ni
+  infraction ni licéité affirmées ;
+  limites du pouvoir du chef de service = non vérifiées.
 
 ## 12. Checklist de branche
 
@@ -7452,6 +7723,8 @@ une condition ou une autorité non vérifiée ne répare pas son affirmation.
    CPP vérifiée si nécessaire ?
 7. Aucune durée de conservation ni numéro de décret donné de mémoire sans
    réserve « à confirmer » ?
+8. Enregistrement par un agent : réserve pénale conservée, note interne
+   motivée et limitée, CST qualifié, `dpo-ct` et `dsi-fpt` sollicités ?
 
 ================================================================================
 ### SOURCE : REGISTRE — Références vérifiées (localisation, jamais preuve)
@@ -7869,6 +8142,28 @@ R253-7 a connu quatre versions depuis le 2025-02-01 : relire la version applicab
 | Montants de référence PSC | Décret n° 2022-581 du 20 avril 2022 | LEGITEXT000045620870 (JORFTEXT000045614702) | | non vérifié | qvt-sante |
 | Garanties minimales prévoyance, contrats collectifs | Décrets n° 2026-986 et 2026-987 du 23 octobre 2026 | LEGITEXT000055014305 / LEGITEXT000055014890 | | non vérifié | qvt-sante |
 | Droits des étrangers autorisés à travailler | Décret n° 2026-1001 du 26 octobre 2026 | LEGITEXT000055024479 (JORFTEXT000055023061) | | non vérifié | recrutement-formation |
+
+## 11. Enregistrements par un agent, objets connectés portés en service
+
+Références lues par outil sur Légifrance le 07/12/2026, puis relecture
+indépendante. Les décisions de la chambre criminelle (1990, 1997, 2006), les
+arrêts de cours administratives d'appel inédits et l'arrêt d'Assemblée
+plénière de 2023 sont cités dans les branches avec leur date et leur portée ;
+ils ne sont pas repris ici.
+
+| Objet | Référence | Identifiant | En vigueur depuis | Statut | Branche |
+|---|---|---|---|---|---|
+| Dignité, impartialité, intégrité, probité | CGFP, art. L121-1 | LEGIARTI000044427913 | 2022-03-01 | vérifié (lu le 2026-12-07) | statut-garanties |
+| Obéissance hiérarchique et ses deux conditions cumulatives d'exception | CGFP, art. L121-10 | LEGIARTI000044427895 | 2022-03-01 | vérifié (lu le 2026-12-07) | statut-garanties |
+| Faute disciplinaire, sans préjudice des peines pénales ; contractuels | CGFP, art. L530-1 | LEGIARTI000044425450 | 2022-03-01 | vérifié (lu le 2026-12-07) | statut-garanties ; carriere-paie/statut-discipline |
+| Atteinte à l'intimité de la vie privée par captation de paroles ou d'images | Code pénal, art. 226-1 | LEGIARTI000049312755 | 2024-03-23 | vérifié (lu le 2026-12-07) | statut-garanties |
+| Conservation, diffusion ou utilisation d'un enregistrement illicite | Code pénal, art. 226-2 | LEGIARTI000006417930 | 1994-03-01 | vérifié (lu le 2026-12-07) | statut-garanties |
+| Poursuites sur plainte de la victime (version applicable jusqu'au 2028-12-31 ; nouvelle version LEGIARTI000052849698 au 2029-01-01, ord. n° 2025-1091 art. 31, même exigence de plainte, « action pénale ») | Code pénal, art. 226-6 | LEGIARTI000033219748 | 2016-10-09 | vérifié (lu le 2026-12-07, relecture) | statut-garanties |
+| Droit au respect de la vie privée | Code civil, art. 9 | LEGIARTI000006419288 | 1970-07-19 | vérifié (lu le 2026-12-07) | statut-garanties |
+| Pouvoir du chef de service d'organiser le service | CE, 06/12/2002, n° 222816 (tables) | CETATEXT000008127556 | décision du 2002-12-06 | vérifié (lu le 2026-12-07) | statut-garanties |
+| Preuve libre et loyauté de l'employeur public en matière disciplinaire | CE, Section, 16/07/2014, n° 355201 (Lebon) | CETATEXT000029255179 | décision du 2014-07-16 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Pièce transmise par sa destinataire : pas de manquement à la loyauté (inédit, militaire) | CE, 11/07/2025, n° 500738 | CETATEXT000051885704 | décision du 2025-07-11 | vérifié (lu le 2026-12-07) | carriere-paie/statut-discipline |
+| Finalité et minimisation (art. 5.1.b-c) | Règlement (UE) 2016/679 | CELEX 32016R0679 | | non vérifié (extraits WebFetch de 125 caractères, version consolidée non lue) | communication-interne |
 
 ================================================================================
 ### SOURCE : RESTITUTION PROPORTIONNÉE

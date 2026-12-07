@@ -61,6 +61,49 @@ comportementale : non qualifié. La version déclarée reste 0.8.0.
 - `JOURNAL.md` : deux entrées du 07/12/2026, l'une intégrée ici, l'autre
   recensant les lacunes de fond restant à traiter par branche.
 
+### Ajouté (enregistrements par un agent, objets connectés portés en service ; sources lues le 07/12/2026, non qualifié)
+Articles et décisions lus par outil sur Légifrance le 07/12/2026, puis
+relecture indépendante (28 affirmations relues ; dix corrections, quatre
+réserves). Volets données et technique traités dans `dpo-ct` et `dsi-fpt`.
+- `references/statut-garanties.md` §5.2.1 : aucun texte lu n'interdit en
+  tant que tel à un agent d'enregistrer ; obligations mobilisables (CGFP
+  L121-1, L121-6, L121-7, L121-10, L530-1) ; volet pénal en prudence
+  étiquetée (code pénal 226-1, 226-2, 226-6 ; code civil art. 9 ; Cass.
+  crim. 1990, 1997, 2006), sans affirmer ni infraction ni licéité pour une
+  réunion de travail ; note interne fondée sur le pouvoir du chef de service
+  (CE, 06/12/2002, n° 222816), limites non vérifiées ; consultation du CST
+  qualifiée au cas par cas (L253-5 7° ; R253-7 1°). Rubriques liées alignées
+  (variables, déclencheurs, piège 12, volatiles, livrables, confiance,
+  checklist 8).
+- `references/carriere-paie/statut-discipline.md` §5.5.6 « grief et
+  preuve » : loyauté de l'employeur public (CE Section, 16/07/2014,
+  n° 355201) ; pièce remise par un tiers (CE, 11/07/2025, n° 500738,
+  inédit) présentée comme inférence ; cours administratives d'appel
+  inédites citées comme illustrations, avec leur contexte ; méthode : ne pas
+  fonder une sanction sur le seul enregistrement. Piège 8 du §5.5.5 ;
+  `references/carriere-paie.md` piège 16.
+- **Gabarit** `assets/note-agents-enregistrements.md` (trois options de
+  règle interne, chacune avec sa réserve ; réunion enregistrée en méthode
+  recommandée ; liste « à vérifier avant diffusion » : `dpo-ct`, `dsi-fpt`,
+  CST, références), enregistré dans le bundle, la fiche Copilot 04 et le
+  chargeur de contexte.
+- `SKILL.md` §7 : le renvoi « enregistrement ou captation au travail »
+  nomme désormais le volet RH qui reste ici, `dsi-fpt` pour l'outil et les
+  appareils, `recherche-juridique` pour la qualification pénale.
+- `references/references-verifiees.md` §11.
+
+### Corrigé (enregistrements, 07/12/2026)
+- `references/statut-garanties.md` §5.2 : obéissance hiérarchique sourcée
+  au point d'usage (L121-10) ; §9 : ligne orpheline recollée, sans règle
+  nouvelle.
+- `references/communication-interne.md` §7 : le mot « accès », non établi
+  par les extraits lus, est renvoyé à `dpo-ct`.
+- Code pénal, art. 226-6 : la version actuelle s'applique jusqu'au
+  31/12/2028 ; une nouvelle version entre en vigueur le 01/01/2029
+  (ordonnance n° 2025-1091, art. 31) et maintient la plainte préalable. La
+  formule « texte de reprise non identifié » du dossier de sources était
+  inexacte.
+
 ### Ajouté (discipline, santé, recrutement, protection sociale complémentaire ; sources lues le 07/12/2026, non qualifié)
 Articles lus par outil sur Légifrance les 06 et 07/12/2026, puis relecture
 indépendante (97 affirmations relues ; quinze corrections, cinq réserves).
