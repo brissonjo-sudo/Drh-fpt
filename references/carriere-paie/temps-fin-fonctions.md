@@ -551,10 +551,16 @@ préalable : c'est de l'organisation. Gabarit :
 3. **Demande de justification à l'agent**, par écrit, avec un délai de
    réponse.
 4. **Décision de retenue** par l'autorité compétente ou son délégataire,
-   calculée au prorata des heures non faites. Motivation et contradictoire
-   préalable (CRPA L211-2 et L121-1) : leur application dépend de la
-   qualification de la décision, **non tranchée** par les sources lues ;
-   prévoir voies et délais de recours.
+   après avoir qualifié l'absence et vérifié la base du calcul proportionnel.
+   Distinguer motivation (CRPA L211-2) et contradictoire (L121-1) : le dernier
+   alinéa de L121-2 ([Légifrance](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031367426),
+   version depuis le 01/01/2016, consultée le 07/12/2026) écarte, dans les
+   relations administration-agent, le contradictoire fondé sur la seule
+   obligation de motivation. Vérifier séparément si la décision est prise
+   en considération de la personne ou si une procédure spéciale s'applique.
+   La demande de justification aide à établir les faits ; elle ne vaut pas
+   à elle seule validation d'une procédure contradictoire. Prévoir voies
+   et délais de recours.
 5. **Suites distinctes** : retenue, abandon de poste (§5.10 : mise en demeure
    préalable, que la retenue n'exige pas) et discipline
    (`references/carriere-paie/statut-discipline.md` §5.5) sont trois voies

@@ -68,8 +68,9 @@ Légifrance le 07/12/2026.
   montant en euros dépend du traitement, donc de la valeur du point
   (volatile).
 - **Astreinte** : une période d'astreinte ne peut être rémunérée en heures
-  supplémentaires ; les interventions pendant l'astreinte non compensées
-  peuvent l'être (art. 9).
+  supplémentaires ; une intervention non compensée peut être rémunérée à ce
+  titre si elle donne effectivement lieu à des heures supplémentaires et
+  remplit les conditions du régime applicable (art. 9).
 Sources : décret n° 2002-60 du 14/01/2002 (LEGITEXT000005632103, version du
 01/01/2023), art. 2 (LEGIARTI000006207435), 3 (LEGIARTI000006207436), 4
 (LEGIARTI000006207437), 6 (LEGIARTI000042562006, depuis le 01/01/2023), 7
@@ -253,15 +254,14 @@ des nom, prénom et qualité de l'émetteur ; l'annulation pour vice de forme
 n'éteint pas la créance, qui peut être régularisée. Portée limitée (FPE,
 décision inédite antérieure au CGFP) : en retenir les contrôles, pas une règle.
 
-**Contradictoire préalable** : CRPA L211-2 (LEGIARTI000031367505) liste les
-décisions défavorables à motiver, dont celles qui retirent ou abrogent une
-décision créatrice de droits ou opposent une prescription ; L121-1
-(LEGIARTI000031367424) soumet ces décisions à une procédure contradictoire
-préalable (versions en vigueur depuis le 01/01/2016, consultées le
-07/12/2026). Leur application à la récupération d'un indu dépend de la
-qualification de la décision : **non tranché** par les sources lues. Aucun
-texte lu n'impose spécialement une lettre avant le titre pour un indu de
-rémunération.
+**Motivation et contradictoire préalable** : distinguer L211-2 du CRPA
+(LEGIARTI000031367505) et L121-1 (LEGIARTI000031367424). Le dernier alinéa de
+L121-2 (LEGIARTI000031367426, version depuis le 01/01/2016, consultée le
+07/12/2026) écarte le contradictoire qui découlerait de la seule obligation de
+motivation dans les relations entre l'administration et ses agents. Vérifier
+séparément si la décision est prise en considération de la personne ou si
+une procédure spéciale s'applique. L'information écrite avant le titre
+peut être recommandée en gestion, sans en faire une obligation générale.
 
 ### Sécurisation de la paie — méthode d'organisation
 

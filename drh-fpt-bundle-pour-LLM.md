@@ -1730,9 +1730,10 @@ l'arrêt de travail à vérifier séparément].
 - [ ] La retenue est proportionnelle à la durée de l'absence, sans trentième
       indivisible.
 - [ ] Le signataire est compétent ou délégataire.
-- [ ] L'application de la motivation et du contradictoire préalable (CRPA
-      L211-2 et L121-1) a été appréciée : point non tranché par les sources
-      de la branche.
+- [ ] Motivation et contradictoire examinés séparément : L121-2 du CRPA
+      écarte le contradictoire qui découlerait de la seule obligation de
+      motivation dans les relations administration-agent ; vérifier si un
+      autre fondement ou une procédure spéciale s'applique.
 - [ ] La version des textes est celle applicable à la date de l'absence
       (décret 87-602 modifié en 2026).
 
@@ -2283,8 +2284,9 @@ Légifrance le 07/12/2026.
   montant en euros dépend du traitement, donc de la valeur du point
   (volatile).
 - **Astreinte** : une période d'astreinte ne peut être rémunérée en heures
-  supplémentaires ; les interventions pendant l'astreinte non compensées
-  peuvent l'être (art. 9).
+  supplémentaires ; une intervention non compensée peut être rémunérée à ce
+  titre si elle donne effectivement lieu à des heures supplémentaires et
+  remplit les conditions du régime applicable (art. 9).
 Sources : décret n° 2002-60 du 14/01/2002 (LEGITEXT000005632103, version du
 01/01/2023), art. 2 (LEGIARTI000006207435), 3 (LEGIARTI000006207436), 4
 (LEGIARTI000006207437), 6 (LEGIARTI000042562006, depuis le 01/01/2023), 7
@@ -2468,15 +2470,14 @@ des nom, prénom et qualité de l'émetteur ; l'annulation pour vice de forme
 n'éteint pas la créance, qui peut être régularisée. Portée limitée (FPE,
 décision inédite antérieure au CGFP) : en retenir les contrôles, pas une règle.
 
-**Contradictoire préalable** : CRPA L211-2 (LEGIARTI000031367505) liste les
-décisions défavorables à motiver, dont celles qui retirent ou abrogent une
-décision créatrice de droits ou opposent une prescription ; L121-1
-(LEGIARTI000031367424) soumet ces décisions à une procédure contradictoire
-préalable (versions en vigueur depuis le 01/01/2016, consultées le
-07/12/2026). Leur application à la récupération d'un indu dépend de la
-qualification de la décision : **non tranché** par les sources lues. Aucun
-texte lu n'impose spécialement une lettre avant le titre pour un indu de
-rémunération.
+**Motivation et contradictoire préalable** : distinguer L211-2 du CRPA
+(LEGIARTI000031367505) et L121-1 (LEGIARTI000031367424). Le dernier alinéa de
+L121-2 (LEGIARTI000031367426, version depuis le 01/01/2016, consultée le
+07/12/2026) écarte le contradictoire qui découlerait de la seule obligation de
+motivation dans les relations entre l'administration et ses agents. Vérifier
+séparément si la décision est prise en considération de la personne ou si
+une procédure spéciale s'applique. L'information écrite avant le titre
+peut être recommandée en gestion, sans en faire une obligation générale.
 
 ### Sécurisation de la paie — méthode d'organisation
 
@@ -3081,10 +3082,16 @@ préalable : c'est de l'organisation. Gabarit :
 3. **Demande de justification à l'agent**, par écrit, avec un délai de
    réponse.
 4. **Décision de retenue** par l'autorité compétente ou son délégataire,
-   calculée au prorata des heures non faites. Motivation et contradictoire
-   préalable (CRPA L211-2 et L121-1) : leur application dépend de la
-   qualification de la décision, **non tranchée** par les sources lues ;
-   prévoir voies et délais de recours.
+   après avoir qualifié l'absence et vérifié la base du calcul proportionnel.
+   Distinguer motivation (CRPA L211-2) et contradictoire (L121-1) : le dernier
+   alinéa de L121-2 ([Légifrance](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031367426),
+   version depuis le 01/01/2016, consultée le 07/12/2026) écarte, dans les
+   relations administration-agent, le contradictoire fondé sur la seule
+   obligation de motivation. Vérifier séparément si la décision est prise
+   en considération de la personne ou si une procédure spéciale s'applique.
+   La demande de justification aide à établir les faits ; elle ne vaut pas
+   à elle seule validation d'une procédure contradictoire. Prévoir voies
+   et délais de recours.
 5. **Suites distinctes** : retenue, abandon de poste (§5.10 : mise en demeure
    préalable, que la retenue n'exige pas) et discipline
    (`references/carriere-paie/statut-discipline.md` §5.5) sont trois voies
@@ -4863,11 +4870,13 @@ astreintes, gel ou suppression d'emploi) et réalisme d'un plan d'économies.
 ### 5.2 Déclarations et données
 - **DSN** (déclaration sociale nominative) : déclaration **mensuelle**
   dématérialisée, vecteur unique des données sociales vers les organismes.
-  CSS L133-5-3 vise « tout employeur de personnel salarié ou assimilé » ;
-  aucun des articles lus ci-dessous ne nomme les employeurs publics ni les
-  fonctionnaires : leur application à une collectivité, notamment pour ses
-  fonctionnaires et pour la pénalité, est **à vérifier** (texte ou doctrine
-  propre aux employeurs publics), pas acquise. Contenu de l'obligation :
+  Le champ territorial est établi par l'art. 13, III, 1° a, de l'ordonnance
+  2015-682 ([Légifrance](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000037313292/))
+  et le décret 2018-1048, art. 1 et annexe
+  ([JORF](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037662531)),
+  consultés le 07/12/2026. L'entrée dans le dispositif a été échelonnée
+  jusqu'au 01/01/2022. Ce calendrier ne tranche ni l'échéance mensuelle
+  de l'employeur ni les modalités des pénalités. Contenu de l'obligation :
   rémunérations, cotisations, durée de travail, événements, avec obligation
   de **régulariser** les données inexactes ou incomplètes des mois précédents.
   R133-14 impose l'envoi chaque mois, même sans rémunération versée, aux dates
@@ -4974,10 +4983,13 @@ Méthode de travail, pas règle de droit. Pour chaque levier, écrire cinq
 **période** ; **date d'effet** ; **nature** de l'économie (réelle et durable,
 ou simple report) ; **effet en année d'effet et en année pleine**.
 
-Formule commune : économie de l'année N = coût mensuel × nombre de mois entre
-la date d'effet et le 31 décembre ; année pleine = coût mensuel × 12 ; effet
-report sur N+1 = année pleine − économie de N. Les taux de cotisation
-employeur sont **volatils** (§9) : les vérifier pour passer du brut au chargé.
+Calculer l'économie nette mois par mois, de la date d'effet au 31 décembre :
+charge de référence moins charge résiduelle et coûts de compensation, sur la
+même base. Expliciter le prorata des mois incomplets. Le raccourci « économie
+mensuelle × mois couverts », puis « × 12 » en année pleine, ne vaut que pour
+une économie mensuelle stable et durable. Pour une vacance temporaire, une
+montée en charge ou des dépenses ponctuelles, chiffrer N+1 séparément sans
+annualiser le gain de N. Les taux de cotisation sont volatils (§9).
 
 | Levier | Base de calcul | Date d'effet | Économie réelle ou report |
 |---|---|---|---|
@@ -4999,8 +5011,10 @@ vers un autre chapitre** (prestation externalisée), qui n'est pas une
 
 1. **Pas d'économie avant sa date d'effet juridique.** Pour un levier qui
    suppose une délibération, compter à partir de la date où celle-ci est
-   exécutoire, après avis du CST lorsqu'il est requis (§5.5). Chaque mois de retard réduit
-   l'économie de l'année d'un douzième de l'année pleine.
+   exécutoire, après avis du CST lorsqu'il est requis (§5.5), ou à la
+   date d'effet retenue si elle est ultérieure. Recalculer les mois couverts
+   et leurs coûts en cas de retard ; ne retrancher un douzième que pour une
+   économie mensuelle constante.
 2. **Pas de double compte.** Un même poste n'apparaît qu'une fois (départ non
    remplacé et suppression d'emploi ; heures supplémentaires et astreintes d'un
    même service ; redéploiement). Vérifier aussi que deux mesures ne se
@@ -6174,7 +6188,13 @@ une condition ou une autorité non vérifiée ne répare pas son affirmation.
 | Échéances du 5 ou du 15 | CSS, art. R243-6 | LEGIARTI000034668597 | 2018-01-01 | vérifié (lu le 2026-12-07) | si-rh-masse-salariale |
 | Pénalité DSN (plafond) | CSS, art. L133-5-4 | LEGIARTI000041395197 | 2020-01-01 | vérifié (lu le 2026-12-07) | si-rh-masse-salariale |
 
-Relecture indépendante du 07/12/2026 : lignes « relecteur » ajoutées ; DSN (CSS L133-5-3, R133-14, R243-6, L133-5-4) : application aux employeurs publics territoriaux non établie par ces articles, réserve ajoutée dans la branche.
+Relecture complémentaire du 07/12/2026 : le champ territorial de la DSN est
+établi par l'[ordonnance 2015-682, art. 13](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000037313292/)
+et le [décret 2018-1048, art. 1 et annexe](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037662531) ;
+réserve maintenue sur l'échéance mensuelle et les pénalités applicables.
+Contradictoire : lire avec L121-1 le dernier alinéa de
+[L121-2 CRPA](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031367426),
+qui distingue les relations administration-agent.
 
 ================================================================================
 ### SOURCE : RESTITUTION PROPORTIONNÉE

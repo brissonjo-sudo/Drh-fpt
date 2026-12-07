@@ -63,9 +63,10 @@ l'arrêt de travail à vérifier séparément].
 - [ ] La retenue est proportionnelle à la durée de l'absence, sans trentième
       indivisible.
 - [ ] Le signataire est compétent ou délégataire.
-- [ ] L'application de la motivation et du contradictoire préalable (CRPA
-      L211-2 et L121-1) a été appréciée : point non tranché par les sources
-      de la branche.
+- [ ] Motivation et contradictoire examinés séparément : L121-2 du CRPA
+      écarte le contradictoire qui découlerait de la seule obligation de
+      motivation dans les relations administration-agent ; vérifier si un
+      autre fondement ou une procédure spéciale s'applique.
 - [ ] La version des textes est celle applicable à la date de l'absence
       (décret 87-602 modifié en 2026).
 

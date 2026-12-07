@@ -182,4 +182,10 @@
 | Échéances du 5 ou du 15 | CSS, art. R243-6 | LEGIARTI000034668597 | 2018-01-01 | vérifié (lu le 2026-12-07) | si-rh-masse-salariale |
 | Pénalité DSN (plafond) | CSS, art. L133-5-4 | LEGIARTI000041395197 | 2020-01-01 | vérifié (lu le 2026-12-07) | si-rh-masse-salariale |
 
-Relecture indépendante du 07/12/2026 : lignes « relecteur » ajoutées ; DSN (CSS L133-5-3, R133-14, R243-6, L133-5-4) : application aux employeurs publics territoriaux non établie par ces articles, réserve ajoutée dans la branche.
+Relecture complémentaire du 07/12/2026 : le champ territorial de la DSN est
+établi par l'[ordonnance 2015-682, art. 13](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000037313292/)
+et le [décret 2018-1048, art. 1 et annexe](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037662531) ;
+réserve maintenue sur l'échéance mensuelle et les pénalités applicables.
+Contradictoire : lire avec L121-1 le dernier alinéa de
+[L121-2 CRPA](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031367426),
+qui distingue les relations administration-agent.

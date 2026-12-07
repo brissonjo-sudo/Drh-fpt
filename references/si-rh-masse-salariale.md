@@ -59,11 +59,13 @@ astreintes, gel ou suppression d'emploi) et réalisme d'un plan d'économies.
 ### 5.2 Déclarations et données
 - **DSN** (déclaration sociale nominative) : déclaration **mensuelle**
   dématérialisée, vecteur unique des données sociales vers les organismes.
-  CSS L133-5-3 vise « tout employeur de personnel salarié ou assimilé » ;
-  aucun des articles lus ci-dessous ne nomme les employeurs publics ni les
-  fonctionnaires : leur application à une collectivité, notamment pour ses
-  fonctionnaires et pour la pénalité, est **à vérifier** (texte ou doctrine
-  propre aux employeurs publics), pas acquise. Contenu de l'obligation :
+  Le champ territorial est établi par l'art. 13, III, 1° a, de l'ordonnance
+  2015-682 ([Légifrance](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000037313292/))
+  et le décret 2018-1048, art. 1 et annexe
+  ([JORF](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037662531)),
+  consultés le 07/12/2026. L'entrée dans le dispositif a été échelonnée
+  jusqu'au 01/01/2022. Ce calendrier ne tranche ni l'échéance mensuelle
+  de l'employeur ni les modalités des pénalités. Contenu de l'obligation :
   rémunérations, cotisations, durée de travail, événements, avec obligation
   de **régulariser** les données inexactes ou incomplètes des mois précédents.
   R133-14 impose l'envoi chaque mois, même sans rémunération versée, aux dates
@@ -170,10 +172,13 @@ Méthode de travail, pas règle de droit. Pour chaque levier, écrire cinq
 **période** ; **date d'effet** ; **nature** de l'économie (réelle et durable,
 ou simple report) ; **effet en année d'effet et en année pleine**.
 
-Formule commune : économie de l'année N = coût mensuel × nombre de mois entre
-la date d'effet et le 31 décembre ; année pleine = coût mensuel × 12 ; effet
-report sur N+1 = année pleine − économie de N. Les taux de cotisation
-employeur sont **volatils** (§9) : les vérifier pour passer du brut au chargé.
+Calculer l'économie nette mois par mois, de la date d'effet au 31 décembre :
+charge de référence moins charge résiduelle et coûts de compensation, sur la
+même base. Expliciter le prorata des mois incomplets. Le raccourci « économie
+mensuelle × mois couverts », puis « × 12 » en année pleine, ne vaut que pour
+une économie mensuelle stable et durable. Pour une vacance temporaire, une
+montée en charge ou des dépenses ponctuelles, chiffrer N+1 séparément sans
+annualiser le gain de N. Les taux de cotisation sont volatils (§9).
 
 | Levier | Base de calcul | Date d'effet | Économie réelle ou report |
 |---|---|---|---|
@@ -195,8 +200,10 @@ vers un autre chapitre** (prestation externalisée), qui n'est pas une
 
 1. **Pas d'économie avant sa date d'effet juridique.** Pour un levier qui
    suppose une délibération, compter à partir de la date où celle-ci est
-   exécutoire, après avis du CST lorsqu'il est requis (§5.5). Chaque mois de retard réduit
-   l'économie de l'année d'un douzième de l'année pleine.
+   exécutoire, après avis du CST lorsqu'il est requis (§5.5), ou à la
+   date d'effet retenue si elle est ultérieure. Recalculer les mois couverts
+   et leurs coûts en cas de retard ; ne retrancher un douzième que pour une
+   économie mensuelle constante.
 2. **Pas de double compte.** Un même poste n'apparaît qu'une fois (départ non
    remplacé et suppression d'emploi ; heures supplémentaires et astreintes d'un
    même service ; redéploiement). Vérifier aussi que deux mesures ne se
