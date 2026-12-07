@@ -254,7 +254,19 @@ contractuel : ne plus raisonner par analogie.
 qui a recruté l'agent ; communication intégrale du dossier, assistance de
 défenseurs de son choix, information de l'agent sur ce droit (décret 88-145,
 art. 37, LEGIARTI000031936655, version du 01/01/2016, consulté le
-07/12/2026). Leur méconnaissance entache la sanction d'illégalité. **CCP en
+07/12/2026).
+**Avant la première audition sur les griefs après l'engagement disciplinaire**,
+informer aussi le contractuel du droit de se taire pour toute la procédure ;
+cela vaut également pour l'audition dans une enquête menée après engagement,
+même si aucune CCP n'est requise. Consigner la date et la preuve de cette
+information. Les échanges hiérarchiques ordinaires et les enquêtes préalables
+ne sont en principe pas concernés, sauf détournement. L'omission ne suffit pas
+à elle seule à faire annuler la sanction : vérifier si celle-ci repose de
+façon déterminante sur des déclarations ainsi recueillies. Sources : [CE,
+19 décembre 2024, n° 490157](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2024-12-19/490157)
+et [CE, 31 décembre 2025, n° 497978](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2025-12-31/497978),
+relus le 07/12/2026 ; retenir le principe général des agents publics, pas
+la procédure propre à ces affaires. **CCP en
 formation disciplinaire** = équivalent fonctionnel du conseil de discipline,
 mais **ce n'est pas la CAP** (composition selon CDG ou en propre).
 

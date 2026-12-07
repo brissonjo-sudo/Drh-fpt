@@ -105,7 +105,10 @@ de l'autorité territoriale** : [à compléter par l'autorité].
 ### 10. Points à sécuriser avant décision
 - [ ] Références confirmées en source primaire, version applicable à la date.
 - [ ] Faits établis par pièce ; date de connaissance documentée.
-- [ ] Droits de la défense respectés, y compris le droit de se taire.
+- [ ] Droits de la défense respectés : si audition sur les griefs après
+      l'engagement disciplinaire, date et preuve de l'information sur le
+      droit de se taire avant la première audition, y compris si aucun
+      conseil de discipline ni aucune CCP ne sont requis.
 - [ ] Avis du conseil de discipline (ou de la CCP) obtenu si requis.
 - [ ] Décision motivée, voies et délais de recours (`assets/decision-modele.md`).
 

@@ -246,17 +246,27 @@ invalidité ; égalité professionnelle (plan d'action, nominations
     est imputable, sauf faute personnelle ou circonstance particulière le
     détachant du service (L822-18). En CITIS, intégralité du traitement
     jusqu'à la reprise ou la mise à la retraite (L822-22).
-  - **Déclaration** (art. 37-2, 37-3) : formulaire remis par l'autorité dans
-    les 48 heures de la demande, et certificat médical (nature et siège des
-    lésions), avec l'avis d'arrêt en cas d'incapacité. Accident : dans les
-    **15 jours** de l'accident ; si le certificat est établi dans les 2 ans,
-    15 jours à compter de cette constatation. Maladie : **2 ans** à compter
-    de la première constatation médicale ou de l'information sur le lien
-    possible avec le travail. Arrêt : certificat transmis dans les
-    **48 heures** de son établissement, sinon réduction possible de moitié de
-    la rémunération de la période de retard. Délais de déclaration non
-    respectés : rejet, sauf L169-1 CSS, force majeure, impossibilité absolue
-    ou motifs légitimes.
+  - **Déclaration** (art. 37-2, 37-3) : formulaire remis par l'autorité
+    dans les 48 heures de la demande, accompagné du certificat médical
+    requis (nature et siège des lésions et, s'il y a lieu, durée probable
+    de l'incapacité). Accident de service ou de trajet : déclaration dans
+    les **15 jours** de l'accident ; si le certificat est établi dans les
+    **2 ans à compter de l'accident**, le délai de 15 jours court à la
+    constatation médicale. Maladie professionnelle : **2 ans** depuis
+    la première constatation médicale ou, selon le cas, depuis l'information
+    de l'agent par certificat sur le lien possible avec le travail. Si le
+    tableau est modifié après constat médical de la maladie désormais inscrite,
+    vérifier le régime particulier de l'art. 37-3 II : délai de deux ans
+    depuis l'entrée en vigueur de la modification ; effets limités aux
+    congés, honoraires et frais directement liés et postérieurs à cette date.
+    En cas d'incapacité temporaire, transmission du certificat dans les
+    **48 heures** de son établissement : le retard peut entraîner une
+    réduction de moitié de la rémunération calculée selon l'art. 37-3 III,
+    et non un rejet de la déclaration pour ce seul motif. Le rejet vise
+    les délais des I et II. Pour les trois délais, vérifier les exceptions
+    du IV (CSS L169-1, force majeure, impossibilité absolue, motifs légitimes).
+    [Art. 37-3](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000038369041),
+    relu le 07/12/2026.
   - **Instruction** (art. 37-4, 37-5) : expertise par un médecin agréé et
     enquête administrative possibles. Délai pour se prononcer : **1 mois**
     (accident) ou **2 mois** (maladie) à compter de la **réception de la
@@ -849,9 +859,11 @@ manquantes, valeurs volatiles à vérifier).
 
 **Échéance d'instruction d'un CITIS** (décret 87-602, art. 37-5 ; §5.3).
 Afficher le calcul en quatre lignes :
-1. **Point de départ** : date de réception de la déclaration complète au
-   sens de l'art. 37-2 (pièce : accusé ou cachet de réception) ; pour la
-   maladie, aussi la réception des résultats des examens prescrits par les
+1. **Point de départ** : réception de la déclaration au sens de l'art. 37-2
+   (pièce : accusé ou cachet de réception). Pour la maladie, si les tableaux
+   prescrivent des examens complémentaires, vérifier aussi la date de
+   réception de leurs résultats : retenir la date à laquelle ces deux
+   éléments requis sont reçus ; sinon ne pas attendre un résultat non requis.
    tableaux (pièce : leur date de réception).
 2. **Durée** : 1 mois (accident) ou 2 mois (maladie).
 3. **Prolongation** : + 3 mois si enquête (cas visés), examen par un médecin

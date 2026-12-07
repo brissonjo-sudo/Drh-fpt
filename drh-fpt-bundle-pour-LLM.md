@@ -1844,7 +1844,10 @@ de l'autorité territoriale** : [à compléter par l'autorité].
 ### 10. Points à sécuriser avant décision
 - [ ] Références confirmées en source primaire, version applicable à la date.
 - [ ] Faits établis par pièce ; date de connaissance documentée.
-- [ ] Droits de la défense respectés, y compris le droit de se taire.
+- [ ] Droits de la défense respectés : si audition sur les griefs après
+      l'engagement disciplinaire, date et preuve de l'information sur le
+      droit de se taire avant la première audition, y compris si aucun
+      conseil de discipline ni aucune CCP ne sont requis.
 - [ ] Avis du conseil de discipline (ou de la CCP) obtenu si requis.
 - [ ] Décision motivée, voies et délais de recours (`assets/decision-modele.md`).
 
@@ -4407,17 +4410,27 @@ invalidité ; égalité professionnelle (plan d'action, nominations
     est imputable, sauf faute personnelle ou circonstance particulière le
     détachant du service (L822-18). En CITIS, intégralité du traitement
     jusqu'à la reprise ou la mise à la retraite (L822-22).
-  - **Déclaration** (art. 37-2, 37-3) : formulaire remis par l'autorité dans
-    les 48 heures de la demande, et certificat médical (nature et siège des
-    lésions), avec l'avis d'arrêt en cas d'incapacité. Accident : dans les
-    **15 jours** de l'accident ; si le certificat est établi dans les 2 ans,
-    15 jours à compter de cette constatation. Maladie : **2 ans** à compter
-    de la première constatation médicale ou de l'information sur le lien
-    possible avec le travail. Arrêt : certificat transmis dans les
-    **48 heures** de son établissement, sinon réduction possible de moitié de
-    la rémunération de la période de retard. Délais de déclaration non
-    respectés : rejet, sauf L169-1 CSS, force majeure, impossibilité absolue
-    ou motifs légitimes.
+  - **Déclaration** (art. 37-2, 37-3) : formulaire remis par l'autorité
+    dans les 48 heures de la demande, accompagné du certificat médical
+    requis (nature et siège des lésions et, s'il y a lieu, durée probable
+    de l'incapacité). Accident de service ou de trajet : déclaration dans
+    les **15 jours** de l'accident ; si le certificat est établi dans les
+    **2 ans à compter de l'accident**, le délai de 15 jours court à la
+    constatation médicale. Maladie professionnelle : **2 ans** depuis
+    la première constatation médicale ou, selon le cas, depuis l'information
+    de l'agent par certificat sur le lien possible avec le travail. Si le
+    tableau est modifié après constat médical de la maladie désormais inscrite,
+    vérifier le régime particulier de l'art. 37-3 II : délai de deux ans
+    depuis l'entrée en vigueur de la modification ; effets limités aux
+    congés, honoraires et frais directement liés et postérieurs à cette date.
+    En cas d'incapacité temporaire, transmission du certificat dans les
+    **48 heures** de son établissement : le retard peut entraîner une
+    réduction de moitié de la rémunération calculée selon l'art. 37-3 III,
+    et non un rejet de la déclaration pour ce seul motif. Le rejet vise
+    les délais des I et II. Pour les trois délais, vérifier les exceptions
+    du IV (CSS L169-1, force majeure, impossibilité absolue, motifs légitimes).
+    [Art. 37-3](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000038369041),
+    relu le 07/12/2026.
   - **Instruction** (art. 37-4, 37-5) : expertise par un médecin agréé et
     enquête administrative possibles. Délai pour se prononcer : **1 mois**
     (accident) ou **2 mois** (maladie) à compter de la **réception de la
@@ -5010,9 +5023,11 @@ manquantes, valeurs volatiles à vérifier).
 
 **Échéance d'instruction d'un CITIS** (décret 87-602, art. 37-5 ; §5.3).
 Afficher le calcul en quatre lignes :
-1. **Point de départ** : date de réception de la déclaration complète au
-   sens de l'art. 37-2 (pièce : accusé ou cachet de réception) ; pour la
-   maladie, aussi la réception des résultats des examens prescrits par les
+1. **Point de départ** : réception de la déclaration au sens de l'art. 37-2
+   (pièce : accusé ou cachet de réception). Pour la maladie, si les tableaux
+   prescrivent des examens complémentaires, vérifier aussi la date de
+   réception de leurs résultats : retenir la date à laquelle ces deux
+   éléments requis sont reçus ; sinon ne pas attendre un résultat non requis.
    tableaux (pièce : leur date de réception).
 2. **Durée** : 1 mois (accident) ou 2 mois (maladie).
 3. **Prolongation** : + 3 mois si enquête (cas visés), examen par un médecin
@@ -6845,7 +6860,19 @@ contractuel : ne plus raisonner par analogie.
 qui a recruté l'agent ; communication intégrale du dossier, assistance de
 défenseurs de son choix, information de l'agent sur ce droit (décret 88-145,
 art. 37, LEGIARTI000031936655, version du 01/01/2016, consulté le
-07/12/2026). Leur méconnaissance entache la sanction d'illégalité. **CCP en
+07/12/2026).
+**Avant la première audition sur les griefs après l'engagement disciplinaire**,
+informer aussi le contractuel du droit de se taire pour toute la procédure ;
+cela vaut également pour l'audition dans une enquête menée après engagement,
+même si aucune CCP n'est requise. Consigner la date et la preuve de cette
+information. Les échanges hiérarchiques ordinaires et les enquêtes préalables
+ne sont en principe pas concernés, sauf détournement. L'omission ne suffit pas
+à elle seule à faire annuler la sanction : vérifier si celle-ci repose de
+façon déterminante sur des déclarations ainsi recueillies. Sources : [CE,
+19 décembre 2024, n° 490157](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2024-12-19/490157)
+et [CE, 31 décembre 2025, n° 497978](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2025-12-31/497978),
+relus le 07/12/2026 ; retenir le principe général des agents publics, pas
+la procédure propre à ces affaires. **CCP en
 formation disciplinaire** = équivalent fonctionnel du conseil de discipline,
 mais **ce n'est pas la CAP** (composition selon CDG ou en propre).
 
