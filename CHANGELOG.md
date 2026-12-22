@@ -2,6 +2,14 @@
 
 Format : versionnage sémantique MAJEUR.MINEUR.PATCH.
 
+## [0.9.1], 2026-12-22, candidate non publiée : données publiques de population
+
+Correctif : `SKILL.md` §6. La strate démographique d'une commune se lit par l'outil
+`commune` du serveur MCP `donnees-publiques` lorsqu'il est disponible, avec source,
+millésime et date. Le seuil applicable reste vérifié par `recherche-juridique`, et la
+population ne remplace pas l'effectif d'agents. Aucune campagne comportementale :
+candidate non qualifiée. Origine : ADR 0047 du plugin `collectivite-territoriale`.
+
 ## [0.9.0] — 2026-12-07 — Candidate non publiée — Retour d'usage : contrôle final, dialogue social, paie, discipline, santé, enregistrements
 
 Mineure : six gabarits et plusieurs sections s'ajoutent. Cette candidate

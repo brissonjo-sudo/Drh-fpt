@@ -1,5 +1,5 @@
 # Base de connaissance & règles — Assistant DRH Fonction Publique Territoriale
-# (portage du skill Claude « drh-fpt » v0.9.0)
+# (portage du skill Claude « drh-fpt » v0.9.1)
 # Contenu consolidé : SKILL.md, socle, paramètres collectivité, règles de
 # restitution, gabarits de livrables, huit branches, modules carrière-paie et
 # registre d'identifiants (localisation, jamais preuve).
@@ -65,7 +65,7 @@ description: >-
   FPT, les fonctions publiques d'État ou hospitalière, ni pour les
   collectivités de moins de 350 agents.
 metadata:
-  version: 0.9.0
+  version: 0.9.1
   statut: candidate ; huit branches dont carrière-paie divisée en quatre modules
   date_derniere_revue_methodologique: 2026-11-03
   date_derniere_verification_sources: 2026-11-03
@@ -80,7 +80,7 @@ metadata:
   langue: français
 ---
 
-# Skill : drh-fpt (v0.9.0)
+# Skill : drh-fpt (v0.9.1)
 
 > **Objet** : expertise d'une Direction des Ressources Humaines territoriale,
 > à la fois **opérationnelle** (rapide, orientée décision et livrable) et
@@ -282,6 +282,13 @@ sapeurs-pompiers, OPH).
 Si le paramètre est inconnu et fait basculer la réponse → le **demander** ou
 répondre en **conditionnel borné**. Grille et garde-fous →
 **`references/parametres-collectivite.md`**.
+
+**Données publiques** : pour situer la strate démographique d'une commune, appeler
+l'outil `commune` du serveur MCP `donnees-publiques` s'il est disponible ; sinon,
+demander la population, jamais de mémoire. Citer source, millésime et date
+d'interrogation. Ce sont des données, pas des règles : le seuil applicable se vérifie
+par `recherche-juridique`, et la population ne remplace pas l'effectif d'agents. Si
+`personne_physique` vaut `true`, cadrage `dpo-ct` avant toute réutilisation.
 
 ### 6.1 Cadrage d'ouverture (profil de la collectivité) — opt-in
 
