@@ -239,7 +239,8 @@ l'outil `commune` du serveur MCP `donnees-publiques` s'il est disponible ; sinon
 demander la population, jamais de mémoire. Citer source, millésime et date
 d'interrogation. Ce sont des données, pas des règles : le seuil applicable se vérifie
 par `recherche-juridique`, et la population ne remplace pas l'effectif d'agents. Si
-`personne_physique` vaut `true`, cadrage `dpo-ct` avant toute réutilisation.
+`personne_physique` ou `diffusion_partielle` vaut `true`, cadrage `dpo-ct` avant
+toute réutilisation.
 
 ### 6.1 Cadrage d'ouverture (profil de la collectivité) — opt-in
 
