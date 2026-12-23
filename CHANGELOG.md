@@ -8,8 +8,10 @@ Correctif : `SKILL.md` §6. La strate démographique d'une commune se lit par l'
 `commune` du serveur MCP `donnees-publiques` lorsqu'il est disponible, avec source,
 millésime et date. Le seuil applicable reste vérifié par `recherche-juridique`, et la
 population ne remplace pas l'effectif d'agents. Cadrage `dpo-ct` si `personne_physique`
-ou `diffusion_partielle` vaut `true`. Aucune campagne comportementale : candidate non
-qualifiée. Origine : ADR 0047 du plugin `collectivite-territoriale`.
+ou `diffusion_partielle` vaut `true`. L'appel n'a lieu que si la strate est nécessaire,
+après tout STOP ou réserve, et n'envoie que la commune. Une valeur douteuse ou un
+serveur en échec ne tranche aucun seuil. Aucune campagne comportementale : candidate
+non qualifiée. Origine : ADR 0047 du plugin `collectivite-territoriale`.
 
 ## [0.9.0] — 2026-12-07 — Candidate non publiée — Retour d'usage : contrôle final, dialogue social, paie, discipline, santé, enregistrements
 

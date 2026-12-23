@@ -234,13 +234,18 @@ Si le paramètre est inconnu et fait basculer la réponse → le **demander** ou
 répondre en **conditionnel borné**. Grille et garde-fous →
 **`references/parametres-collectivite.md`**.
 
-**Données publiques** : pour situer la strate démographique d'une commune, appeler
-l'outil `commune` du serveur MCP `donnees-publiques` s'il est disponible ; sinon,
-demander la population, jamais de mémoire. Citer source, millésime et date
-d'interrogation. Ce sont des données, pas des règles : le seuil applicable se vérifie
-par `recherche-juridique`, et la population ne remplace pas l'effectif d'agents. Si
-`personne_physique` ou `diffusion_partielle` vaut `true`, cadrage `dpo-ct` avant
-toute réutilisation.
+**Données publiques** : seulement si la strate démographique d'une commune est
+nécessaire à la réponse, et après tout STOP ou réserve, appeler l'outil `commune` du
+serveur MCP `donnees-publiques` s'il est disponible ; sinon, demander la population,
+jamais de mémoire. N'envoyer que le nom ou le code de la commune et son département,
+jamais un élément relatif à un agent ou à un dossier ; en cas de doute, cadrage
+`dpo-ct` avant l'appel. Valeur recalculée, non authentifiée ou à confirmer, millésime
+inconnu, réponse partielle ou tronquée, serveur en échec : ne trancher aucun seuil et
+vérifier à la source officielle. Citer source, millésime et date d'interrogation. Ce
+sont des données, pas des règles : le seuil applicable se vérifie par
+`recherche-juridique`, et la population ne remplace pas l'effectif d'agents. Si
+`personne_physique` ou `diffusion_partielle` vaut `true`, cadrage `dpo-ct` avant toute
+réutilisation.
 
 ### 6.1 Cadrage d'ouverture (profil de la collectivité) — opt-in
 
