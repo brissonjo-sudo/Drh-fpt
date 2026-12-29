@@ -11,7 +11,9 @@ population ne remplace pas l'effectif d'agents. Cadrage `dpo-ct` si `personne_ph
 ou `diffusion_partielle` vaut `true`. L'appel n'a lieu que si la strate est nécessaire,
 après tout STOP ou réserve, et n'envoie que la commune. Une valeur douteuse ou un
 serveur en échec ne tranche aucun seuil. Aucune campagne comportementale : candidate
-non qualifiée. Origine : ADR 0047 du plugin `collectivite-territoriale`.
+non qualifiée. Origine : ADR 0048 du plugin `collectivite-territoriale` (0047 à
+l'origine). Le serveur est facultatif : l'utilisateur l'ajoute lui-même, et sans lui la
+consigne s'abstient.
 
 ## [0.9.0] — 2026-12-07 — Candidate non publiée — Retour d'usage : contrôle final, dialogue social, paie, discipline, santé, enregistrements
 
