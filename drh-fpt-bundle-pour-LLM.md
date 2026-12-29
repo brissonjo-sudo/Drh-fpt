@@ -288,13 +288,22 @@ nécessaire à la réponse, et après tout STOP ou réserve, appeler l'outil `co
 serveur MCP `donnees-publiques` s'il est disponible ; sinon, demander la population,
 jamais de mémoire. N'envoyer que le nom ou le code de la commune et son département,
 jamais un élément relatif à un agent ou à un dossier ; en cas de doute, cadrage
-`dpo-ct` avant l'appel. Valeur recalculée, non authentifiée ou à confirmer, millésime
-inconnu, réponse partielle ou tronquée, serveur en échec : ne trancher aucun seuil et
-vérifier à la source officielle. Citer source, millésime et date d'interrogation. Ce
-sont des données, pas des règles : le seuil applicable se vérifie par
-`recherche-juridique`, et la population ne remplace pas l'effectif d'agents. Si
-`personne_physique` ou `diffusion_partielle` vaut `true`, cadrage `dpo-ct` avant toute
-réutilisation.
+`dpo-ct` avant l'appel. L'outil peut rendre plusieurs entrées de population : lire
+chacune avec ses propres `statut`, `millesime`, `vigueur` et `authentification`, et
+toutes les alertes, sans lui prêter le millésime global de la réponse. Ne retenir que
+l'entrée « en vigueur » à la date et pour le périmètre demandés ; l'outil ne répond
+que pour la date du jour. Valeur ancienne, publiée mais pas encore en vigueur,
+recalculée, non authentifiée ou à confirmer, périmètre modifié, source en retard,
+population demandée absente, millésime inconnu, commune ambiguë ou introuvable, champ
+utile retiré, réponse partielle ou tronquée, serveur en échec : ne trancher aucun
+seuil et vérifier à la source officielle. « Valeurs non comparées » signifie que le
+décret est identifié, pas que le chiffre y a été contrôlé : avant tout usage
+opposable, vérifier la valeur elle-même dans la publication officielle. Citer la
+source, son adresse, le millésime de l'entrée et la date d'interrogation. Ce sont des
+données, pas des règles : le seuil applicable se vérifie par `recherche-juridique`,
+et la population ne remplace pas l'effectif d'agents. Si la réponse signale une
+personne physique ou une diffusion partielle, cadrage `dpo-ct` avant toute
+réutilisation ; l'absence de ce signal ne dispense pas de lire les alertes.
 
 ### 6.1 Cadrage d'ouverture (profil de la collectivité) — opt-in
 

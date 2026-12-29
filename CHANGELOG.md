@@ -15,6 +15,12 @@ non qualifiée. Origine : ADR 0048 du plugin `collectivite-territoriale` (0047 �
 l'origine). Le serveur est facultatif : l'utilisateur l'ajoute lui-même, et sans lui la
 consigne s'abstient.
 
+Relecture du 30/12/2026 : chaque entrée de population est lue avec son propre statut,
+son millésime et ses alertes ; seule l'entrée en vigueur à la date et pour le
+périmètre demandés est retenue. Un décret identifié ne vaut pas contrôle du chiffre :
+la valeur se vérifie dans la publication officielle avant tout usage opposable.
+L'adresse de la source est citée.
+
 ## [0.9.0] — 2026-12-07 — Candidate non publiée — Retour d'usage : contrôle final, dialogue social, paie, discipline, santé, enregistrements
 
 Mineure : six gabarits et plusieurs sections s'ajoutent. Cette candidate
