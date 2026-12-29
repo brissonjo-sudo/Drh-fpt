@@ -237,13 +237,15 @@ répondre en **conditionnel borné**. Grille et garde-fous →
 **Données publiques** : seulement si la strate démographique d'une commune est
 nécessaire à la réponse, et après tout STOP ou réserve, appeler l'outil `commune` du
 serveur MCP `donnees-publiques` s'il est disponible ; sinon, demander la population,
-jamais de mémoire. N'envoyer que le nom ou le code de la commune et son département,
-jamais un élément relatif à un agent ou à un dossier ; en cas de doute, cadrage
-`dpo-ct` avant l'appel. L'outil peut rendre plusieurs entrées de population : lire
-chacune avec ses propres `statut`, `millesime`, `vigueur` et `authentification`, et
-toutes les alertes, sans lui prêter le millésime global de la réponse. Ne retenir que
-l'entrée « en vigueur » à la date et pour le périmètre demandés ; l'outil ne répond
-que pour la date du jour. Valeur ancienne, publiée mais pas encore en vigueur,
+jamais de mémoire ; une population fournie sans source reste à confirmer. Cet appel
+ponctuel ne vaut pas profil (§6.1) : si l'utilisateur a refusé le cadrage, n'en rien
+collecter ni conserver. N'envoyer que le nom ou le code de la commune et son
+département, jamais un élément relatif à un agent ou à un dossier ; en cas de doute,
+cadrage `dpo-ct` avant l'appel. L'outil peut rendre plusieurs entrées de population :
+lire chacune avec ses propres `statut`, `millesime`, `vigueur` et `authentification`,
+et toutes les alertes, sans lui prêter le millésime global de la réponse. Ne retenir
+que l'entrée « en vigueur » à la date et pour le périmètre demandés ; l'outil ne
+répond que pour la date du jour. Valeur ancienne, publiée mais pas encore en vigueur,
 recalculée, non authentifiée ou à confirmer, périmètre modifié, source en retard,
 population demandée absente, millésime inconnu, commune ambiguë ou introuvable, champ
 utile retiré, réponse partielle ou tronquée, serveur en échec : ne trancher aucun

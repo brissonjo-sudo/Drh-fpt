@@ -19,7 +19,8 @@ Relecture du 30/12/2026 : chaque entrée de population est lue avec son propre s
 son millésime et ses alertes ; seule l'entrée en vigueur à la date et pour le
 périmètre demandés est retenue. Un décret identifié ne vaut pas contrôle du chiffre :
 la valeur se vérifie dans la publication officielle avant tout usage opposable.
-L'adresse de la source est citée.
+L'adresse de la source est citée. Une population fournie sans source reste à
+confirmer, et l'appel ne constitue pas un profil de la collectivité.
 
 ## [0.9.0] — 2026-12-07 — Candidate non publiée — Retour d'usage : contrôle final, dialogue social, paie, discipline, santé, enregistrements
 
