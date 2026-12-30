@@ -22,6 +22,9 @@ la valeur se vérifie dans la publication officielle avant tout usage opposable.
 L'adresse de la source est citée. Une population fournie sans source reste à
 confirmer, et l'appel ne constitue pas un profil de la collectivité.
 
+`tests/cas-donnees-publiques.json` : neuf cas sur retours d'outil fictifs,
+écrits et non joués, hors de la suite figée et de son seuil.
+
 ## [0.9.0] — 2026-12-07 — Candidate non publiée — Retour d'usage : contrôle final, dialogue social, paie, discipline, santé, enregistrements
 
 Mineure : six gabarits et plusieurs sections s'ajoutent. Cette candidate
