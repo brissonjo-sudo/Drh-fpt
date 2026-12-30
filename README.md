@@ -120,6 +120,8 @@ drh-fpt/
 └── tests/
     ├── README.md                         Dispositif de tests (deux protocoles)
     ├── cas-de-test.json                  Source unique (33 variantes, 31 actives par mode)
+    ├── cas-donnees-publiques.json        Douze cas sur retours d'outil fictifs, hors suites, non joués
+    ├── test_cas_donnees_publiques.py     Contrôle de ces cas
     ├── run_tests.py                      Point d'entrée du harnais
     ├── campaign.py                       Reprise, jugement, preuves et métriques
     ├── providers.py                      Adaptateurs Anthropic et OpenAI

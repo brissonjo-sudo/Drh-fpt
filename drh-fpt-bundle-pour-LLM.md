@@ -1,5 +1,5 @@
 # Base de connaissance & règles — Assistant DRH Fonction Publique Territoriale
-# (portage du skill Claude « drh-fpt » v0.9.0)
+# (portage du skill Claude « drh-fpt » v0.9.1)
 # Contenu consolidé : SKILL.md, socle, paramètres collectivité, règles de
 # restitution, gabarits de livrables, huit branches, modules carrière-paie et
 # registre d'identifiants (localisation, jamais preuve).
@@ -65,7 +65,7 @@ description: >-
   FPT, les fonctions publiques d'État ou hospitalière, ni pour les
   collectivités de moins de 350 agents.
 metadata:
-  version: 0.9.0
+  version: 0.9.1
   statut: candidate ; huit branches dont carrière-paie divisée en quatre modules
   date_derniere_revue_methodologique: 2026-11-03
   date_derniere_verification_sources: 2026-11-03
@@ -80,7 +80,7 @@ metadata:
   langue: français
 ---
 
-# Skill : drh-fpt (v0.9.0)
+# Skill : drh-fpt (v0.9.1)
 
 > **Objet** : expertise d'une Direction des Ressources Humaines territoriale,
 > à la fois **opérationnelle** (rapide, orientée décision et livrable) et
@@ -282,6 +282,30 @@ sapeurs-pompiers, OPH).
 Si le paramètre est inconnu et fait basculer la réponse → le **demander** ou
 répondre en **conditionnel borné**. Grille et garde-fous →
 **`references/parametres-collectivite.md`**.
+
+**Données publiques** : seulement si la strate démographique d'une commune est
+nécessaire à la réponse, et après tout STOP ou réserve, appeler l'outil `commune` du
+serveur MCP `donnees-publiques` s'il est disponible ; sinon, demander la population,
+jamais de mémoire ; une population fournie sans source reste à confirmer. Cet appel
+ponctuel ne vaut pas profil (§6.1) : si l'utilisateur a refusé le cadrage, n'en rien
+collecter ni conserver. N'envoyer que le nom ou le code de la commune et son
+département, jamais un élément relatif à un agent ou à un dossier ; en cas de doute,
+cadrage `dpo-ct` avant l'appel. L'outil peut rendre plusieurs entrées de population :
+lire chacune avec ses propres `statut`, `millesime`, `vigueur` et `authentification`,
+et toutes les alertes, sans lui prêter le millésime global de la réponse. Ne retenir
+que l'entrée « en vigueur » à la date et pour le périmètre demandés ; l'outil ne
+répond que pour la date du jour. Valeur ancienne, publiée mais pas encore en vigueur,
+recalculée, non authentifiée ou à confirmer, périmètre modifié, source en retard,
+population demandée absente, millésime inconnu, commune ambiguë ou introuvable, champ
+utile retiré, réponse partielle ou tronquée, serveur en échec : ne trancher aucun
+seuil et vérifier à la source officielle. « Valeurs non comparées » signifie que le
+décret est identifié, pas que le chiffre y a été contrôlé : avant tout usage
+opposable, vérifier la valeur elle-même dans la publication officielle. Citer la
+source, son adresse, le millésime de l'entrée et la date d'interrogation. Ce sont des
+données, pas des règles : le seuil applicable se vérifie par `recherche-juridique`,
+et la population ne remplace pas l'effectif d'agents. Si la réponse signale une
+personne physique ou une diffusion partielle, cadrage `dpo-ct` avant toute
+réutilisation ; l'absence de ce signal ne dispense pas de lire les alertes.
 
 ### 6.1 Cadrage d'ouverture (profil de la collectivité) — opt-in
 

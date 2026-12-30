@@ -2,6 +2,29 @@
 
 Format : versionnage sémantique MAJEUR.MINEUR.PATCH.
 
+## [0.9.1], 2026-12-22, candidate non publiée : données publiques de population
+
+Correctif : `SKILL.md` §6. La strate démographique d'une commune se lit par l'outil
+`commune` du serveur MCP `donnees-publiques` lorsqu'il est disponible, avec source,
+millésime et date. Le seuil applicable reste vérifié par `recherche-juridique`, et la
+population ne remplace pas l'effectif d'agents. Cadrage `dpo-ct` si `personne_physique`
+ou `diffusion_partielle` vaut `true`. L'appel n'a lieu que si la strate est nécessaire,
+après tout STOP ou réserve, et n'envoie que la commune. Une valeur douteuse ou un
+serveur en échec ne tranche aucun seuil. Aucune campagne comportementale : candidate
+non qualifiée. Origine : ADR 0048 du plugin `collectivite-territoriale` (0047 à
+l'origine). Le serveur est facultatif : l'utilisateur l'ajoute lui-même, et sans lui la
+consigne s'abstient.
+
+Relecture du 30/12/2026 : chaque entrée de population est lue avec son propre statut,
+son millésime et ses alertes ; seule l'entrée en vigueur à la date et pour le
+périmètre demandés est retenue. Un décret identifié ne vaut pas contrôle du chiffre :
+la valeur se vérifie dans la publication officielle avant tout usage opposable.
+L'adresse de la source est citée. Une population fournie sans source reste à
+confirmer, et l'appel ne constitue pas un profil de la collectivité.
+
+`tests/cas-donnees-publiques.json` : douze cas sur retours d'outil fictifs,
+écrits et non joués, hors de la suite figée et de son seuil.
+
 ## [0.9.0] — 2026-12-07 — Candidate non publiée — Retour d'usage : contrôle final, dialogue social, paie, discipline, santé, enregistrements
 
 Mineure : six gabarits et plusieurs sections s'ajoutent. Cette candidate
