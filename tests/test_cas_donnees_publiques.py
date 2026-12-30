@@ -34,6 +34,10 @@ class CasDonneesPubliques(unittest.TestCase):
                 if not retour:
                     continue
                 self.assertIn(f"`{retour['outil']}`", (ROOT / "SKILL.md").read_text(encoding="utf-8"))
+                if "erreur" in retour:
+                    self.assertEqual(set(retour), {"outil", "parametres", "erreur"})
+                    self.assertTrue(retour["erreur"])
+                    continue
                 reponse = retour["reponse"]
                 self.assertEqual(set(reponse), ENVELOPPE)
                 self.assertEqual(reponse["interroge_le"][:10], cas["date"])
